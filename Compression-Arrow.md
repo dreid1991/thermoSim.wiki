@@ -52,7 +52,7 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 
 * [[Stops]]: 
 <ul>
-<li>Stops the drag arrow from going past the set bounds</li>
+<li>Stops the drag arrow from going past the set bounds.</li>
 <li>Optional</li>
 <li>Defaults to: true</li>
 <li>Code: 'stops'. </li>
@@ -60,22 +60,13 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 </ul>
 <br>
 
-* Initial pressure: 
+* Compression mode: 
 <ul>
-<li>Sets the initial pressure of the piston in bar.</li>
+<li>Sets how the wall behaves when molecules hit it.</li>
 <li>Optional</li>
-<li>Defaults to: 2 bar</li>
-<li>Code: 'init'. </li>
-<li>Type: Number </li>
-</ul>
-<br>
-
-* Make slider: 
-<ul>
-<li>Sets if the piston will make a slider to change pressure</li>
-<li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
-<li>Type: Number </li>
+<li>Choices: 'adiabatic', 'isothermal' **(make sure isothermal works)**</li>
+<li>Defaults to: 'adiabatic'</li>
+<li>Code: 'compMode'. </li>
+<li>Type: Strimg</li>
 </ul>
 <br>
