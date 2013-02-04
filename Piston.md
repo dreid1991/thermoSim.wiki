@@ -1,4 +1,4 @@
-### Piston
+Creates a piston on a given wall.  Pressure is variable.  Also creates a readout called 'pistonReadout' + handle.  The readout is located in the piston.
 * Handle: 
 <ul>
 <li>What the object is called internally.</li>
