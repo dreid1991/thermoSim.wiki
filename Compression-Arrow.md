@@ -67,6 +67,6 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 <li>Choices: 'adiabatic', 'isothermal' **(make sure isothermal works)**</li>
 <li>Defaults to: 'adiabatic'</li>
 <li>Code: 'compMode'. </li>
-<li>Type: Strimg</li>
+<li>Type: String</li>
 </ul>
 <br>
