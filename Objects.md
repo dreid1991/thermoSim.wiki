@@ -47,3 +47,23 @@
 <li>Type: Number </li>
 </ul>
 <br>
+
+* Initial pressure: 
+<ul>
+<li>Sets the initial pressure of the piston in bar.</li>
+<li>Optional</li>
+<li>Defaults to: 2 bar</li>
+<li>Code: 'init'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Make slider: 
+<ul>
+<li>Sets if the piston will make a slider to change pressure</li>
+<li>Optional</li>
+<li>Defaults to: 15 bar</li>
+<li>Code: 'max'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
