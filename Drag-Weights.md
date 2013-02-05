@@ -28,23 +28,23 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Minimum pressure: 
+* Initial pressure: 
 <ul>
-<li>Sets the minimum pressure the piston will go to in bar.</li>
+<li>Sets the pressure applied by just the container.  This can be zero if used with something else that applies a pressure like the [piston | Piston].  </li>
 <li>Optional</li>
-<li>Defaults to: 2 bar</li>
-<li>Code: 'min'. </li>
+<li>Defaults to: 1 bar</li>
+<li>Code: 'pInit'. </li>
 <li>Type: Number </li>
 </ul>
 <br>
 
-* Maximum pressure: 
+* Weight definitions: 
 <ul>
-<li>Sets the maximum pressure the piston will go to in bar.</li>
-<li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
-<li>Type: Number </li>
+<li>Defines the weights available.</li>
+<li>Required</li>
+<li>Code: 'weightDefs'. </li>
+<li>Type: Array</li>
+<li>Format: [{count: (# weights), pressure: (pressure per weight, in bar)}, ...]</li>
 </ul>
 <br>
 
