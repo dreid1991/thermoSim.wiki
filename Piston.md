@@ -8,6 +8,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `handle: 'theHugePiston'`
 <br>
 
 * ###Clean up with: 
@@ -18,6 +19,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'cleanUpWith'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `cleanUpWith: 'section'`
 <br>
 
 * ###Wall info: 
@@ -28,6 +30,9 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'wallInfo'. </li>
 <li>Type: String or int </li>
 </ul>
+Example: `wallInfo: 'wall-e'`
+<br>
+Example: `wallInfo: 2`
 <br>
 
 * ###Minimum pressure: 
@@ -38,6 +43,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'min'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `min: .5`
 <br>
 
 * ###Maximum pressure: 
@@ -48,6 +54,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'max'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `max: 5`
 <br>
 
 * ###Initial pressure: 
@@ -58,16 +65,18 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Code: 'init'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `init: 2`
 <br>
 
 * ###Make slider: 
 <ul>
 <li>Sets if the piston will make a slider to change pressure</li>
 <li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
-<li>Type: Number </li>
+<li>Defaults to: true</li>
+<li>Code: 'makeSlider'. </li>
+<li>Type: Boolean</li>
 </ul>
+Example: `makeSlider: false`
 <br>
 
 ## Commands
