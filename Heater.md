@@ -7,6 +7,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `handle: 'heatyTHeater'`
 <br>
 
 * ###Clean up with: 
@@ -17,6 +18,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'cleanUpWith'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `cleanUpWith: 'prompt'`
 <br>
 
 * ###Wall info: 
@@ -27,6 +29,9 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'wallInfo'. </li>
 <li>Type: String or int </li>
 </ul>
+Example: `wallInfo: 'aWallHandle'`
+<br>
+Example: `wallInfo: 0`
 <br>
 
 * ###Position: 
@@ -37,6 +42,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'pos'. </li>
 <li>Type: [[Point]]</li>
 </ul>
+Example: `pos: P(300, 200)`
 <br>
 
 * ###Dimensions: 
@@ -47,6 +53,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'dims'. </li>
 <li>Type: [[Vector]]</li>
 </ul>
+Example: `dims: V(80, 40)`
 <br>
 
 * ###Rotation: 
@@ -57,6 +64,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'rotation'. </li>
 <li>Type: Number</li>
 </ul>
+Example: `rotation: Math.PI/2`
 <br>
 
 
@@ -66,8 +74,9 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Optional</li>
 <li>Defaults to: true</li>
 <li>Code: 'makeSlider'. </li>
-<li>Type: Number </li>
+<li>Type: Boolean</li>
 </ul>
+Example: `makeSlider: false`
 <br>
 
 * ###Initial temperature: 
@@ -78,6 +87,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'temp'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `temp: 5`
 <br>
 
 * ###Maximum temperature magnitude: 
@@ -85,9 +95,10 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Sets the maximum and minimum temperature the heater can reach</li>
 <li>Optional</li>
 <li>Defaults to: 35</li>
-<li>Code: 'temp'. </li>
+<li>Code: 'tempMax'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `tempMax: 20`
 <br>
 
 * ###Default color: 
@@ -98,6 +109,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'colDefault'. </li>
 <li>Type: [[Color]]</li>
 </ul>
+Example: `colDefault: Col(100, 200, 100)`
 <br>
 
 * ###Hot color: 
@@ -108,6 +120,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'colMax'. </li>
 <li>Type: [[Color]]</li>
 </ul>
+Example: `colMax: Col(255, 100, 100)`
 <br>
 
 * ###Cold color: 
@@ -118,6 +131,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <li>Code: 'colMin'. </li>
 <li>Type: [[Color]]</li>
 </ul>
+Example: `colMax: Col(100, 100, 255)`
 <br>
 
 ## Commands
