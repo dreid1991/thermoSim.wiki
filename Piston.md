@@ -1,5 +1,5 @@
 Creates a piston on a given wall.  Pressure is variable.  Also creates a readout called 'pistonReadout' + handle.  The readout is located in the piston.
-# Attributes
+## Attributes
 
 * Handle: 
 <ul>
@@ -70,7 +70,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-# Commands
+## Commands
 * Remove: 
 <ul>
 <li>Removes the object</li>
