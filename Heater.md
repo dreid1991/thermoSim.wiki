@@ -1,5 +1,4 @@
-Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  A temperature of 0 will have no effect on the system.  Positive and negative temperatures add or remove heat proportional to their magnitude.  
-# Attributes
+Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  On impact, the heater changes the dot's temperature by the heater's temperature.  If the temperature is zero, it will have no effect.  Positive temperatures add energy and negative temperatures remove.  
 
 * Handle: 
 <ul>
@@ -65,9 +64,59 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <ul>
 <li>Sets if the heater will make a slider to change its temperature</li>
 <li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
+<li>Defaults to: true</li>
+<li>Code: 'makeSlider'. </li>
 <li>Type: Number </li>
+</ul>
+<br>
+
+* Initial temperature: 
+<ul>
+<li>Sets the initial temperature of the heater</li>
+<li>Optional</li>
+<li>Defaults to: 0</li>
+<li>Code: 'temp'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Maximum temperature magnitude: 
+<ul>
+<li>Sets the maximum and minimum temperature the heater can reach</li>
+<li>Optional</li>
+<li>Defaults to: 35</li>
+<li>Code: 'temp'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Default color: 
+<ul>
+<li>Sets the color at temp = 0</li>
+<li>Optional</li>
+<li>Defaults to: Col(100, 100, 100)</li>
+<li>Code: 'colDefault'. </li>
+<li>Type: [[Color]]</li>
+</ul>
+<br>
+
+* Hot color: 
+<ul>
+<li>Sets the color at temp = max</li>
+<li>Optional</li>
+<li>Defaults to: Col(200, 0, 0)</li>
+<li>Code: 'colMax'. </li>
+<li>Type: [[Color]]</li>
+</ul>
+<br>
+
+* Cold color: 
+<ul>
+<li>Sets the color at temp = min</li>
+<li>Optional</li>
+<li>Defaults to: Col(0, 0, 200)</li>
+<li>Code: 'colMin'. </li>
+<li>Type: [[Color]]</li>
 </ul>
 <br>
 
