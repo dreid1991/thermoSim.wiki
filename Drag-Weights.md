@@ -25,7 +25,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 <li>Required.</li>
 <li>Choices: wall's handle, wall's index</li>
 <li>Code: 'wallInfo'. </li>
-<li>Type: String or int </li>
+<li>Type: String or int. </li>
 </ul>
 <br>
 
