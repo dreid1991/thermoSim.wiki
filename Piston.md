@@ -1,7 +1,7 @@
 Creates a piston on a given wall.  Pressure is variable.  Also creates a readout called 'pistonReadout' + handle.  The readout is located in the piston.
 ## Attributes
 
-* Handle: 
+* ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
@@ -10,7 +10,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Clean up with: 
+* ###Clean up with: 
 <ul>
 <li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
 <li>Optional.</li>
@@ -20,7 +20,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Wall info: 
+* ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
 <li>Required.</li>
@@ -30,7 +30,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Minimum pressure: 
+* ###Minimum pressure: 
 <ul>
 <li>Sets the minimum pressure the piston will go to in bar.</li>
 <li>Optional</li>
@@ -40,7 +40,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Maximum pressure: 
+* ###Maximum pressure: 
 <ul>
 <li>Sets the maximum pressure the piston will go to in bar.</li>
 <li>Optional</li>
@@ -50,7 +50,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Initial pressure: 
+* ###Initial pressure: 
 <ul>
 <li>Sets the initial pressure of the piston in bar.</li>
 <li>Optional</li>
@@ -60,7 +60,7 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 </ul>
 <br>
 
-* Make slider: 
+* ###Make slider: 
 <ul>
 <li>Sets if the piston will make a slider to change pressure</li>
 <li>Optional</li>
