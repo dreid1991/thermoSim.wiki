@@ -99,6 +99,36 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
+* Bin y coordinate: 
+<ul>
+<li>Sets the y coordinate for the bottom of the bins.</li>
+<li>Optional</li>
+<li>Defaults to: Canvas height - 15 px</li>
+<li>Code: 'binY'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Block color: 
+<ul>
+<li>Sets the color of the blocks</li>
+<li>Optional</li>
+<li>Defaults to: Col(225, 165, 75)</li>
+<li>Code: 'blockCol'. </li>
+<li>Type: [[Color]] </li>
+</ul>
+<br>
+
+* Bin color: 
+<ul>
+<li>Sets the color of the bins</li>
+<li>Optional</li>
+<li>Defaults to: Col(150, 150, 150)</li>
+<li>Code: 'binCol'. </li>
+<li>Type: [[Color]] </li>
+</ul>
+<br>
+
 # Commands
 * Remove: 
 <ul>
