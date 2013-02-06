@@ -69,3 +69,11 @@ Creates a piston on a given wall.  Pressure is variable.  Also creates a readout
 <li>Type: Number </li>
 </ul>
 <br>
+
+# Commands
+* Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
