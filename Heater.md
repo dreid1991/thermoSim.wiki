@@ -1,6 +1,6 @@
 Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  On impact, the heater changes the dot's temperature by the heater's temperature.  If the temperature is zero, it will have no effect.  Positive temperatures add energy and negative temperatures remove.  
 ## Attributes
-* Handle: 
+* ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
@@ -9,7 +9,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Clean up with: 
+* ###Clean up with: 
 <ul>
 <li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
 <li>Optional.</li>
@@ -19,7 +19,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Wall info: 
+* ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Q is automatically recorded for that wall.</li>
 <li>Required.</li>
@@ -29,7 +29,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Position: 
+* ###Position: 
 <ul>
 <li>Sets where the upper-left corner of the heater is located</li>
 <li>Optional</li>
@@ -39,7 +39,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Dimensions: 
+* ###Dimensions: 
 <ul>
 <li>Sets the heater's coil dimensions, with dx being the length, dy being the height</li>
 <li>Optional</li>
@@ -49,7 +49,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Rotation: 
+* ###Rotation: 
 <ul>
 <li>Sets the heater's angle, in radians</li>
 <li>Optional</li>
@@ -60,7 +60,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 <br>
 
 
-* Make slider: 
+* ###Make slider: 
 <ul>
 <li>Sets if the heater will make a slider to change its temperature</li>
 <li>Optional</li>
@@ -70,7 +70,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Initial temperature: 
+* ###Initial temperature: 
 <ul>
 <li>Sets the initial temperature of the heater</li>
 <li>Optional</li>
@@ -80,7 +80,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Maximum temperature magnitude: 
+* ###Maximum temperature magnitude: 
 <ul>
 <li>Sets the maximum and minimum temperature the heater can reach</li>
 <li>Optional</li>
@@ -90,7 +90,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Default color: 
+* ###Default color: 
 <ul>
 <li>Sets the color at temp = 0</li>
 <li>Optional</li>
@@ -100,7 +100,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Hot color: 
+* ###Hot color: 
 <ul>
 <li>Sets the color at temp = max</li>
 <li>Optional</li>
@@ -110,7 +110,7 @@ Creates a heater to heat or cool the system.  Automatically records Q for assign
 </ul>
 <br>
 
-* Cold color: 
+* ###Cold color: 
 <ul>
 <li>Sets the color at temp = min</li>
 <li>Optional</li>
