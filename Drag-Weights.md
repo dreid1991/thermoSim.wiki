@@ -1,15 +1,16 @@
 Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]]
-# Attributes
-* Handle: 
+## Attributes
+* ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `handle: 'sirDragWeight'`
 <br>
 
-* Clean up with: 
+* ###Clean up with: 
 <ul>
 <li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
 <li>Optional.</li>
@@ -19,7 +20,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Wall info: 
+* ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
 <li>Required.</li>
@@ -29,7 +30,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Initial pressure: 
+* ###Initial pressure: 
 <ul>
 <li>Sets the pressure applied by just the container.  This can be zero if used with something else that applies a pressure like the [piston | Piston].  </li>
 <li>Optional</li>
@@ -39,7 +40,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Weight definitions: 
+* ###Weight definitions: 
 <ul>
 <li>Defines the weights available.</li>
 <li>Required</li>
@@ -49,7 +50,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Display text: 
+* ###Display text: 
 <ul>
 <li>Sets whether the pressure per block is displayed above each bin</li>
 <li>Optional</li>
@@ -59,7 +60,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Bin height: 
+* ###Bin height: 
 <ul>
 <li>Sets how tall the bins are, in pixels</li>
 <li>Optional</li>
@@ -69,17 +70,8 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Bin height: 
-<ul>
-<li>Sets how tall the bins are, in pixels</li>
-<li>Optional</li>
-<li>Defaults to: 45 px</li>
-<li>Code: 'binHeaight'. </li>
-<li>Type: Number </li>
-</ul>
-<br>
 
-* Weight specific volume: 
+* ###Weight specific volume: 
 <ul>
 <li>Specific volume for the weights.  Higher number -> less dense.</li>
 <li>Optional</li>
@@ -89,7 +81,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Weight movement speed: 
+* ###Weight movement speed: 
 <ul>
 <li>Sets how quickly the weights move between bins.</li>
 <li>Optional</li>
@@ -99,7 +91,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Bin y coordinate: 
+* ###Bin y coordinate: 
 <ul>
 <li>Sets the y coordinate for the bottom of the bins.</li>
 <li>Optional</li>
@@ -109,7 +101,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Block color: 
+* ###Block color: 
 <ul>
 <li>Sets the color of the blocks</li>
 <li>Optional</li>
@@ -119,7 +111,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Bin color: 
+* ###Bin color: 
 <ul>
 <li>Sets the color of the bins</li>
 <li>Optional</li>
@@ -129,22 +121,22 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-# Commands
-* Remove: 
+## Commands
+* ###Remove: 
 <ul>
 <li>Removes the object</li>
 <li>Code: 'remove'. </li>
 </ul>
 <br>
 
-* Freeze: 
+* ###Freeze: 
 <ul>
 <li>Freezes the object.  Weights cannot be added or removed when frozen.</li>
 <li>Code: 'freeze'. </li>
 </ul>
 <br>
 
-* Unfreeze: 
+* ###Unfreeze: 
 <ul>
 <li>Unfreezes the object.  Weights can be added or removed.</li>
 <li>Code: 'unfreeze'. </li>
