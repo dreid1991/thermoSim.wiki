@@ -48,22 +48,52 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 </ul>
 <br>
 
-* Initial pressure: 
+* Display text: 
 <ul>
-<li>Sets the initial pressure of the piston in bar.</li>
+<li>Sets whether the pressure per block is displayed above each bin</li>
 <li>Optional</li>
-<li>Defaults to: 2 bar</li>
-<li>Code: 'init'. </li>
+<li>Defaults to: true</li>
+<li>Code: 'displayText'. </li>
+<li>Type: Boolean</li>
+</ul>
+<br>
+
+* Bin height: 
+<ul>
+<li>Sets how tall the bins are, in pixels</li>
+<li>Optional</li>
+<li>Defaults to: 45 px</li>
+<li>Code: 'binHeaight'. </li>
 <li>Type: Number </li>
 </ul>
 <br>
 
-* Make slider: 
+* Bin height: 
 <ul>
-<li>Sets if the piston will make a slider to change pressure</li>
+<li>Sets how tall the bins are, in pixels</li>
 <li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
+<li>Defaults to: 45 px</li>
+<li>Code: 'binHeaight'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Weight specific volume: 
+<ul>
+<li>Specific volume for the weights.  Higher number -> less dense.</li>
+<li>Optional</li>
+<li>Defaults to: 70</li>
+<li>Code: 'weightScalar'. </li>
+<li>Type: Number </li>
+</ul>
+<br>
+
+* Weight movement speed: 
+<ul>
+<li>Sets how quickly the weights move between bins.</li>
+<li>Optional</li>
+<li>Defaults to: 20 px/turn</li>
+<li>Code: 'moveSpeed'. </li>
 <li>Type: Number </li>
 </ul>
 <br>
