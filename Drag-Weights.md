@@ -30,6 +30,7 @@ Example: `cleanUpWith: 'section'`
 <li>Type: String or int. </li>
 </ul>
 Example: `wallInfo: 'thatOneWallHandle'`
+<br>
 Example: `wallInfo: 0` (the index)
 <br>
 
