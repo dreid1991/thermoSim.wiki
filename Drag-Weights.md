@@ -18,6 +18,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'cleanUpWith'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `cleanUpWith: 'section'`
 <br>
 
 * ###Wall info: 
@@ -28,6 +29,8 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'wallInfo'. </li>
 <li>Type: String or int. </li>
 </ul>
+Example: `wallInfo: 'thatOneWallHandle'`
+Example: `wallInfo: 0` (the index)
 <br>
 
 * ###Initial pressure: 
@@ -38,6 +41,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'pInit'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `pInit: 2`
 <br>
 
 * ###Weight definitions: 
@@ -48,6 +52,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Type: Array</li>
 <li>Format: [{count: (# weights), pressure: (pressure per weight, in bar)}, ...]</li>
 </ul>
+Example: `weightDefs: [{count: 4, pressure: 1}, {count: 8, pressure .5}]`
 <br>
 
 * ###Display text: 
@@ -58,6 +63,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'displayText'. </li>
 <li>Type: Boolean</li>
 </ul>
+Example: `displayText: false`
 <br>
 
 * ###Bin height: 
@@ -68,6 +74,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'binHeaight'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `binHeight: 80`
 <br>
 
 
@@ -79,6 +86,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'weightScalar'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `weightScalar: 50`
 <br>
 
 * ###Weight movement speed: 
@@ -89,6 +97,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'moveSpeed'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `moveSpeed: 30`
 <br>
 
 * ###Bin y coordinate: 
@@ -99,6 +108,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'binY'. </li>
 <li>Type: Number </li>
 </ul>
+Example: `binY: 400`
 <br>
 
 * ###Block color: 
@@ -109,6 +119,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'blockCol'. </li>
 <li>Type: [[Color]] </li>
 </ul>
+Example: `blockCol: Col(0, 200, 200)`
 <br>
 
 * ###Bin color: 
@@ -119,6 +130,7 @@ Example: `handle: 'sirDragWeight'`
 <li>Code: 'binCol'. </li>
 <li>Type: [[Color]] </li>
 </ul>
+Example: `binCol: Col(200, 200, 0)`
 <br>
 
 ## Commands
