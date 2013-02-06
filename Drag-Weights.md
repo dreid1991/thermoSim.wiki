@@ -1,4 +1,5 @@
 Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]]
+# Attributes
 * Handle: 
 <ul>
 <li>What the object is called internally.</li>
@@ -95,5 +96,27 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 <li>Defaults to: 20 px/turn</li>
 <li>Code: 'moveSpeed'. </li>
 <li>Type: Number </li>
+</ul>
+<br>
+
+# Commands
+* Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
+
+* Freeze: 
+<ul>
+<li>Freezes the object.  Weights cannot be added or removed when frozen.</li>
+<li>Code: 'freeze'. </li>
+</ul>
+<br>
+
+* Unfreeze: 
+<ul>
+<li>Unfreezes the object.  Weights can be added or removed.</li>
+<li>Code: 'unfreeze'. </li>
 </ul>
 <br>
