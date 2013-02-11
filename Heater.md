@@ -135,9 +135,14 @@ Example: `colMax: Col(100, 100, 255)`
 <br>
 
 ## Commands
-* Remove: 
+
+
+
+* ###Remove: 
 <ul>
 <li>Removes the object</li>
 <li>Code: 'remove'. </li>
 </ul>
 <br>
+
+* ###
