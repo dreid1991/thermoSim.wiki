@@ -1,5 +1,5 @@
 A draggable arrow used to expand or compress the system.  Moves at a constant speed.  System volume is fixed on arrival.
-
+##Attributes
 * ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
@@ -8,8 +8,8 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 <li>Type: String. </li>
 </ul>
 <br>
-
-* Clean up with: 
+Example: `handle: 'compyT'`
+* ###Clean up with: 
 <ul>
 <li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
 <li>Optional.</li>
@@ -18,8 +18,8 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 <li>Type: String. </li>
 </ul>
 <br>
-
-* Wall info: 
+Example: `cleanUpWith: 'section'`
+* ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
 <li>Required.</li>
@@ -28,7 +28,7 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 <li>Type: String or int </li>
 </ul>
 <br>
-
+Example: `wallInfo: 'aWallHandle'`
 * Compression speed: 
 <ul>
 <li>Sets how quickly the wall moves to the new set point in pixels per turn.  1.5 -> ~ 1'' on the screen/sec</li>
