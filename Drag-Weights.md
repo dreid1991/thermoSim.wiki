@@ -1,5 +1,6 @@
 Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]].
-
+<p>
+Example:
 ```
 {
     type: 'DragWeights', 
@@ -14,6 +15,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
     }
 }
 ```
+</p>
 ## Attributes
 * ###Handle: 
 <ul>
