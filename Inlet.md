@@ -1,4 +1,6 @@
-Makes 
+Makes a gas inlet on the specified wall.  The inlet can add any number of gases at any molar flow rates.  The flow rates can be controlled by an optional slider.
+<br>
+Note: If depth > 0, four new points will be splices into the wall.  This could affect where things such as the heater or other flows are placed.  List things such as heaters (which between points 2 and 3 unless otherwise specified) first.
 ## Attributes
 
 * ###Handle: 
@@ -8,7 +10,7 @@ Makes
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
-Example: `handle: 'theHugePiston'`
+Example: `handle: 'sirInny'`
 <br>
 
 * ###Clean up with: 
@@ -35,42 +37,42 @@ Example: `wallInfo: 'wall-e'`
 Example: `wallInfo: 2`
 <br>
 
-* ###Minimum pressure: 
+* ###Width: 
 <ul>
-<li>Sets the minimum pressure the piston will go to in bar.</li>
+<li>Sets the inlet width, in pixels.  Does not affect flow rate.</li>
 <li>Optional</li>
-<li>Defaults to: 2 bar</li>
-<li>Code: 'min'. </li>
+<li>Defaults to: 30 px</li>
+<li>Code: 'width'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `min: .5`
+Example: `width: 50`
 <br>
 
-* ###Maximum pressure: 
+* ###Depth: 
 <ul>
-<li>Sets the maximum pressure the piston will go to in bar.</li>
+<li>Sets the inlet depth, in pixels.  Does not affect flow rate.</li>
 <li>Optional</li>
-<li>Defaults to: 15 bar</li>
-<li>Code: 'max'. </li>
+<li>Defaults to: 20 px</li>
+<li>Code: 'depth'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `max: 5`
+Example: `width: 10`
 <br>
 
-* ###Initial pressure: 
+* ###Initial fraction open: 
 <ul>
-<li>Sets the initial pressure of the piston in bar.</li>
+<li>Sets the initial fraction that the inlet is open.</li>
 <li>Optional</li>
-<li>Defaults to: 2 bar</li>
-<li>Code: 'init'. </li>
+<li>Defaults to: 1</li>
+<li>Code: 'fracOpen'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `init: 2`
+Example: `fracOpen: .5`
 <br>
 
 * ###Make slider: 
 <ul>
-<li>Sets if the piston will make a slider to change pressure</li>
+<li>Sets if the inlet will have a slider to control flow rate.  The slider changes the fraction open the valve is.</li>
 <li>Optional</li>
 <li>Defaults to: true</li>
 <li>Code: 'makeSlider'. </li>
@@ -79,16 +81,15 @@ Example: `init: 2`
 Example: `makeSlider: false`
 <br>
 
-* ### [[Compression mode]]
+* ### Gas flows:
 <ul>
-<li>Set if the wall motion is damped or not.</li>
-<li>Optional</li>
-<li>Defaults to: 'cpAdiabaticDamped'</li>
-<li>Code: 'compMode'</li>
-<li>Type: String</li>
-<li>Options: 'cpAdiabaticDamped', 'cpAdiabatic'</li>
+<li>Describes the inlet gas.</li>
+<li>Required</li>
+<li>Code: 'flows'</li>
+<li>Type: Array</li>
+<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]
 </ul>
-Example: `compMode: 'cpAdiabaticDamped'`
+Example: `[{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
 <br>
 
 ## Commands
@@ -99,6 +100,7 @@ Example: `compMode: 'cpAdiabaticDamped'`
 <ul>
 <li>Removes the object</li>
 <li>Code: 'remove'. </li>
+<li>Note: Just stops the flow, doesn't remove the points.</li>
 </ul>
 <br>
 
