@@ -1,4 +1,4 @@
-Creates a set of clamps that stop the wall when a clamp is reached.  Used in conjunction with constant pressure compressions such as the [[drag weights|DragWeights]] or [[piston|Piston]].  The wall is clamped at its initial position.  When the active clamp is released, any but the releasing clamp will catch the wall when it passes.  
+Creates a set of clamps that stop the wall when a clamp is reached.  Used in conjunction with constant pressure compressions such as the [[drag weights|Drag Weights]] or [[piston|Piston]].  The wall is clamped at its initial position.  When the active clamp is released, any but the releasing clamp will catch the wall when it passes.  
 
 For example, I could have a wall with an initial y value of 30 px and I could make a clamp at a y value of 200 px.  The wall would be clamps when the simulation loaded.  When the user clicks 'release', the wall will be free to move with constant pressure and will only be clamped if it reaches 200 px.  At that point, it can be released again and will only be clamped if the wall reaches 30 px. 
 
