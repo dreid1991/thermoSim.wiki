@@ -1,5 +1,19 @@
 Objects interact with the system and molecules within it.  
 <p>
+* [[Drag Weights]]
+* [[Piston]]
+* [[Heater]]
+* [[Sandbox]]
+* [[Compression Arrow]]
+* [[Temperature Changer]]
+* [[RMS Changer]]
+* [[Stops]]
+* [[Clamps]]
+* [[Inlet]]
+* [[Outlet]]
+* [[Tracer]]
+</p>
+<p>
 Example:
 This `objs` creates puts a heater in wall `'left'` and wall `'right'`, and a piston and drag weights on wall `'right'`.  Adding the piston and drag weights make `'right'` into a constant pressure container. 
 ```
@@ -33,21 +47,9 @@ objs: [
 		weightScalar:70, 
 		displayText:true, 
 		pInit:0, 
-		pistonOffset:V(130,-41
+		pistonOffset:V(130,-41)
 		}
 	}
 ]
 ```
 </p>
-* [[Drag Weights]]
-* [[Piston]]
-* [[Heater]]
-* [[Sandbox]]
-* [[Compression Arrow]]
-* [[Temperature Changer]]
-* [[RMS Changer]]
-* [[Stops]]
-* [[Clamps]]
-* [[Inlet]]
-* [[Outlet]]
-* [[Tracer]]
