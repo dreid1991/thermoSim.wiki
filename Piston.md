@@ -83,7 +83,7 @@ Example: `makeSlider: false`
 <ul>
 <li>Set if the wall motion is damped or not.</li>
 <li>Optional</li>
-<li>Defaults to: cpAdiabaticDamped</li>
+<li>Defaults to: 'cpAdiabaticDamped'</li>
 <li>Code: 'compMode'</li>
 <li>Type: String</li>
 <li>Options: 'cpAdiabaticDamped', 'cpAdiabatic'</li>
