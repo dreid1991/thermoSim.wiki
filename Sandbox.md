@@ -1,5 +1,7 @@
-Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]]
+Creates a bin that sand can be added to or removed from with buttons.  Initial values and bounds are set as pressures rather than masses.
+
 ## Attributes
+
 * ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
@@ -7,7 +9,7 @@ Creates weights in bins that the user can drag onto containers.  This can be use
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
-Example: `handle: 'sirDragWeight'`
+Example: `handle: 'misterBox'`
 <br>
 
 * ###Clean up with: 
@@ -27,131 +29,65 @@ Example: `cleanUpWith: 'section'`
 <li>Required.</li>
 <li>Choices: wall's handle, wall's index</li>
 <li>Code: 'wallInfo'. </li>
-<li>Type: String or int. </li>
+<li>Type: String or int </li>
 </ul>
-Example: `wallInfo: 'thatOneWallHandle'`
+Example: `wallInfo: 'theWall'`
+
 <br>
-Example: `wallInfo: 0` (the index)
+
+* ###Minimum pressure: 
+<ul>
+<li>Sets the minimum pressure the piston will go to in bar.</li>
+<li>Optional</li>
+<li>Defaults to: 0.5 bar</li>
+<li>Code: 'min'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `min: .5`
+<br>
+
+* ###Maximum pressure: 
+<ul>
+<li>Sets the maximum pressure the sandbox will apply in bar.</li>
+<li>Optional</li>
+<li>Defaults to: 15 bar</li>
+<li>Code: 'max'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `max: 5`
 <br>
 
 * ###Initial pressure: 
 <ul>
-<li>Sets the pressure applied by just the container.  This can be zero if used with something else that applies a pressure like the [piston | Piston].  </li>
+<li>Sets the initial pressure of the piston in bar.</li>
 <li>Optional</li>
-<li>Defaults to: 1 bar</li>
-<li>Code: 'pInit'. </li>
+<li>Defaults to: 2 bar</li>
+<li>Code: 'init'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `pInit: 2`
+Example: `init: 2`
 <br>
 
-* ###Weight definitions: 
+* ###Initial pressure: 
 <ul>
-<li>Defines the weights available.</li>
-<li>Required</li>
-<li>Code: 'weightDefs'. </li>
-<li>Type: Array</li>
-<li>Format: [{count: (# weights), pressure: (pressure per weight, in bar)}, ...]</li>
-</ul>
-Example: `weightDefs: [{count: 4, pressure: 1}, {count: 8, pressure .5}]`
-<br>
-
-* ###Display text: 
-<ul>
-<li>Sets whether the pressure per block is displayed above each bin</li>
+<li>Sets the initial pressure of the piston in bar.</li>
 <li>Optional</li>
-<li>Defaults to: true</li>
-<li>Code: 'displayText'. </li>
-<li>Type: Boolean</li>
-</ul>
-Example: `displayText: false`
-<br>
-
-* ###Bin height: 
-<ul>
-<li>Sets how tall the bins are, in pixels</li>
-<li>Optional</li>
-<li>Defaults to: 45 px</li>
-<li>Code: 'binHeaight'. </li>
+<li>Defaults to: 2 bar</li>
+<li>Code: 'init'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `binHeight: 80`
+Example: `init: 2`
 <br>
 
-
-* ###Weight specific volume: 
+## [[Compression mode]]
+* Remove: 
 <ul>
-<li>Specific volume for the weights.  Higher number -> less dense.</li>
+<li>Set if the wall motion is damped or not.</li>
 <li>Optional</li>
-<li>Defaults to: 70</li>
-<li>Code: 'weightScalar'. </li>
-<li>Type: Number </li>
+<li>Defaults to: cpAdiabaticDamped</li>
+<li>Code: 'compMode'</li>
+<li>Type: String</li>
+<li>Options: 'cpAdiabaticDamped', 'cpAdiabatic'</li>
 </ul>
-Example: `weightScalar: 50`
-<br>
-
-* ###Weight movement speed: 
-<ul>
-<li>Sets how quickly the weights move between bins.</li>
-<li>Optional</li>
-<li>Defaults to: 20 px/turn</li>
-<li>Code: 'moveSpeed'. </li>
-<li>Type: Number </li>
-</ul>
-Example: `moveSpeed: 30`
-<br>
-
-* ###Bin y coordinate: 
-<ul>
-<li>Sets the y coordinate for the bottom of the bins.</li>
-<li>Optional</li>
-<li>Defaults to: Canvas height - 15 px</li>
-<li>Code: 'binY'. </li>
-<li>Type: Number </li>
-</ul>
-Example: `binY: 400`
-<br>
-
-* ###Block color: 
-<ul>
-<li>Sets the color of the blocks</li>
-<li>Optional</li>
-<li>Defaults to: Col(225, 165, 75)</li>
-<li>Code: 'blockCol'. </li>
-<li>Type: [[Color]] </li>
-</ul>
-Example: `blockCol: Col(0, 200, 200)`
-<br>
-
-* ###Bin color: 
-<ul>
-<li>Sets the color of the bins</li>
-<li>Optional</li>
-<li>Defaults to: Col(150, 150, 150)</li>
-<li>Code: 'binCol'. </li>
-<li>Type: [[Color]] </li>
-</ul>
-Example: `binCol: Col(200, 200, 0)`
-<br>
-
-## Commands
-* ###Remove: 
-<ul>
-<li>Removes the object</li>
-<li>Code: 'remove'. </li>
-</ul>
-<br>
-
-* ###Freeze: 
-<ul>
-<li>Freezes the object.  Weights cannot be added or removed when frozen.</li>
-<li>Code: 'freeze'. </li>
-</ul>
-<br>
-
-* ###Unfreeze: 
-<ul>
-<li>Unfreezes the object.  Weights can be added or removed.</li>
-<li>Code: 'unfreeze'. </li>
-</ul>
+Example: `compMode: cpAdiabaticDamped`
 <br>
