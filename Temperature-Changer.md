@@ -34,6 +34,18 @@ Example: `cleanUpWith: 'section'`
 Example: `min: 30`
 <br>
 
+* ###[[Molecule information]]: 
+<ul>
+<li>Sets which molecules' temperature is changes.</li>
+<li>Optional</li>
+<li>Defaults to: all molecules affected</li>
+<li>Code: 'info'. </li>
+<li>Type: Object </li>
+<li>Format: {spcName: (name), tag: (tag)}
+</ul>
+Example: `{spcName: 'spc1', tag: 'right'}`
+<br>
+
 * ###Maximum temperature: 
 <ul>
 <li>Sets the maximum temperature the slider will go to in Kelvin.</li>
@@ -45,6 +57,7 @@ Example: `min: 30`
 </ul>
 Example: `min: 30`
 <br>
+
 * ###Slider position: 
 <ul>
 <li>Sets the position of the slider</li>
