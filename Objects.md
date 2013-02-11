@@ -22,8 +22,8 @@ objs: [
 	attrs: {
 		handle: 'RightPiston', 
 		wallInfo: 'right', 
-		min:'get(goo, float, 2, 1, 1000)', 
-		init:'get(goo, float, 2, 1, 1000)', 
+		min:'2', 
+		init:'5', 
 		max:7, 
 		makeSlider:false
 		}
