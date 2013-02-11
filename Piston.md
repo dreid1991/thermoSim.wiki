@@ -1,4 +1,22 @@
 Creates a piston on a given wall.  Pressure is variable.  Also creates a readout called 'pistonReadout' + handle.  The readout is located in the piston.
+
+<p>
+Example:
+```
+{
+    type: 'Piston', 
+    attrs: {
+        handle: 'RightPiston', 
+        wallInfo: 'right', 
+        min: 2, 
+        init: 3, 
+        max:7, 
+        makeSlider: false}}
+    }
+}
+```
+</p>
+
 ## Attributes
 
 * ###Handle: 
