@@ -75,3 +75,11 @@ Example: `stop: false`
 </ul>
 <br>
 Example: `compMode: isothermal`
+
+## Commands
+* Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
