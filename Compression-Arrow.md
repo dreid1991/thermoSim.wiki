@@ -1,6 +1,6 @@
 A draggable arrow used to expand or compress the system.  Moves at a constant speed.  System volume is fixed on arrival.
 
-* Handle: 
+* ###Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
