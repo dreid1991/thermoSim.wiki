@@ -1,3 +1,21 @@
+<p>
+Example:
+```
+{
+    type: 'RMSChanger', 
+    attrs: {
+        handle: 'changer1', 
+        info: {tag: 'left'} 
+//will change the RMS of all dots with tag left.  
+//I could add a spcName and then it would only change RMS of dots of that species with that tag. 
+        min: 2, 
+        init: 3, 
+        max:7
+     }
+}
+```
+</p>
+
 Creates as slider that changes the selected molecules' RMS to the slider's value.  The speeds in this may not be correlated correctly.  
 ## Attributes
 
