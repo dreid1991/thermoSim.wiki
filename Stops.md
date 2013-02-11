@@ -6,7 +6,7 @@ Example:
 {
     type: 'Stops', 
     attrs: {
-        handle: 'RightPiston', 
+        handle: 'misterStopper', 
         wallInfo: 'right', 
         stopPt: {vol: 5}, 
         draw: false
