@@ -1,3 +1,4 @@
+Creates as slider that changes the selected molecules' RMS to the slider's value.  The speeds in this may not be correlated correctly.  
 <p>
 Example:
 ```
@@ -16,7 +17,7 @@ Example:
 ```
 </p>
 
-Creates as slider that changes the selected molecules' RMS to the slider's value.  The speeds in this may not be correlated correctly.  
+
 ## Attributes
 
 * ###Handle: 
