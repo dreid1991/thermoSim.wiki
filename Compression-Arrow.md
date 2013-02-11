@@ -71,6 +71,7 @@ Example: `stop: false`
 <li>Defaults to: 'adiabatic'</li>
 <li>Code: 'compMode'. </li>
 <li>Type: String</li>
+<li>Note: isothermal may not work.</li>
 </ul>
 <br>
 Example: `compMode: isothermal`
