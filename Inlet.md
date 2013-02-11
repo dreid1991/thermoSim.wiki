@@ -37,6 +37,17 @@ Example: `wallInfo: 'wall-e'`
 Example: `wallInfo: 2`
 <br>
 
+* ### Gas flows:
+<ul>
+<li>Describes the inlet gas.</li>
+<li>Required</li>
+<li>Code: 'flows'</li>
+<li>Type: Array</li>
+<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]
+</ul>
+Example: `[{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
+<br>
+
 * ###Width: 
 <ul>
 <li>Sets the inlet width, in pixels.  Does not affect flow rate.</li>
@@ -81,16 +92,7 @@ Example: `fracOpen: .5`
 Example: `makeSlider: false`
 <br>
 
-* ### Gas flows:
-<ul>
-<li>Describes the inlet gas.</li>
-<li>Required</li>
-<li>Code: 'flows'</li>
-<li>Type: Array</li>
-<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]
-</ul>
-Example: `[{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
-<br>
+
 
 ## Commands
 
