@@ -1,4 +1,4 @@
-Creates as slider that changes the selected molecules' RMS to the slider's value.  The speeds in this may not be correlated correctly.  
+Creates as slider that changes the selected molecules' RMS to the slider's value.  The initial value of the slider is the selected dots' RMS.   The speeds in this may not be correlated correctly.  If someone needs to use this, let me know and I'll make sure it works.
 <p>
 Example:
 ```
@@ -10,7 +10,6 @@ Example:
 //will change the RMS of all dots with tag left.  
 //I could add a spcName and then it would only change RMS of dots of that species with that tag. 
         min: 2, 
-        init: 3, 
         max:7
      }
 }
