@@ -133,7 +133,17 @@ Example: `blockCol: Col(0, 200, 200)`
 </ul>
 Example: `binCol: Col(200, 200, 0)`
 <br>
-
+* ### [[Compression mode]]
+<ul>
+<li>Set if the wall motion is damped or not.</li>
+<li>Optional</li>
+<li>Defaults to: 'cpAdiabaticDamped'</li>
+<li>Code: 'compMode'</li>
+<li>Type: String</li>
+<li>Options: 'cpAdiabaticDamped', 'cpAdiabatic'</li>
+</ul>
+Example: `compMode: 'cpAdiabaticDamped'`
+<br>
 ## Commands
 * ###Remove: 
 <ul>
