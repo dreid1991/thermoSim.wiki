@@ -1,7 +1,18 @@
-Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]]
-<p>
-Example: `{type: 'DragWeights', attrs: {wallInfo: 'right', weightDefs:[{count:2, pressure:2}, {count: 4, pressure: .5}], weightScalar:70, displayText:true, pInit:0, compMode:'cPAdiabaticDamped', pistonOffset:V(130,-41)}}`
-</p>
+Creates weights in bins that the user can drag onto containers.  This can be used alone or in conjunction with other compression objects like a [[piston | Piston]].
+`some boce1`
+```
+{type: 'DragWeights', 
+attrs: {
+    wallInfo: 'right', 
+    weightDefs: [{count:2, pressure:2}, {count: 4, pressure: .5}], 
+    weightScalar: 70, 
+    displayText: true, 
+    pInit: 0, 
+    compMode: 'cPAdiabaticDamped', 
+    pistonOffset: V(130,-41)
+}
+}
+```
 ## Attributes
 * ###Handle: 
 <ul>
