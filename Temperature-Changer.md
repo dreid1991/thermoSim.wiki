@@ -1,4 +1,21 @@
-Creates as slider that changes the selected molecules' temperature to the slider's value.
+Creates as slider that changes the selected molecules' temperature to the slider's value.  The initial value of the slider is the selected dots' current temperature.
+
+<p>
+Example:
+```
+{
+    type: 'TempChanger', 
+    attrs: {
+        handle: 'changer1', 
+        info: {spcName: 'spc1', tag: 'right'} 
+//will change the temp of all spc1 dots with tag left.  
+        min: 200, 
+        max: 700,
+     }
+}
+```
+</p>
+
 ## Attributes
 
 * ###Handle: 
