@@ -4,7 +4,7 @@ Creates a bin that sand can be added to or removed from with buttons.  Initial v
 Example:
 ```
 {
-    type: 'Piston', 
+    type: 'Sandbox', 
     attrs: {
         handle: 'sandy', 
         wallInfo: 'right', 
