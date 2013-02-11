@@ -1,0 +1,71 @@
+Creates as slider that changes the selected molecules' temperature to the slider's value.
+## Attributes
+
+* ###Handle: 
+<ul>
+<li>What the object is called internally.</li>
+<li>Required.</li>
+<li>Code: 'handle'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `handle: 'theHugePiston'`
+<br>
+
+* ###Clean up with: 
+<ul>
+<li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
+<li>Optional.</li>
+<li>Choices: 'section', 'prompt'</li>
+<li>Code: 'cleanUpWith'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `cleanUpWith: 'section'`
+<br>
+
+* ###Minimum temperature: 
+<ul>
+<li>Sets the minimum temperature the slider will go to in Kelvin.</li>
+<li>Optional</li>
+<li>Defaults to: 100 K</li>
+<li>Code: 'min'. </li>
+<li>Type: Number </li>
+<li>Note: This must be greater than zero.  A temperature of zero will break the simulation.</li>
+</ul>
+Example: `min: 30`
+<br>
+
+* ###Maximum temperature: 
+<ul>
+<li>Sets the maximum temperature the slider will go to in Kelvin.</li>
+<li>Optional</li>
+<li>Defaults to: 1500 K</li>
+<li>Code: 'max'. </li>
+<li>Type: Number </li>
+<li>Note: Molecules above about 1500 K temp to escape the container.</li>
+</ul>
+Example: `min: 30`
+<br>
+* ###Slider position: 
+<ul>
+<li>Sets the position of the slider</li>
+<li>Required</li>
+<li>Code: 'sliderPos'. </li>
+<li>Type: String </li>
+<li>Options: 'left', 'right', 'center'</li>
+</ul>
+Example: `sliderPos: 'center'`
+<br>
+
+
+## Commands
+
+
+
+* ###Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
+
+* ###
