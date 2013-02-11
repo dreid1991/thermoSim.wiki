@@ -1,6 +1,6 @@
 A draggable arrow used to expand or compress the system.  Moves at a constant speed.  System volume is fixed on arrival.
 ##Attributes
-* ###Handle: 
+### Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
@@ -9,7 +9,7 @@ A draggable arrow used to expand or compress the system.  Moves at a constant sp
 </ul>
 <br>
 Example: `handle: 'compyT'`
-* ###Clean up with: 
+###Clean up with: 
 <ul>
 <li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
 <li>Optional.</li>
@@ -19,7 +19,7 @@ Example: `handle: 'compyT'`
 </ul>
 <br>
 Example: `cleanUpWith: 'section'`
-* ###Wall info: 
+###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
 <li>Required.</li>
@@ -29,7 +29,8 @@ Example: `cleanUpWith: 'section'`
 </ul>
 <br>
 Example: `wallInfo: 'aWallHandle'`
-* Compression speed: 
+
+###Compression speed: 
 <ul>
 <li>Sets how quickly the wall moves to the new set point in pixels per turn.  1.5 -> ~ 1'' on the screen/sec</li>
 <li>Optional</li>
@@ -38,8 +39,9 @@ Example: `wallInfo: 'aWallHandle'`
 <li>Type: Number </li>
 </ul>
 <br>
+Example: `speed: 1.4`
 
-* Bounds: 
+###Bounds: 
 <ul>
 <li>Sets bounds that the stops enforce.  If stops is false, this does nothing.</li>
 <li>Optional</li>
@@ -47,10 +49,11 @@ Example: `wallInfo: 'aWallHandle'`
 <li>Code: 'bounds'. </li>
 <li>Type: Object</li>
 <li>Format: {y: {min: [minVal, px], max: [maxVal, px]}}</li>
+<li>Note: There are only y bounds.  </li>
 </ul>
 <br>
-
-* [[Stops]]: 
+Example: `bounds: {y: {min: 15, max: 400}}`
+###[[Stops]]: 
 <ul>
 <li>Stops the drag arrow from going past the set bounds.</li>
 <li>Optional</li>
@@ -59,8 +62,8 @@ Example: `wallInfo: 'aWallHandle'`
 <li>Type: Boolean</li>
 </ul>
 <br>
-
-* Compression mode: 
+Example: `stop: false`
+###Compression mode: 
 <ul>
 <li>Sets how the wall behaves when molecules hit it.</li>
 <li>Optional</li>
@@ -70,3 +73,4 @@ Example: `wallInfo: 'aWallHandle'`
 <li>Type: String</li>
 </ul>
 <br>
+Example: `compMode: isothermal`
