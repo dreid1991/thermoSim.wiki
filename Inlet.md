@@ -1,6 +1,23 @@
 Makes a gas inlet on the specified wall.  The inlet can add any number of gases at any molar flow rates.  The flow rates can be controlled by an optional slider.
 <br>
 Note: If depth > 0, four new points will be splices into the wall.  This could affect where things such as the heater or other flows are placed.  List things such as heaters (which between points 2 and 3 unless otherwise specified) first.
+
+<p>
+Example:
+```
+{
+    type: 'Inlet', 
+    attrs: {
+         handle: 'inny', 
+         wallInfo: 'right',
+         width: 40,
+		 depth: 25,
+		 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
+    }
+}
+```
+</p>
+
 ## Attributes
 
 * ###Handle: 
