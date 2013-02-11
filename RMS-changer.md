@@ -1,0 +1,85 @@
+Creates as slider that changes the selected molecules' RMS to the slider's value.  The speeds in this may not be correlated correctly.  
+## Attributes
+
+* ###Handle: 
+<ul>
+<li>What the object is called internally.</li>
+<li>Required.</li>
+<li>Code: 'handle'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `handle: 'theHugePiston'`
+<br>
+
+* ###Clean up with: 
+<ul>
+<li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
+<li>Optional.</li>
+<li>Choices: 'section', 'prompt'</li>
+<li>Code: 'cleanUpWith'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `cleanUpWith: 'section'`
+<br>
+
+* ###Minimum RMS: 
+<ul>
+<li>Sets the minimum RMS the slider will go to in px/turn.</li>
+<li>Optional</li>
+<li>Defaults to: 1 px/turn</li>
+<li>Code: 'min'. </li>
+<li>Type: Number </li>
+<li>Note: This must be greater than zero.  A temperature of zero will break the simulation.</li>
+</ul>
+Example: `min: 2`
+<br>
+
+
+
+* ###Maximum RMS: 
+<ul>
+<li>Sets the maximum RMS the slider will go to in px/turn.</li>
+<li>Optional</li>
+<li>Defaults to: 15 px/turn</li>
+<li>Code: 'max'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `min: 30`
+<br>
+
+* ###[[Molecule information]]: 
+<ul>
+<li>Sets which molecules' temperature is changes.</li>
+<li>Optional</li>
+<li>Defaults to: all molecules affected</li>
+<li>Code: 'info'. </li>
+<li>Type: Object </li>
+<li>Format: {spcName: (name), tag: (tag)}
+</ul>
+Example: `{spcName: 'spc1', tag: 'right'}`
+<br>
+
+* ###Slider position: 
+<ul>
+<li>Sets the position of the slider</li>
+<li>Required</li>
+<li>Code: 'sliderPos'. </li>
+<li>Type: String </li>
+<li>Options: 'left', 'right', 'center'</li>
+</ul>
+Example: `sliderPos: 'center'`
+<br>
+
+
+## Commands
+
+
+
+* ###Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
+
+* ###
