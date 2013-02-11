@@ -8,7 +8,7 @@ Example:
          handle: 'tracy', 
          info: {spcName: 'spc2', tag: 'right'},
          col: Col(255, 182, 193),
-		 lifespan: 6
+	 lifespan: 6
     }
 }
 ```
