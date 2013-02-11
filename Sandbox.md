@@ -1,5 +1,21 @@
 Creates a bin that sand can be added to or removed from with buttons.  Initial values and bounds are set as pressures rather than masses.
 
+<p>
+Example:
+```
+{
+    type: 'Piston', 
+    attrs: {
+        handle: 'sandy', 
+        wallInfo: 'right', 
+        min: 2, 
+        init: 3, 
+        max:7
+    }
+}
+```
+</p>
+
 ## Attributes
 
 * ###Handle: 
