@@ -1,4 +1,20 @@
 Creates physical stops that the assigned wall can't move past.  Drag weight, piston, and compression arrow automatically make stops unless told not to.
+
+<p>
+Example:
+```
+{
+    type: 'Stops', 
+    attrs: {
+        handle: 'RightPiston', 
+        wallInfo: 'right', 
+        stopPt: {vol: 5}, 
+        draw: false
+    }
+}
+```
+</p>
+
 ## Attributes
 
 * ###Handle: 
@@ -35,7 +51,18 @@ Example: `wallInfo: 'wall-e'`
 Example: `wallInfo: 2`
 <br>
 
-
+* ###Stop point: 
+<ul>
+<li>Sets where the stops are in height or volume</li>
+<li>Required.</li>
+<li>Choices: setting volume or height</li>
+<li>Code: 'spotPt'. </li>
+<li>Type: Object.  See example. </li>
+</ul>
+Example: `spotPt: {vol: 10}` // Puts the stop at 10 liters
+<br>
+Example: `spotPt: {height: 200} // 200 px above the bottom of the wall`
+<br>
 
 * ###Draw: 
 <ul>
