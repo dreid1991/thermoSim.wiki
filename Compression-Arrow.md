@@ -1,4 +1,21 @@
 A draggable arrow used to expand or compress the system.  Moves at a constant speed.  System volume is fixed on arrival.
+
+<p>
+Example:
+```
+{
+    type: 'CompArrow', 
+    attrs: {
+        handle: 'compArrow', 
+        wallInfo: 'right', 
+        speed: 2, 
+        bounds: {y: {max: 400, min: 20}},
+        stops: false
+    }
+}
+```
+</p>
+
 ##Attributes
 ### Handle: 
 <ul>
