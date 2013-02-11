@@ -11,8 +11,8 @@ Example:
          handle: 'inny', 
          wallInfo: 'right',
          width: 40,
-         depth: 25,
-         flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
+		 depth: 25,
+		 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
     }
 }
 ```
@@ -54,16 +54,41 @@ Example: `wallInfo: 'wall-e'`
 Example: `wallInfo: 2`
 <br>
 
+* ### Point indexes:
+<ul>
+<li>Says which point indexes on the wall the inlet will go between</li>
+<li>Required</li>
+<li>Code: 'ptIdxs'</li>
+<li>Type: Array</li>
+<li>Format: [#, #]</li>
+</ul>
+Example: `ptIdxs: [1, 2]` //Would usually be the right side of a container
+<br>
+
+* ### Position along wall:
+<ul>
+<li>Gives the fraction from the first point to the second that the inlet is located at</li>
+<li>Optional</li>
+<li>Defaults to: .5</li>
+<li>Code: 'fracOffset'</li>
+<li>Type: Number</li>
+
+</ul>
+Example: `fracOffset: .2`
+<br>
+
 * ### Gas flows:
 <ul>
 <li>Describes the inlet gas.</li>
 <li>Required</li>
 <li>Code: 'flows'</li>
 <li>Type: Array</li>
-<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]
+<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]</li>
 </ul>
-Example: `[{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
+Example: `flows: [{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
 <br>
+
+
 
 * ###Width: 
 <ul>
