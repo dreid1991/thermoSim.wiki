@@ -79,3 +79,11 @@ Example: `init: 2`
 </ul>
 Example: `compMode: 'cpAdiabaticDamped'`
 <br>
+
+## Commands
+* ###Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
