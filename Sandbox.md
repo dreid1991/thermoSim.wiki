@@ -57,7 +57,7 @@ Example: `min: .5`
 Example: `max: 5`
 <br>
 
-* ###Initial pressure: 
+###Initial pressure: 
 <ul>
 <li>Sets the initial pressure of the piston in bar.</li>
 <li>Optional</li>
@@ -68,7 +68,7 @@ Example: `max: 5`
 Example: `init: 2`
 <br>
 
-* ###Initial pressure: 
+###Initial pressure: 
 <ul>
 <li>Sets the initial pressure of the piston in bar.</li>
 <li>Optional</li>
@@ -79,8 +79,7 @@ Example: `init: 2`
 Example: `init: 2`
 <br>
 
-## [[Compression mode]]
-* Remove: 
+### [[Compression mode]]
 <ul>
 <li>Set if the wall motion is damped or not.</li>
 <li>Optional</li>
@@ -89,5 +88,5 @@ Example: `init: 2`
 <li>Type: String</li>
 <li>Options: 'cpAdiabaticDamped', 'cpAdiabatic'</li>
 </ul>
-Example: `compMode: cpAdiabaticDamped`
+Example: `compMode: 'cpAdiabaticDamped'`
 <br>
