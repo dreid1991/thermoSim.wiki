@@ -34,17 +34,7 @@ Example: `cleanUpWith: 'section'`
 Example: `min: 30`
 <br>
 
-* ###[[Molecule information]]: 
-<ul>
-<li>Sets which molecules' temperature is changes.</li>
-<li>Optional</li>
-<li>Defaults to: all molecules affected</li>
-<li>Code: 'info'. </li>
-<li>Type: Object </li>
-<li>Format: {spcName: (name), tag: (tag)}
-</ul>
-Example: `{spcName: 'spc1', tag: 'right'}`
-<br>
+
 
 * ###Maximum temperature: 
 <ul>
@@ -56,6 +46,18 @@ Example: `{spcName: 'spc1', tag: 'right'}`
 <li>Note: Molecules above about 1500 K temp to escape the container.</li>
 </ul>
 Example: `min: 30`
+<br>
+
+* ###[[Molecule information]]: 
+<ul>
+<li>Sets which molecules' temperature is changes.</li>
+<li>Optional</li>
+<li>Defaults to: all molecules affected</li>
+<li>Code: 'info'. </li>
+<li>Type: Object </li>
+<li>Format: {spcName: (name), tag: (tag)}
+</ul>
+Example: `{spcName: 'spc1', tag: 'right'}`
 <br>
 
 * ###Slider position: 
