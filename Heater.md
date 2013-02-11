@@ -1,4 +1,18 @@
 Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  On impact, the heater changes the dot's temperature by the heater's temperature.  If the temperature is zero, it will have no effect.  Positive temperatures add energy and negative temperatures remove.  
+
+<p>
+Example:
+```
+{
+    type: 'Heater', 
+    attrs: {
+         handle: 'heaterRight', 
+         wallInfo: 'right',
+         tempMax: 20
+}
+```
+</p>
+
 ## Attributes
 * ###Handle: 
 <ul>
