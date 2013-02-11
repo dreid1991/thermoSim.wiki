@@ -11,8 +11,10 @@ Example:
          handle: 'inny', 
          wallInfo: 'right',
          width: 40,
-		 depth: 25,
-		 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
+	 depth: 25,
+	 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
+         ptsIdxs: [3, 4],
+         fracOffset: .2
     }
 }
 ```
