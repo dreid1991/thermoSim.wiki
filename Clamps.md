@@ -63,7 +63,7 @@ Example: `wallInfo: 2`
 <li>Format: [{(volume (L) or y (in px)): (val), ...}]</li>
 </ul>
 Example: `clamps: [{vol: 15}, {y: 200}, {vol: 12}]`
-Creates clamps at 15 liters, 200 pixels, and 12 liters in addition to the initial y position.  Any number of clamps can be made, mixing volume and y values.  
+Creates clamps at 15 liters, 200 pixels, and 12 liters in addition to the initial y position.  Any number of clamps can be made, mixing volume and y values.  Y is the y value relative to the origin (upper left corner of the canvas).
 <br>
 
 
