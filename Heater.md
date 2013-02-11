@@ -9,6 +9,7 @@ Example:
          handle: 'heaterRight', 
          wallInfo: 'right',
          tempMax: 20
+    }
 }
 ```
 </p>
