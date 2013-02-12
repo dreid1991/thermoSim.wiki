@@ -2,10 +2,11 @@ A list of the groups of dots in the scene.  Dots in a group are placed randomly 
 <p>
 Example:
 ```
-dots: [	{spcName: 'spc1', pos: P(45,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'left', tag: 'left'},
-		{spcName: 'spc3', pos: P(45,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'left', tag: 'left'},
-		{spcName: 'spc1', pos: P(300,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'right', tag: 'right'},
-		{spcName: 'spc3', pos: P(300,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'right', tag: 'right'}
+dots: [	
+	{spcName: 'spc1', pos: P(45,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'left', tag: 'left'},
+	{spcName: 'spc3', pos: P(45,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'left', tag: 'left'},
+	{spcName: 'spc1', pos: P(300,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'right', tag: 'right'},
+	{spcName: 'spc3', pos: P(300,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'right', tag: 'right'}
 ],
 ```
 </p>
