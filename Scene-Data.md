@@ -2,29 +2,28 @@ The data that describes the physical setup.  Example below links.
 
 ## Attributes
 
-* ###type: 
+* ###Type: 
 <ul>
 <li>'section' or 'prompt'</li>
 </ul>
 
-<br>
+
 
 * ###[[Walls]]
 
-<br>
+
 * ### [[Dots]]
-<br>
 
 
 
 * ###[[Objects]]
-<br>
+
 * ###[[Records]]
-<br>
+
 * ###[[Readout Entries]]
-<br>
+
 * ###[[Graphs]]
-<br>
+
 * ###[[Reactions]]
 
 <p>
