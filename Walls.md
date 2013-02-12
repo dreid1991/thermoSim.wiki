@@ -18,7 +18,7 @@ Example:
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
-Example: `handle: 'tracerBullet'`
+Example: `handle: 'wall-e'`
 <br>
 
 * ###Points: 
