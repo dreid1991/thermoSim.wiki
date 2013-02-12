@@ -4,12 +4,12 @@ Example:
 This will create the following autocatalytic reaction:<br>
 *spc1 -> spc6
 *spc6 -> spc3
-*spc1 + spc3 -> 2 * spc2
+*spc1 + spc3 -> 2 * spc2 + spc4
 ```
 rxns: [
 	{handle: 'decomp', rctA: 'spc1', hRxn: -2, activeE: 9, prods: {spc6: 1}},
 	{handle: 'decomp2', rctA: 'spc6', hRxn: 0, activeE: 10, prods: {spc3: 1}},
-	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', hRxn: -4, activeE: 7, prods: {spc2: 2}}
+	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', hRxn: -4, activeE: 7, prods: {spc2: 2, spc4: 1}}
 	
 ]
 ```
