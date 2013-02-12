@@ -1,4 +1,4 @@
-Makes a line that follows a specified dot.  Lifespan and color can be specified.  If the molecule being traced is removed, it selects another based on the `info`.
+A list of the walls in the scene.  This goes in the [[scene data|Scene Data]] object.
 <p>
 Example:
 ```
