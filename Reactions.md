@@ -2,9 +2,9 @@ A list of the reactions happening in this scene.  Note that mass and energy cons
 <p>
 Example:
 This will create the following autocatalytic reaction:<br>
-*spc1 -> spc6<br>
-*spc6 -> spc3<br>
-*spc1 + spc3 -> 2 * spc2 + spc4
+spc1 -> spc6<br>
+spc6 -> spc3<br>
+spc1 + spc3 -> 2 * spc2 + spc4
 <p>
 ```
 rxns: [
