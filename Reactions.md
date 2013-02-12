@@ -67,11 +67,11 @@ Example: `hRxn: -2`
 <ul>
 <li>Activation energy of reaction in kJ/mol.</li>
 <li>Required</li>
-<li>Code: 'hRxn' </li>
+<li>Code: 'activeE' </li>
 <li>Type: Number </li>
 <li>Note: Multiply kJ/mol by 80.2 to convert to temperature.  This will be the required energy of collision in kelvin.  It may be easier to picture what is a reasonable number this way.</li>
 </ul>
-Example: `hRxn: -2`
+Example: `activeE: 7`
 <br>
 
 * ###Products: 
