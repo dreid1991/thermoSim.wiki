@@ -1,20 +1,11 @@
-A list of the walls in the system.  The attributes shown below must be specified for each wall in the list.
-
-
-
 Makes a line that follows a specified dot.  Lifespan and color can be specified.  If the molecule being traced is removed, it selects another based on the `info`.
 <p>
 Example:
 ```
-{
-    type: 'Tracer', 
-    attrs: {
-         handle: 'tracy', 
-         info: {spcName: 'spc2', tag: 'right'},
-         col: Col(255, 182, 193),
-		 lifespan: 6
-    }
-}
+	walls: [
+		{pts:[P(40,190), P(255,190), P(255,425), P(40,425)], handler:'staticAdiabatic', handle:'left', bounds: undefined, vol:5, border: {type: 'std', col: Col(155, 155, 155)}},
+		{pts:[P(295,190), P(510,190), P(510,425), P(295,425)], handler:'staticAdiabatic', handle:'right', bounds: {yMin:50, yMax:275}, vol:5, border: {type: 'std', yMin: 50, col: Col(155, 155, 155), width:5}}
+	],
 ```
 </p>
 
@@ -66,51 +57,25 @@ Example: `handler: 'staticAdiabatic`
 Example: `bounds: {yMin: 20, yMax: 300}`
 <br>
 
-* ###Depth: 
+* ###Volume: 
 <ul>
-<li>Sets the inlet depth, in pixels.  Does not affect flow rate.</li>
+<li>Adjusts the top two points of a rectangular container to make the system be the specified volume.  Easier than converting from square pixels to liters yourself.</li>
 <li>Optional</li>
-<li>Defaults to: 20 px</li>
-<li>Code: 'depth'. </li>
+<li>Code: 'vol'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `width: 10`
+Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall coordinates.`
 <br>
 
-* ###Initial fraction open: 
+* ###Border: 
 <ul>
-<li>Sets the initial fraction that the inlet is open.</li>
+<li>Sets if the wall has a border</li>
 <li>Optional</li>
-<li>Defaults to: 1</li>
-<li>Code: 'fracOpen'. </li>
-<li>Type: Number </li>
+<li>Defaults: Color: grey, yMin: container max, thickness: 5</li>
+<li>Code: 'border'. </li>
+<li>Type: Object </li>
+<li>Format: {type: (only 'std' right now), Col: [[Color]], yMin: (min y pt in px), border: (border thickness in px)}</li>
+<li>Note: Right now `'std'` is the only type of border.  It is a three-sided border that goes up to the point yMin.  If no yMin is given, it goes to the top of the wall.  Going to add a 'wrap' border at some point.</li>
 </ul>
-Example: `fracOpen: .5`
+Example: `border: {type: 'std', col: Col(150, 150, 150), yMin: 50, border: 5}`
 <br>
-
-* ###Make slider: 
-<ul>
-<li>Sets if the inlet will have a slider to control flow rate.  The slider changes the fraction open the valve is.</li>
-<li>Optional</li>
-<li>Defaults to: true</li>
-<li>Code: 'makeSlider'. </li>
-<li>Type: Boolean</li>
-</ul>
-Example: `makeSlider: false`
-<br>
-
-
-
-## Commands
-
-
-
-* ###Remove: 
-<ul>
-<li>Removes the object</li>
-<li>Code: 'remove'. </li>
-<li>Note: Just stops the flow, doesn't remove the points.</li>
-</ul>
-<br>
-
-* ###
