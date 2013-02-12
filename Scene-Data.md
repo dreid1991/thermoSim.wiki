@@ -34,8 +34,6 @@ Example:
 	walls: [{pts:[P(40,190), P(255,190), P(255,425), P(40,425)], handler:'staticAdiabatic', handle:'left', bounds:undefined, vol:5, border: {type: 'std', col: Col(155, 155, 155)}},
 			{pts:[P(295,190), P(510,190), P(510,425), P(295,425)], handler:'staticAdiabatic', handle:'right', bounds:{yMin:50, yMax:275}, vol:5, border: {type: 'std', yMin: 50, col:Col(155, 155, 155), width:5}}
 	],
-
-	//borders should be option in wall
 	dots: [	{type: 'spc1', pos: P(45,200), dims: V(200, 200), count: 3/*50*/, temp:150, returnTo: 'left', tag: 'left'},
 			{type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 2/*50*/, temp:150, returnTo: 'left', tag: 'left'},
 			{type: 'spc1', pos: P(300,200), dims: V(200, 200), count: 'get(foo, int, 350, 1, 1000)', temp:150, returnTo: 'right', tag: 'right'},
