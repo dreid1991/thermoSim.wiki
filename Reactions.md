@@ -1,4 +1,4 @@
-A list of the reactions happening in this scene.  Note that mass and energy conservation are not enforced.  You must assign the appropriate products and enthalpies of reaction to do so.  Complex reaction (2+ reactants) must be broken into smaller steps since the simulation only detects 2-body collisions.  Energies such a enthalpy of reaction and activation are in kJ/mol.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  to This goes in the [[scene data|Scene Data]] object. 
+A list of the reactions happening in this scene.  Note that mass and energy conservation are not enforced.  You must assign the appropriate products and enthalpies of reaction to do so.  Complex reaction (>2 reactants) must be broken into smaller steps since the simulation only detects 2-body collisions.  Energies such a enthalpy of reaction and activation are in kJ/mol.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  to This goes in the [[scene data|Scene Data]] object. 
 <p>
 Example:
 This will create the following autocatalytic reaction:<br>
