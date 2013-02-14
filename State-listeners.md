@@ -1,1 +1,80 @@
 Watches a data set.  If the specified condition is met, the user can advance.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
+<br>
+Listeners are formatted as: The data set I selected is [comparison type] to avalue.   
+<p>
+Example: 
+```
+listeners: [
+	{dataSet: {wallInfo: 'left', data: 'temp'}, /*can have args*/is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:''},
+	{dataSet: {wallInfo: 'right', data: 'temp'}, is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'}
+]
+```
+</p>
+## Attributes
+
+* ###Data set: 
+<ul>
+<li>The data set that is checked</li>
+<li>Required.</li>
+<li>Code: 'dataSet'. </li>
+<li>Type: Object.  Formatted exactly like [[recorded data|Recorded data]]</li>
+</ul>
+<br>
+
+* ###Comparison type: 
+<ul>
+<li>The lists's last value 'is' (comparison type) some value</li>
+<li>Required.</li>
+<li>Code: 'is'. </li>
+<li>Type: String</li>
+<li>Options: 'equalTo', 'lessThan', 'greaterThan', 'notEqualTo'</li>
+</ul>
+<br>
+
+* ###Check against: 
+<ul>
+<li>Value to check against</li>
+<li>Required.</li>
+<li>Code: 'checkVal'. </li>
+<li>Type: Number</li>
+</ul>
+<br>
+
+* ###Check on: 
+<ul>
+<li>Sets if the condition is checked constantly or only on attempted advance.</li>
+<li>Optional.</li>
+<li>Code: 'checkOn'. </li>
+<li>Defaults to: constant checking</li>
+<li>Type: String</li>
+<li>Options: No entry for constantly, 'conditions' for checking on attempted advance.</li>
+</ul>
+<br>
+
+* ###Alert if unsatisfied: 
+<ul>
+<li>Sets the text of the alert if conditions not met on advance</li>
+<li>Required.</li>
+<li>Code: 'alertUnstatisfied'. </li>
+<li>Type: String</li>
+</ul>
+<br>
+
+* ###Alert priority: 
+<ul>
+<li>Sets the priority of the listener's alert.  Unsatisfied listeners with higher alert priorities will have their message displayed over listeners with lower priorities.  A higher number means higher priority.</li>
+<li>Optional.</li>
+<li>Defaults to: 0</li>
+<li>Code: 'priorityUnsatisfied'. </li>
+<li>Type: Number</li>
+</ul>
+<br>
+
+* ###Command at satisfy: 
+<ul>
+<li>Commands that are executed on satisfy.</li>
+<li>Optional.</li>
+<li>Code: 'atSatisfyCmmds'. </li>
+<li>Type: [[Commands]]</li>
+</ul>
+<br>
