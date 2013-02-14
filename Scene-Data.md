@@ -28,7 +28,6 @@ The data that describes the physical setup.  Example below links.
 
 * ### [[State listeners]]
 
-* ### [[Commands]]
 <p>
 Example:
 ```
