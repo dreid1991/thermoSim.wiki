@@ -18,7 +18,7 @@ The data that describes the physical setup.  Example below links.
 
 * ###[[Objects]]
 
-* ###[[Records]]
+* ###[[Recorded data]]
 
 * ###[[Readout Entries]]
 
