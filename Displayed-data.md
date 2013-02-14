@@ -5,7 +5,7 @@ Piston automatically create a readout located in the empty space just under the 
 <p>
 Example:
 ```
-readoutEntries: [
+dataDisplay: [
 	{wallInfo: 'left', data:'tempSmooth', readout: 'mainReadout'},
 	{wallInfo: 'left', data:'q', readout: 'mainReadout'},
 	{wallInfo: 'right', data:'tempSmooth', readout: 'mainReadout'},
