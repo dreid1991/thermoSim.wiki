@@ -1,3 +1,5 @@
+Data sets for [[scatter plots|Graph scatter]].  Can plot multiple sets.  
+
 <p>
 Example:
 ```
