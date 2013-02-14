@@ -57,14 +57,7 @@ graphs: [
 </ul>
 <br>
 
-* ###Y label: 
-<ul>
-<li>The y axis label</li>
-<li>Required.</li>
-<li>Code: 'yLabel'. </li>
-<li>Type: String. </li>
-</ul>
-<br>
+
 
 * ###Initial axes values: 
 <ul>
