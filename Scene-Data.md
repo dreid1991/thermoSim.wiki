@@ -20,7 +20,7 @@ The data that describes the physical setup.  Example below links.
 
 * ###[[Recorded data]]
 
-* ###[[Readout Entries]]
+* ###[[Displayed data]]
 
 * ###[[Graphs]]
 
