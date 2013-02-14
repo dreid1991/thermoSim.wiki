@@ -1,4 +1,4 @@
-Data sets for [[scatter plots|Graph scatter]].  Can plot multiple sets.  
+Data sets for [[scatter plots|Graphs]].  Can plot multiple sets.  
 
 <p>
 Example:
