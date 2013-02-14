@@ -29,7 +29,6 @@ List of all recordable data types:
 * Work
 * Q
 * Mass (compressing the system)
-* Velocity distribution of molecules with a specified [[species info|Species Information]].
-* Number of moles of gas with a specified [[species info|Species Information]]
-* Mole fraction, number of molecules with a specified [[species info|Species Information]] over number of molecules with just that tag, or if there is no tag, total number of molecules.
-
+* Velocity distribution of molecules with a specified [[molecule info|Molecule Info]].
+* Number of moles of gas with a specified [[molecule info|Molecule Info]].
+* Mole fraction, number of molecules with a specified [[molecule info|Molecule Info]] over number of molecules with just that tag, or if there is no tag, total number of molecules.
