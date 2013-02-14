@@ -5,7 +5,7 @@ Listeners are formatted as: The data set I selected is [comparison type] to aval
 Example: 
 ```
 listeners: [
-	{dataSet: {wallInfo: 'left', data: 'temp'}, /*can have args*/is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:''},
+	{dataSet: {wallInfo: 'left', data: 'temp'}, is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{dataSet: {wallInfo: 'right', data: 'temp'}, is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'}
 ]
 ```
