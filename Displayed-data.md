@@ -1,4 +1,4 @@
-Sets what values are displayed on readouts.  Can set on which readout the data is displayed.  
+Sets what data is displayed.  Displayed data includes readout entries and arrows to show heat transfer.
 <br>
 The readout main readout's handle is `'mainReadout'`.
 Piston automatically create a readout located in the empty space just under the piston shaft.  Its handle is formatted as: `'pistonReadout' + pistonHandle`.  For example, a piston with a handle of 'pistony' would create a readout with a handle of `'pistonReadoutPistony'`.  Note that the handle is converted to capital camel case.  
@@ -18,20 +18,20 @@ readoutEntries: [
 ## Attributes
 ### Handle: 
 <ul>
-<li>Wall handle that the data is recorded for.</li>
+<li>Set which wall's data is used.</li>
 <li>Required.</li>
 <li>Code: 'wallInfo'. </li>
 </ul>
 
-### data: 
+### Data type: 
 <ul>
-<li>Type of data to record.  See all code in recordable data types below.</li>
+<li>Type of data to display.  See below for all displaying methods.</li>
 <li>Required.</li>
 <li>Code: 'data'. </li>
 </ul>
 
 
-### attrs: 
+### Attributes: 
 <ul>
 <li>[[Molecule info]] object that sets what molecules the data is taken for.</li>
 <li>This is **only** used for `vDist`, `moles`, and `frac`.
@@ -39,7 +39,13 @@ readoutEntries: [
 <li>Code: 'attrs'. </li>
 </ul>
 
-## All recordable data types followed by data type:
+### Readout: 
+<ul>
+<li>The readout the data is displayed in.  This is not used for heat arrows.  </li>
+<li>Code: 'readout'. </li>
+</ul>
+
+## All displayable data types followed by data type:
 * Time, `time`
 * Temperature, `temp`
 * Internal pressure, `pInt`
@@ -51,3 +57,5 @@ readoutEntries: [
 * Velocity distribution of molecules with a specified [[molecule info|Molecule Info]], `vDist`
 * Number of moles of gas with a specified [[molecule info|Molecule Info]], `moles`
 * Mole fraction, number of molecules with a specified [[molecule info|Molecule Info]] over number of molecules with just that tag, or if there is no tag, total number of molecules, `frac`
+* Rate heat arrows. Arrows that show the rate of heat transfer, `qArrowsRate`
+* Amount heat arrows. Arrows that show the total amount of heat transfer, `qArrowsAmmt`
