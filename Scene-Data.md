@@ -27,6 +27,8 @@ The data that describes the physical setup.  Example below links.
 * ###[[Reactions]]
 
 * ### [[Listeners]]
+
+* ### [[Commands]]
 <p>
 Example:
 ```
