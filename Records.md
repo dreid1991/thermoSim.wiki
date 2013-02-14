@@ -48,7 +48,7 @@ records: [
 <li>Code: 'attrs'. </li>
 </ul>
 
-## All recordable data types followed by code:
+## All recordable data types followed by data type:
 * Time, `time`
 * Temperature, `temp`
 * Internal pressure, `pInt`
