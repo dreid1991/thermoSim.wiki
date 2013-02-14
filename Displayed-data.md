@@ -48,6 +48,7 @@ dataDisplay: [
 ## All displayable data types followed by data type:
 * Time, `time`
 * Temperature, `temp`
+* Temperature smooth.  Displays the average of the past few temperature values to reduce noise. `tempSmooth`
 * Internal pressure, `pInt`
 * Volume, `vol`
 * External pressure, `pExt`
