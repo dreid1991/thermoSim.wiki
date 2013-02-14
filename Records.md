@@ -1,4 +1,4 @@
-Sets what values are recorded.  Values are recorded every turn. 
+Sets what values are recorded.  Values are recorded every turn.  
 <br>
 The following data are recorded automatically:
 * Time
@@ -24,8 +24,31 @@ records: [
 ],
 ```
 </p>
+## Attributes
+### Handle: 
+<ul>
+<li>Wall handle that the data is recorded for.</li>
+<li>Required.</li>
+<li>Code: 'wallInfo'. </li>
+</ul>
 
-List of all recordable data types followed by code:
+### data: 
+<ul>
+<li>Type of data to record.  See all code in recordable data types below.</li>
+<li>Required.</li>
+<li>Code: 'data'. </li>
+</ul>
+
+
+### attrs: 
+<ul>
+<li>[[Molecule info]] object that sets what molecules the data is taken for.</li>
+<li>This is **only** used for `vDist`, `moles`, and `frac`.
+<li>Required for above data types.</li>
+<li>Code: 'attrs'. </li>
+</ul>
+
+## All recordable data types followed by code:
 * Time, `time`
 * Temperature, `temp`
 * Internal pressure, `pInt`
