@@ -1,4 +1,4 @@
-Defines the graphs that appear in the in the scene.  There can be up to two.  They populate the slots on the right in the order they appear in the list.  There are scatter and histogram graphs.  Currently only velocity distributions can be plotted in the histogram.  All other [[data types|Recorded data]] can be displayed in the scatter plot.   Graph axes automatically adjust to fit data.
+Defines the graphs that appear in the in the scene.  There can be up to two.  They populate the slots on the right in the order they appear in this list.  There are scatter and histogram graphs.  Currently only velocity distributions can be plotted in the histogram.  All other [[data types|Recorded data]] can be displayed in the scatter plot.   Graph axes automatically adjust to fit data.
 <p>
 Example:
 ```
