@@ -16,7 +16,7 @@ Adding a [[heater|Heater]] starts the recording of
 <p>
 Example:
 ```
-records: [
+dataRecord: [
 	{wallInfo: 'right', data: 'moles', attrs: {spcName: 'spc1', tag: 'right'}},
 	{wallInfo: 'right', data: 'frac', attrs: {spcName: 'spc1', tag: 'right'}},
 	{wallInfo: 'right', data: 'vDist', attrs: {spcName: 'spc1', tag: 'right'}},
