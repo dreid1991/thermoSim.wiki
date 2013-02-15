@@ -39,7 +39,7 @@ The arguments are explained in order below:
 
 #Image
 Allows you to add and format images.  Often used for inserting equations.  <br>
-The example below will insert eq1.gif centered and separated by a line break.  The arguments are listed below.
+The example below will insert eq1.gif from the folder img/cvcp centered and separated by a line break.  The arguments are listed below.
 <p>
 Example:
 ```
