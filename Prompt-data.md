@@ -11,7 +11,7 @@ Example:
 			{dataSet: {wallInfo: 'right', data: 'temp'}, is:'equalTo', checkVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'}
 		]
 			
-		},
+	},
 	title:"Current step",
 	text:"I am the text that is displayed for this prompt.",
 	quiz:[
