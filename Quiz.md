@@ -4,7 +4,7 @@ Quizzes are input as lists, but multiple choice can only have one entry.
 <br>
 Short answer and value setting responses are saved under the key entrered in `storeAs`.  If no key is entered, the key is stored in the format `'ansS' + sectionIdx + 'P' + promptIdx + 'Q' + questionIdx`.
 ## Multiple choice:
-The message is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+The `message` is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
 <br>
 Only `textSmall` and `text` can be mixed in one quiz.  
 
