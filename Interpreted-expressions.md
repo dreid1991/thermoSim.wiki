@@ -51,3 +51,6 @@ Example:
 2. Line break type: br for line break, p for paragraph break, nothing for no break.
 <br>
 3. Center.  true to center, false to not.  
+<p>
+Arguments 2 and 3 are optional.  They default to no line break and not centered.
+</p>
