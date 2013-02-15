@@ -1,0 +1,56 @@
+There are three main types of quizes:  Multiple choice, short answer, and value setting.  Short answer can be set to have a large or small text box.  Value setting quizzes allow you to feed user input back into the current scene by reloading the scene with new [[get|Get]] data rendered. 
+<br>
+Quizzes are input as lists, but multiple choice can only have one entry.  
+<br>
+Short answer and value setting responses are saved under the key entrered in `storeAs`.  If no key is entered, the key is stored in the format `'ansS' + sectionIdx + 'P' + promptIdx + 'Q' + questionIdx`.
+## Multiple choice:
+The message is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+<br>
+Only `textSmall` and `text` can be mixed in one quiz.  
+
+<p>
+Example:
+```
+quiz: [
+	{	
+		type:'multChoice', 
+		options:
+			[
+			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq3.gif)", isCorrect: false, message:"That's not correct"},
+			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq3.gif)", isCorrect: false, message:"That's not correct"},
+			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq4.gif)", isCorrect: true},
+			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq5.gif)", isCorrect: false, message:"That's not correct"}
+		]
+	}
+]
+```
+</p>
+
+## Short answer / set value:
+The message is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+<br>
+Stored values can be retreived using [[get]].
+<br>
+Using a type of `'textSmall'` will make the text box be a single line.  Use a short `text` for optimal display.
+<br>
+Using a type of `'setVals'` will reload the current level with new user input data.  Note that THIS IS A REALLY POWERFUL FEATURE.
+<br>
+<p>
+Example:
+```
+quiz: [
+	{	
+		type: 'text',
+		label: 'This label will be displayed above the text box',
+		storeAs: 'thatOneAnswer',
+		text: 'Type your answer here.',
+	},
+	{	
+		type: 'text',
+		label: 'This is another question that will be displayed below the first.',
+		storeAs: 'thatOtherAnswer',
+		text: 'Type your answer here.',
+	},
+
+```
+</p>
