@@ -1,4 +1,4 @@
-The data that describes the physical setup.  Example below links.
+The data that describes the physical setup.  All attributes are lists of their elements.  Example below links.
 
 ## Attributes
 
