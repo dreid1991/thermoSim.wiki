@@ -23,7 +23,7 @@ You might want to perform some math on a user inputted value.  Say you wanted th
 ```
 {type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 'eval(get(numMoles, int, 200, 100, 300)*1000, 2, 2, .5, 3)', temp:150, returnTo: 'left', tag: 'left'},
 ```
-This would feed the input value * 1000 into the simulation.  Any type of math can be done.  The <a href='http://www.w3schools.com/jsref/jsref_obj_math.asp'>Math</a> object is available.  
+This would feed the input value * 1000 into the simulation.  Note that there are 1000 molecules per mole in this simulation.  Any type of math can be done.  The <a href='http://www.w3schools.com/jsref/jsref_obj_math.asp'>Math</a> object is available.  
 <br>
 The arguments are explained in order below:
 <br>
