@@ -1,4 +1,4 @@
-Holds prompts.  Scene data in a section is displayed during the entire section unless removed.  
+Holds prompts.  Scene data in a section is displayed during the entire section unless removed.  Levels are made of a list of sections.   
 <p>
 Example:
 
