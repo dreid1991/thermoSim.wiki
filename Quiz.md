@@ -27,7 +27,7 @@ quiz: [
 </p>
 
 ## Short answer / set value:
-The message is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+Creates text boxes.  Can have multiple questions of these types.  `text` and `textSmall` can be mixed.  `setValues` cannot.  
 <br>
 Stored values can be retreived using [[get]].
 <br>
