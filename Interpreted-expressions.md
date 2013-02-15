@@ -18,7 +18,7 @@ Notice there are some other parameters in the `get`.  They are explained in orde
 5. The maximum value.  
 <br>
 
-#Eval
+#Evaluate
 You might want to perform some math on a user inputted value.  Say you wanted the user to input a number of moles.  The above example could be changed into:
 ```
 {type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 'eval(get(numMoles, int, 200, 100, 300)*1000, 2, 2, .5, 3)', temp:150, returnTo: 'left', tag: 'left'},
