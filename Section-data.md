@@ -75,7 +75,7 @@ Example: [[See scene data|Scene data]]
 <li>Code: 'title'. </li>
 <li>Type: [[Prompt data] </li>
 </ul>
-Example: See [[prompt data|Prompt data]]
+Example: See prompt data
 <br>
 
 
