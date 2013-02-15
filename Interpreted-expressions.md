@@ -7,7 +7,7 @@ A get command can be used in place of any number or embedded in any string in th
 ```
 {type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 'get(numMolecules, int, 200, 100, 300)', temp:150, returnTo: 'left', tag: 'left'},
 ```
-Notice there are some other parameters in the `get`.  They are explained below.  
+Notice there are some other parameters in the `get`.  They are explained in order below.  
 1. Key the value is stored under.
 <br>
 2. Type the value must be.  Non-int numbers are rounded into ints. If the type of the value and the specified value do not match, the default value is used.
@@ -18,3 +18,22 @@ Notice there are some other parameters in the `get`.  They are explained below.
 <br>
 5. The maximum value.  
 <br>
+
+#Eval
+You might want to perform some math on a user inputted value.  Say you wanted the user to input a number of moles.  The above example could be changed into:
+```
+{type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 'eval(get(numMoles, int, 200, 100, 300)*1000, 2, 2, .5, 3)', temp:150, returnTo: 'left', tag: 'left'},
+```
+This would feed the input value * 1000 into the simulation.  Any type of math can be done.  The <a href='http://www.w3schools.com/jsref/jsref_obj_math.asp'>Math</a> object is available.  
+<br>
+The arguments are explained in order below:
+<br>
+1. Statement to evaluate.  Can contain any number of `get`s and any math expression.
+<br>
+2. The number of decimal places.  Zero if integer.
+<br>
+3. The default value should an error occur (dividing by zero, for example).
+<br>
+4. The minimum value.
+<br>
+5. The maximum value.  
