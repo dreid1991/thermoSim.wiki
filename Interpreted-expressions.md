@@ -14,8 +14,7 @@ Notice there are some other parameters in the `get`.  They are explained in orde
 <br>
 3. The default value used if bad data or no data is entered.
 <br>
-4. The minimum value.  
-<br>
+4. The minimum value. <br>
 5. The maximum value.  
 <br>
 
@@ -37,3 +36,18 @@ The arguments are explained in order below:
 4. The minimum value.
 <br>
 5. The maximum value.  
+
+#Image
+Allows you to add and format images.  Often used for inserting equations.  <br>
+The example below will insert eq1.gif centered and separated by a line break.  The arguments are listed below.
+<p>
+Example:
+```
+'img(img/cvcp/eq1.gif, br, true)'
+```
+</p>
+1. Image path, relative to the html file loaded.
+<br>
+2. Line break type: br for line break, p for paragraph break, nothing for no break.
+<br>
+3. Center.  true to center, false to not.  
