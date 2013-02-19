@@ -37,7 +37,7 @@ Example: `pts:[P(40,190), P(255,190), P(255,425), P(40,425)]`
 <li>Sets if the container is adiabatic or isothermal.  If isothermal, a temperature must be specified in `temp`.</li>
 <li>Required.</li>
 <li>Code: 'handler'</li>
-<li>Choices: `'staticAdiabatic'`, `'isothermal'`</li>
+<li>Choices: `'staticAdiabatic'`, `'cVIsothermal'`</li>
 <li>Type: String</li>
 
 </ul>
