@@ -67,15 +67,24 @@ Example: `bounds: {yMin: 20, yMax: 300}`
 Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall coordinates.`
 <br>
 
-* ###Border: 
+* ###Volume: 
 <ul>
-<li>Sets if the wall has a border</li>
+<li>Adjusts the top two points of a rectangular container to make the system be the specified volume.  Easier than converting from square pixels to liters yourself.</li>
 <li>Optional</li>
-<li>Defaults: Color: grey, yMin: container max, thickness: 5</li>
-<li>Code: 'border'. </li>
-<li>Type: Object </li>
-<li>Format: {type: (only 'std' right now), Col: [[Color]], yMin: (min y pt in px), border: (border thickness in px)}</li>
-<li>Note: Right now `'std'` is the only type of border.  It is a three-sided border that goes up to the point yMin.  If no yMin is given, it goes to the top of the wall.  Going to add a 'wrap' border at some point.</li>
+<li>Code: 'vol'. </li>
+<li>Type: Number </li>
 </ul>
-Example: `border: {type: 'std', col: Col(150, 150, 150), yMin: 50, border: 5}`
+Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall coordinates.`
+<br>
+
+* ###Temperature: 
+<ul>
+<li>Sets the temperature of the wall</li>
+<li>Required if isothermal</li>
+<li>Code: 'temp'. </li>
+<li>Type: Number</li>
+
+<li>Temperature that the wall is held at if isothermal.</li>
+</ul>
+Example: `temp: 300`
 <br>
