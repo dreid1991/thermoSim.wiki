@@ -5,6 +5,7 @@ Example:
 {
     type: 'DragWeights', 
     attrs: {
+        handle: 'draggy',
         wallInfo: 'right', 
         weightDefs: [{count:2, pressure:2}, {count: 4, pressure: .5}], 
         weightScalar: 70, 
