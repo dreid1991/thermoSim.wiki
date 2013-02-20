@@ -10,7 +10,7 @@ dataDisplay: [
 	{wallInfo: 'left', data:'q', readout: 'mainReadout'},
 	{wallInfo: 'right', data:'tempSmooth', readout: 'mainReadout'},
 	{wallInfo: 'right', data:'q', readout: 'mainReadout'},
-	{wallInfo: 'right', data:'moles', attrs:{spcName: 'spc1', tag: 'right'}, readout: 'pistonReadoutPistonRight'}
+	{wallInfo: 'right', data:'moles', attrs: {spcName: 'spc1', tag: 'right'}, readout: 'pistonReadoutPistonRight'}
 	{wallInfo: 'right', data:'qArrowsRate', readout: undefined}
 ],
 ```
