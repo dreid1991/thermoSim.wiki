@@ -2,6 +2,7 @@
 * [[Prompt Data]]
 * [[Scene Data]]
 * [[Objects]]
+* [[Graphs]]
 * [[Quiz]]
 * [[Molecule info]]
 * [[Walls]]
