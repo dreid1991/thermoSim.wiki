@@ -47,12 +47,12 @@ Example:
 		{type: 'Inlet', attrs: {handle: 'inny', wallInfo: 'left', ptIdxs: [3, 4], fracOffset: .3, makeSlider: true, flows: [{spcName: 'spc1', nDotMax: .0001, temp: 300, tag: 'left'}, {spcName: 'spc3', nDotMax: .02, temp: 50, tag: 'left'}]}},
 		{type: 'Outlet', attrs: {handle: 'outty', wallInfo: 'left', ptIdxs: [0, 1], fracOffset: .3}}
 	],
-	records: [
+	dataRecord: [
 		{wallInfo: 'right', data: 'moles', attrs: {spcName: 'spc1', tag: 'right'}},
 		{wallInfo: 'right', data: 'frac', attrs: {spcName: 'spc1', tag: 'right'}},
 		{wallInfo: 'right', data: 'vDist', attrs: {spcName: 'spc1', tag: 'right'}}
 	],
-	readoutEntries: [
+	dataDisplay: [
 		{wallInfo: 'left', data:'tempSmooth', readout: 'mainReadout'},
 		{wallInfo: 'left', data:'q', readout: 'mainReadout'},
 		{wallInfo: 'right', data:'tempSmooth', readout: 'mainReadout'},
