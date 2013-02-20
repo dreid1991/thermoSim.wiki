@@ -22,9 +22,9 @@ objs: [
 	attrs: {
 		handle: 'RightPiston', 
 		wallInfo: 'right', 
-		min:'2', 
-		init:'5', 
-		max:7, 
+		min: 2, 
+		init: 5, 
+		max: 7, 
 		makeSlider:false
 		}
 	},
