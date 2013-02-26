@@ -5,8 +5,8 @@ Listeners are formatted as: The data set I selected is [comparison type] to aval
 Example: 
 ```
 listeners: [
-	{dataSet: {wallInfo: 'left', data: 'temp'}, is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
-	{dataSet: {wallInfo: 'right', data: 'temp'}, is:'equalTo', targetVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'}
+	{dataSet: {wallInfo: 'left', data: 'temp'}, is:'equalTo', checkVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
+	{dataSet: {wallInfo: 'right', data: 'temp'}, is:'equalTo', checkVal:250, alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'}
 ]
 ```
 </p>
