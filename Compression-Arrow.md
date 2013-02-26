@@ -27,15 +27,16 @@ Example:
 <br>
 Example: `handle: 'compyT'`
 ###Clean up with: 
+* ###Clean up with: 
 <ul>
-<li>Sets if the object will be removed on leaving the current prompt or current section.  Defaults to scene type where object is created.</li>
+<li>Sets when the object will be removed.  Can be removed with section or a prompt in the current section  Defaults to scene where object is created.</li>
 <li>Optional.</li>
-<li>Choices: 'section', 'prompt'</li>
+<li>Choices: 'section', 'prompt' + idxToRemoveWith</li>
 <li>Code: 'cleanUpWith'. </li>
 <li>Type: String. </li>
 </ul>
+Example: `cleanUpWith: 'prompt1'`
 <br>
-Example: `cleanUpWith: 'section'`
 ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
