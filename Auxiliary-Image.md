@@ -4,7 +4,7 @@ Places an image in one of the one of the auxiliary slots.  Image source, handle,
 Example:
 ```
 {
-    type: 'AuxPicture', 
+    type: 'AuxImage', 
     attrs: {
         handle: 'monaLisa', 
         imgFunc: 'img(images/someImg.gif)',
