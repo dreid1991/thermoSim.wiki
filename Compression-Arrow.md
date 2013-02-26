@@ -9,8 +9,7 @@ Example:
         handle: 'compArrow', 
         wallInfo: 'right', 
         speed: 2, 
-        bounds: {y: {max: 400, min: 20}},
-        stops: false
+        bounds: {y: {max: 400, min: 20}}
     }
 }
 ```
@@ -75,7 +74,7 @@ Example: `speed: 1.4`
 Example: `bounds: {y: {min: 15, max: 400}}`
 * ###[[Stops]]: 
 <ul>
-<li>Stops the drag arrow from going past the set bounds.</li>
+<li>Sets if the compression arrow makes its own stops.  The stops are placed at the max Y bound.  They stop the drag arrow from going past the set bounds.  </li>
 <li>Optional</li>
 <li>Defaults to: true</li>
 <li>Code: 'stops'. </li>
