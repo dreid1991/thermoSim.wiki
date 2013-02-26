@@ -17,7 +17,7 @@ Example:
 </p>
 
 ##Attributes
-### Handle: 
+* ### Handle: 
 <ul>
 <li>What the object is called internally.</li>
 <li>Required.</li>
@@ -28,7 +28,7 @@ Example:
 Example: `handle: 'compyT'`
 
 
-###Clean up with: 
+* ###Clean up with: 
 <ul>
 <li>Sets when the object will be removed.  Can be removed with section or a prompt in the current section  Defaults to scene where object is created.</li>
 <li>Optional.</li>
@@ -39,7 +39,7 @@ Example: `handle: 'compyT'`
 Example: `cleanUpWith: 'prompt1'`
 <br>
 
-###Wall info: 
+* ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
 <li>Required.</li>
@@ -50,7 +50,7 @@ Example: `cleanUpWith: 'prompt1'`
 <br>
 Example: `wallInfo: 'aWallHandle'`
 
-###Compression speed: 
+* ###Compression speed: 
 <ul>
 <li>Sets how quickly the wall moves to the new set point in pixels per turn.  1.5 -> ~ 1'' on the screen/sec</li>
 <li>Optional</li>
@@ -61,7 +61,7 @@ Example: `wallInfo: 'aWallHandle'`
 <br>
 Example: `speed: 1.4`
 
-###Bounds: 
+* ###Bounds: 
 <ul>
 <li>Sets bounds that the stops enforce.  If stops is false, this does nothing.</li>
 <li>Optional</li>
@@ -73,7 +73,7 @@ Example: `speed: 1.4`
 </ul>
 <br>
 Example: `bounds: {y: {min: 15, max: 400}}`
-###[[Stops]]: 
+* ###[[Stops]]: 
 <ul>
 <li>Stops the drag arrow from going past the set bounds.</li>
 <li>Optional</li>
@@ -83,7 +83,7 @@ Example: `bounds: {y: {min: 15, max: 400}}`
 </ul>
 <br>
 Example: `stop: false`
-###Compression mode: 
+* ###Compression mode: 
 <ul>
 <li>Sets how the wall behaves when molecules hit it.</li>
 <li>Optional</li>
