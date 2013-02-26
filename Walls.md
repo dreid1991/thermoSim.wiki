@@ -57,14 +57,16 @@ Example: `handler: 'staticAdiabatic`
 Example: `bounds: {yMin: 20, yMax: 300}`
 <br>
 
-* ###Volume: 
+* ###Hit mode: 
 <ul>
-<li>Adjusts the top two points of a rectangular container to make the system be the specified volume.  Easier than converting from square pixels to liters yourself.</li>
+<li>Sets what happens when a dot hits the walls.  Includes an arrow that says the dot's change in velocity (`arrowDV`), an arrow that says the dot's speed (`arrowSpd`), and the `std` hit mode.</li>
 <li>Optional</li>
-<li>Code: 'vol'. </li>
-<li>Type: Number </li>
+<li>Defaults to: 'std'</li>
+<li>Options: `arrowSpd`, `arrowDV`, `std`.
+<li>Code: 'hitMode'. </li>
+<li>Type: String</li>
 </ul>
-Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall coordinates.`
+Example: `hitMode: 'arrowSpd' `
 <br>
 
 * ###Volume: 
