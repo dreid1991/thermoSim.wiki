@@ -29,7 +29,7 @@ quiz: [
 ## Short answer / set value:
 Creates text boxes.  Can have multiple questions of these types.  `text` and `textSmall` can be mixed.  `setValues` cannot.  
 <p>
-Stored values can be retreived using [[get]].
+Stored values can be retreived using [[get | Interpreted Expressions]].
 </p>
 <p>
 Using a type of `'textSmall'` will make the text box be a single line.  Use a short `text` for optimal display.
