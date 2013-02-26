@@ -28,9 +28,9 @@ Example:
 Example: `handle: 'sirDragWeight'`
 <br>
 
-* ###Clean up with: 
+###Clean up with: 
 <ul>
-<li>Sets when the object will be removed.  Can be removed with section or a prompt in the current section  Defaults to scene type where object is created.</li>
+<li>Sets when the object will be removed.  Can be removed with section or a prompt in the current section  Defaults to scene where object is created.</li>
 <li>Optional.</li>
 <li>Choices: 'section', 'prompt' + idxToRemoveWith</li>
 <li>Code: 'cleanUpWith'. </li>
