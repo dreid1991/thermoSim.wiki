@@ -21,7 +21,7 @@ Example:
 <li>Sets the image.  This uses the `img` function as shown in [[interpreted expressions]].  Centering and line breaks in `img` will not be interpreted.  The path is relative to the `html` file.</li>
 <li>Required</li>
 <li>Code: 'imgFunc'. </li>
-<li>Type: [[Interpreted expression]] </li>
+<li>Type: [[Interpreted expression | Interpreted expressions]] </li>
 </ul>
 Example: `ingFunc: img(someFoler/anotherFolder/theImage.png)`
 <br>
