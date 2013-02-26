@@ -1,4 +1,4 @@
-There are three main types of quizes:  Multiple choice, short answer, and value setting.  Short answer can be set to have a large or small text box.  Value setting quizzes allow you to feed user input back into the current scene by reloading the scene with new [[get|Get]] data rendered. 
+There are three main types of quizes:  Multiple choice, short answer, and value setting.  Short answer can be set to have a large or small text box.  Value setting quizzes allow you to feed user input back into the current scene by reloading the scene with new [[get|Interpreted Expressions]] data rendered. 
 <br>
 Quizzes are input as lists, but multiple choice can only have one entry.  
 <br>
