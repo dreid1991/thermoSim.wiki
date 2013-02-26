@@ -28,17 +28,21 @@ quiz: [
 
 ## Short answer / set value:
 Creates text boxes.  Can have multiple questions of these types.  `text` and `textSmall` can be mixed.  `setValues` cannot.  
-<br>
+<p>
 Stored values can be retreived using [[get]].
-<br>
+</p>
+<p>
 Using a type of `'textSmall'` will make the text box be a single line.  Use a short `text` for optimal display.
-<br>
-Using a type of `'setVals'` will reload the current level with new user input data.  Note that THIS IS A REALLY POWERFUL FEATURE.
-<br>
-In `text` and `textSmall` you can set the correct _numerical_answer using the answer attribute.  You can set a message to be displayed on a wrong answer using `messageWrong`.  
-<br>
+</p>
+<p>
+Using a type of `'setVals'` will reload the current level with new user input data.  THIS IS A REALLY POWERFUL FEATURE.
+</p>
+<p>
+In `text` and `textSmall` you can set the correct numerical answer using the answer attribute.  User answers must be within 5% of specified value.  You can set a message to be displayed on a wrong answer using `messageWrong`.  
+</p>
+<p>
 Note that `messageWrong` _is_ [[interpreted | Interpreted Expressions]], so `get`s and `eval`s can be used.
-<br>
+</p>
 <p>
 Example:
 ```
