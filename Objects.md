@@ -12,7 +12,7 @@ Objects interact with the system and molecules within it.
 * [[Inlet]]
 * [[Outlet]]
 * [[Tracer]]
-
+* [[Auxiliary Image]]
 <p>
 Example:
 This `objs` creates puts a heater in wall `'left'` and wall `'right'`, and a piston and drag weights on wall `'right'`.  Adding the piston and drag weights make `'right'` into a constant pressure container. 
