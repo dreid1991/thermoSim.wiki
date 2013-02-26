@@ -26,8 +26,9 @@ Example:
 </ul>
 <br>
 Example: `handle: 'compyT'`
+
+
 ###Clean up with: 
-* ###Clean up with: 
 <ul>
 <li>Sets when the object will be removed.  Can be removed with section or a prompt in the current section  Defaults to scene where object is created.</li>
 <li>Optional.</li>
@@ -37,6 +38,7 @@ Example: `handle: 'compyT'`
 </ul>
 Example: `cleanUpWith: 'prompt1'`
 <br>
+
 ###Wall info: 
 <ul>
 <li>Sets which wall the object binds to.  Can be the wall's handle or index.</li>
