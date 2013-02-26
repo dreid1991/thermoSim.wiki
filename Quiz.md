@@ -35,6 +35,10 @@ Using a type of `'textSmall'` will make the text box be a single line.  Use a sh
 <br>
 Using a type of `'setVals'` will reload the current level with new user input data.  Note that THIS IS A REALLY POWERFUL FEATURE.
 <br>
+In `text` and `textSmall` you can set the correct _numerical_answer using the answer attribute.  You can set a message to be displayed on a wrong answer using `messageWrong`.  
+<br>
+Note that `messageWrong` _is_ [[interpreted | Interpreted Expressions]], so `get`s and `eval`s can be used.
+<br>
 <p>
 Example:
 ```
@@ -43,6 +47,8 @@ quiz: [
 		type: 'text',
 		label: 'This label will be displayed above the text box',
 		storeAs: 'thatOneAnswer',
+                answer: 5,
+                messageWrong: 'Your parents have been notified of your poor performance',
 		text: 'Type your answer here.',
 	},
 	{	
