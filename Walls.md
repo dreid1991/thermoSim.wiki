@@ -3,8 +3,8 @@ A list of the walls in the scene.  This goes in the [[scene data|Scene Data]] ob
 Example:
 ```
 	walls: [
-		{pts:[P(40,190), P(255,190), P(255,425), P(40,425)], handler:'staticAdiabatic', handle:'left', bounds: undefined, vol:5, border: {type: 'std', col: Col(155, 155, 155)}},
-		{pts:[P(295,190), P(510,190), P(510,425), P(295,425)], handler:'staticAdiabatic', handle:'right', bounds: {yMin:50, yMax:275}, vol:5, border: {type: 'std', yMin: 50, col: Col(155, 155, 155), width:5}}
+		{pts:[P(40,190), P(255,190), P(255,425), P(40,425)], handler:'staticAdiabatic', handle:'left', bounds: undefined, vol:5, border: {type: 'wrap'}},
+		{pts:[P(295,190), P(510,190), P(510,425), P(295,425)], handler:'staticAdiabatic', handle:'right', bounds: {yMin:50, yMax:275}, vol:5, border: {type: 'open', yMin: 50, col: Col(155, 155, 155), thickness:5}}
 	],
 ```
 </p>
@@ -83,15 +83,16 @@ Example: `hitMode: 'arrowSpd' `
 
 * ###Border: 
 <ul>
-<li>Describes the walls' border.  Can set the border's type, color, and thickness.  Std is the only type right now.  </li>
+<li>Describes the walls' border.  Can set the border's type, color, and thickness.  The types are `open` and `wrap`.  Open is open at the top and its yMin can be specified.</li>
 <li>Optional</li>
-<li>Defaults: width: 5px, Col: Slightly darker than the wall</li>
+<li>Defaults: width: 5px, Col: Slightly darker than the wall, yMin: the top of the wall</li>
 <li>Code: 'border'. </li>
 <li>Type: Object</li>
 </ul>
-Example: `border: {type: 'std', col: Col(200, 100, 100), width: 5}`
+Example: `border: {type: 'open', yMin: 20, col: Col(200, 100, 100), width: 5}`
 <br>
-
+Example: `border: {type: 'wrap', width: 10}`
+<br>
 
 * ###Volume: 
 <ul>
