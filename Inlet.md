@@ -12,7 +12,7 @@ Example:
          wallInfo: 'right',
          width: 40,
 	 depth: 25,
-	 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05}, {spcName: 'spc1', temp: 400, nDotMax: .01}]
+	 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05, tag: 'right'}, {spcName: 'spc1', temp: 400, nDotMax: .01, tag: 'right}]
          ptsIdxs: [3, 4],
          fracOffset: .2
     }
