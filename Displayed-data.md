@@ -42,8 +42,8 @@ dataDisplay: [
 ### Readout: 
 <ul>
 <li>The readout the data is displayed in.  This is not used for heat arrows.  </li>
-<li>Code: 'readout'. </li>
 <li>Required</li>
+<li>Code: 'readout'. </li>
 </ul>
 
 ## All displayable data types followed by data type:
