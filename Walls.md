@@ -69,18 +69,6 @@ Example: `bounds: {yMin: 20, yMax: 300}`
 Example: `hitMode: 'arrowSpd' `
 <br>
 
-* ###Hit mode: 
-<ul>
-<li>Sets what happens when a dot hits the walls.  Includes an arrow that says the dot's change in velocity (`arrowDV`), an arrow that says the dot's speed (`arrowSpd`), and the `std` hit mode.</li>
-<li>Optional</li>
-<li>Defaults to: 'std'</li>
-<li>Options: `arrowSpd`, `arrowDV`, `std`.</li>
-<li>Code: 'hitMode'. </li>
-<li>Type: String</li>
-</ul>
-Example: `hitMode: 'arrowSpd' `
-<br>
-
 * ###Border: 
 <ul>
 <li>Describes the walls' border.  Can set the border's type, color, and thickness.  The types are `open` and `wrap`.  Open is open at the top and its yMin can be specified.</li>
