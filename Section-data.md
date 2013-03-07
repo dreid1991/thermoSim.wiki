@@ -1,4 +1,4 @@
-Holds prompts and added [[scene data]].  Scene data in a section is displayed during the entire section unless removed.  A level consists of a series of scenes and these are displayed as list elements within "sections". Each element in the sections list can have scene data, prompt data, and quiz data. 
+Holds prompts and added [[scene data]].  Scene data in a section is displayed during the entire section unless removed.  A level consists of a list of [[sections | Section data]]. Each element in the sections list can have scene data, prompt data, and quiz data. 
 <p>
 Example:
 
