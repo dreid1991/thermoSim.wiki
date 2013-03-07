@@ -183,3 +183,21 @@ Example: `compMode: 'cpAdiabaticDamped'`
 <li>Code: 'unfreeze'. </li>
 </ul>
 <br>
+
+* ###Drop all onto piston: 
+<ul>
+<li>Moves all the weights onto the piston.  If `'instant'` argument is send, weights move instantly.  If not, they fly at normal speed. </li>
+<li>Command: 'dropAllOntoPiston'. </li>
+<li>Args: `'instant'`</li>
+</ul>
+Example: `{type: 'DragWeights', handle: 'weighty', cmmd: 'dropAllOntoPiston', args: ['instant']}`
+<br>
+
+* ###Drop all into bins: 
+<ul>
+<li>Moves all the weights into the bins.  If `'instant'` argument is send, weights move instantly.  If not, they fly at normal speed. </li>
+<li>Command: 'dropAllIntoBins'. </li>
+<li>Args: `'instant'`</li>
+</ul>
+Example: `{type: 'DragWeights', handle: 'weighty', cmmd: 'dropAllIntoBins'}`
+<br>
