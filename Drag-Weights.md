@@ -186,7 +186,7 @@ Example: `compMode: 'cpAdiabaticDamped'`
 
 * ###Drop all onto piston: 
 <ul>
-<li>Moves all the weights onto the piston.  If `'instant'` argument is send, weights move instantly.  If not, they fly at normal speed. </li>
+<li>Moves all the weights onto the piston.  If `'instant'` argument is sent, weights move instantly.  If not, they fly at normal speed. </li>
 <li>Command: 'dropAllOntoPiston'. </li>
 <li>Args: `'instant'`</li>
 </ul>
@@ -195,7 +195,7 @@ Example: `{type: 'DragWeights', handle: 'weighty', cmmd: 'dropAllOntoPiston', ar
 
 * ###Drop all into bins: 
 <ul>
-<li>Moves all the weights into the bins.  If `'instant'` argument is send, weights move instantly.  If not, they fly at normal speed. </li>
+<li>Moves all the weights into the bins.  If `'instant'` argument is sent, weights move instantly.  If not, they fly at normal speed. </li>
 <li>Command: 'dropAllIntoBins'. </li>
 <li>Args: `'instant'`</li>
 </ul>
