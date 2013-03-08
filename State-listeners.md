@@ -78,3 +78,13 @@ listeners: [
 <li>Type: [[Commands]]</li>
 </ul>
 <br>
+
+* ###Store at satisfy: 
+<ul>
+<li>A list of values to store on satisfy</li>
+<li>Optional.</li>
+<li>Code: 'satisfyStore'. </li>
+<li>Type: List</li>
+</ul>
+Example: `satisfyStore: [{storeAs: 'val1', data: {wallInfo: 'wally', data: 'temp'}}, {storeAs: 'val2', data: {wallInfo: 'wally', data: 'moles', attrs: {spcName: 'spc1', tag: 'wally'}}]`
+<br>
