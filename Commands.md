@@ -33,5 +33,14 @@ Example: `handle: 'losDragWeights'`
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
-Example: `cmmd: ''`
+Example: `cmmd: 'dropAllOntoPiston'`
+<br>
+
+* ###Arguments: 
+<ul>
+<li>A list of the arguments for the command.</li>
+<li>Code: 'args'. </li>
+<li>Type: List. </li>
+</ul>
+Example: `args: ['instant']`
 <br>
