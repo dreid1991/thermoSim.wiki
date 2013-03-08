@@ -72,9 +72,9 @@ listeners: [
 
 * ###Command at satisfy: 
 <ul>
-<li>Commands that are executed on satisfy.</li>
+<li>A list of commands that are executed on satisfy.  See [[commands]] for example.</li>
 <li>Optional.</li>
-<li>Code: 'atSatisfyCmmds'. </li>
+<li>Code: 'satisfyCmmds'. </li>
 <li>Type: [[Commands]]</li>
 </ul>
 <br>
