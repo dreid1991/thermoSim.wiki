@@ -4,7 +4,13 @@ A command calls a function in an object with some specified arguments.  Commands
 <p>
 There are global commands and object-specific commands.  A global command is something that effects the entire scene, like turning on intermolecular forces.  An object-specific command is something that effects a particular object, like freezing a set of [[drag weights]].  Obj-specific commands require a `type` and `handle` which global commands do not.  
 </p>
-
+##Example:
+```
+cmmds: [
+	{type: 'DragWeights', handle: 'draggy', cmmd: 'dropAllOntoPiston', args: ['instant']},
+        {cmmd: 'attract'}
+]
+```
 ## Attributes
 * ###Type: 
 <ul>
