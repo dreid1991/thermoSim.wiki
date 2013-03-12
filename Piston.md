@@ -10,8 +10,7 @@ Example:
         wallInfo: 'right', 
         min: 2, 
         init: 3, 
-        max:7, 
-        makeSlider: false}}
+        max:7}}
     }
 }
 ```
