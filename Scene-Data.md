@@ -2,12 +2,6 @@ The data that describes the physical setup.  All attributes are lists of their e
 
 ## Attributes
 
-* ###Type: 
-<ul>
-<li>'section' or 'prompt'</li>
-</ul>
-
-
 
 * ###[[Walls]]
 
