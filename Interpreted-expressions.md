@@ -10,7 +10,7 @@ A get command can be used in place of any number or embedded in any string in th
 Notice there are some other parameters in the `get`.  They are explained in order below.  
 1. Key the value is stored under.
 <br>
-2. Type the value must be.  Non-int numbers are rounded into ints. If the type of the value and the specified value do not match, the default value is used.
+2. Type the value must be.  Options include `int`, `float`, and `string` for integers, decimal numbers, and text.  Non-int numbers are rounded into ints. If the type of the value and the specified value do not match, the default value is used.
 <br>
 3. The default value used if bad data or no data is entered.
 <br>
