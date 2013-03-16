@@ -48,7 +48,7 @@ Example:
 quiz: [
 	{	
 		type: 'text',
-		label: 'This label will be displayed above the text box',
+		label: 'This label will be displayed to the left of the text box',
 		storeAs: 'thatOneAnswer',
                 answer: 5,
                 messageWrong: 'Your parents have been notified of your poor performance',
@@ -56,6 +56,7 @@ quiz: [
 	},
 	{	
 		type: 'text',
+		preText: 'This text will to above this question',
 		label: 'This is another question that will be displayed below the first.',
 		storeAs: 'thatOtherAnswer',
 		text: 'Type your answer here.',
