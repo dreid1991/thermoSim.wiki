@@ -103,3 +103,22 @@ Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall co
 </ul>
 Example: `temp: 300`
 <br>
+
+## Commands
+
+
+
+* ###Reset work: 
+<ul>
+<li>Sets to work to zero.  </li>
+<li>Cmmd: 'resetWork'. </li>
+</ul>
+Example: `{type: 'wall', handle: 'theHandle', cmmd: 'resetWork'}`
+<br>
+
+* ###Reset q: 
+<ul>
+<li>Sets to heat added to zero.  </li>
+<li>Cmmd: 'resetQ'. </li>
+</ul>
+<br>
