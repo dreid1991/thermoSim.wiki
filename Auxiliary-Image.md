@@ -23,7 +23,7 @@ Example:
 <li>Code: 'imgFunc'. </li>
 <li>Type: [[Interpreted expression | Interpreted expressions]] </li>
 </ul>
-Example: `ingFunc: img(someFoler/anotherFolder/theImage.png)`
+Example: `imgFunc: img(someFoler/anotherFolder/theImage.png)`
 <br>
 
 
