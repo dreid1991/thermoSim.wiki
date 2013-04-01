@@ -1,4 +1,4 @@
-Watches a data set.  If the specified condition is met, the user can advance.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
+Sets up triggers that fire when a specified conditions is met.  All conditions must be met for the used to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
 <br>
 Listeners are formatted as: The data set I selected is [comparison type] to avalue.   
 <p>
@@ -14,33 +14,29 @@ listeners: [
 </p>
 ## Attributes
 
-* ###Data set: 
+* ###Handle: 
 <ul>
-<li>The data set that is checked</li>
+<li>The handle for the listener. </li>
 <li>Required.</li>
-<li>Code: 'dataSet'. </li>
-<li>Type: Object.  Formatted exactly like [[recorded data|Recorded data]]</li>
-</ul>
-<br>
-
-* ###Comparison type: 
-<ul>
-<li>The lists's last value 'is' (comparison type) some value</li>
-<li>Required.</li>
-<li>Code: 'is'. </li>
+<li>Code: 'handle'. </li>
 <li>Type: String</li>
-<li>Options: 'equalTo', 'lessThan', 'greaterThan', 'notEqualTo'</li>
 </ul>
 <br>
 
-* ###Check against: 
+* ###Evaluated expression: 
 <ul>
-<li>Value to check against</li>
+<li>The code that is evaluated each time the conditions are checked.  Data can be gotten using the functions listed in [[evaluated expressions]].  </li>
 <li>Required.</li>
-<li>Code: 'checkVal'. </li>
-<li>Type: Number</li>
+<li>Code: 'expr'. </li>
+<li>Type: Code</li>
 </ul>
 <br>
+
+Examples: 
+```
+expr: "fracDiff(vol('theWall') - vol('theHeater'), 10) < .05" 
+//Returns true if the volume of the wall minus the volume of the heater is within 5% of 10 liters.
+```
 
 * ###Check on: 
 <ul>
