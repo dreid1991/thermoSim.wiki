@@ -5,7 +5,44 @@ You can embed javascript code in your text or scene data.  These expressions are
 A list of the functions that deal with data and response handling is shown below.  The code of the functions is shown further down.  The functions for manipulating walls are objects are described in [[SOMETHING]]
 </p>
 <p>
-* 
+
+###Temperature (smooth): 
+<ul>
+<li>Gets the temperature of wall with specified handle. Averages the last half-second's data points to reduce noise.</li>
+</ul>
+Example: `tempSmooth('ofChina')`
+<br>
+
+###Temperature: 
+<ul>
+<li>Gets the temperature of wall with specified handle</li>
+</ul>
+Example: `temp('berlin')`
+<br>
+
+###Internal pressure: 
+<ul>
+<li>Gets the internal pressure of wall with specified handle</li>
+</ul>
+Example: `pInt('jericho')`
+<br>
+
+###External pressure: 
+<ul>
+<li>Gets the volume of wall with specified handle.</li>
+</ul>
+Example: `pExt('USMexico')`
+<br>
+
+###Volume: 
+<ul>
+<li>Gets the external pressure of wall with specified handle.</li>
+</ul>
+Example: `vol('fishTank') - vol('fish')`
+<br>
+
+Follow this pattern for the rest of the functions.  `Args` for mole fraction and others is formatted as `{spcName: "theName", tag: "theTag"}`
+
 ```
 DataGetFuncs = {
 	tempSmooth: function(wallHandle) {
