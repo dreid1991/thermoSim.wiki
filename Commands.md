@@ -14,7 +14,7 @@ Removes the wall.
 <br>
 Example: `'walls.remove('wall1')'`
 
-##Add wall:
+###Add wall:
 Adds a wall.  Requires attributes as described in wall scene data.
 <br>
 Example: `'walls.addWall({... attributes ...})'`
