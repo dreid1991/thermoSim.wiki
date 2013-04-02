@@ -5,8 +5,7 @@ A command is a piece of [[evaluated code | evaluated expressions]].  They can be
 ##Example:
 ```
 cmmds: [
-	{type: 'DragWeights', handle: 'draggy', cmmd: 'dropAllOntoPiston', args: ['instant']},
-        {cmmd: 'attract'}
+	'curLevel.attract()', 'if (time('Berlin') == 1991) {walls.Berlin.remove()}'
 ]
 ```
 ## Attributes
