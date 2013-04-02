@@ -5,9 +5,9 @@ Example:
 ```
 sets:[
 	{address:'interalPressure', label:'P Int', pointCol:Col(255,50,50), flashCol:Col(255,200,200),
-	 data:{x: {wallInfo: 'left', data: 'vol'}, y: {wallInfo: 'left', data: 'pInt'}}, trace: true, fillInPts: true, fillInPtsMin: 5},
+	 data:{x: 'vol("right")', y: "pInt('right')"}, trace: true, fillInPts: true, fillInPtsMin: 5},
 	{address:'externalPRessure', label:'P Ext', pointCol:Col(0, 255,50), flashCol:Col(255,200,200),
-	 data:{x: {wallInfo: 'left', data: 'vol'}, y: {wallInfo: 'left', data: 'pExt'}}, trace: true, fillInPts: true, fillInPtsMin: 5}
+	 data:{x: "vol('right')", y: 'pExt("right")'}, trace: true, fillInPts: true, fillInPtsMin: 5}
 				
 ]
 ```
@@ -15,11 +15,11 @@ sets:[
 
 ## Attributes
 
-* ###Address: 
+* ###Handle: 
 <ul>
-<li>Like handle, but a different name...</li>
+<li>What the set is called.  Used for removing or hiding.</li>
 <li>Required.</li>
-<li>Code: 'address'. </li>
+<li>Code: 'handle'. </li>
 <li>Type: String. </li>
 </ul>
 <br>
@@ -53,15 +53,15 @@ sets:[
 
 * ###Data: 
 <ul>
-<li>X and Y data.  Formatted exactly like data in [[recorded data|Recorded data]]</li>
+<li>X and Y data.  </li>
 <li>Required.</li>
 <li>Code: 'data'. </li>
-<li>Type: [[Color]]. </li>
+<li>Type: Object with x and y attributes.  X and y values are [[evaluated|evaluated expressions]]. </li>
 </ul>
-Example: `data: {x: {wallInfo: 'left', data: 'vol'}, y: {wallInfo: 'left', data: 'pExt'}}`
+Example: `data: {x: "work('wally')", y: "pExt('wally')"}`
 <br>
 
-* ###Trace data: 
+* ###Trace: 
 <ul>
 <li>Sets if there is a line tracing the data</li>
 <li>Optional.</li>
