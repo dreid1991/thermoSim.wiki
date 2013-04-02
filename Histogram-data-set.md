@@ -4,7 +4,7 @@ Data sets for [[histograms|Graphs]].  Can only have one set.  Only supports velo
 Example:
 ```
 sets:[
-	{barCol: Col(150, 0, 0), data: {x: {wallInfo: 'right', data: 'vDist', attrs: {tag: 'right', spcName: 'spc1'}}}}
+	{barCol: Col(150, 0, 0), data: "vDist('wally', {spcName: 'spc1', tag: 'wally'})"}
 				
 ]
 ```
@@ -23,11 +23,10 @@ sets:[
 
 * ###Data: 
 <ul>
-<li>The data to place in bins.  Formatted exactly like data in [[recorded data|Recorded data]]</li>
+<li>The data to place in bins.</li>
 <li>Required.</li>
 <li>Code: 'data'. </li>
-<li>Type: [[Color]]. </li>
+<li>Type: [[Evaluated expression]]. </li>
 </ul>
-Example: `data: {x: {wallInfo: 'left', data: 'vol'}}`
+Example: `data: "vDist('wally', {spcName: 'spc1', tag: 'wally'})"}`
 <br>
-
