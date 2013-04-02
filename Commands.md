@@ -1,9 +1,7 @@
 <p>
-A command calls a function in an object with some specified arguments.  Commands can be part of [[scene data]], where they will be called when the scene loads, or in a [[state listener|State Listeners]], where they are called when the listener is satisfied.  Commands are always contained in a list.  This makes it so you can execute any number of commands on load or when a listener is satisfied.  Each command contains up to four aguments: The type of object you issue a command to, the handle of the object, the command name, and a list of the arguments.  They are explained below.  
+A command is a piece of [[evaluated code | evaluated expressions]].  They can be used to add, modify, or remove anything in the simulation.  Commands are always found in lists, making it easier to preform multiple actions.  A command can call any function and run any code.  A few useful techniques are shown below.  
 </p>
-<p>
-There are global commands and object-specific commands.  A global command is something that affects the entire scene, like turning on intermolecular forces.  An object-specific command is something that effects a particular object, like freezing a set of [[drag weights]].  Obj-specific commands require a `type` and `handle` which global commands do not.  
-</p>
+
 ##Example:
 ```
 cmmds: [
