@@ -4,7 +4,7 @@
 * [[Objects]]
 * [[Graphs]]
 * [[Quiz]]
-* [[Molecule info]]
+* [[Molecule selector | Molecule info]]
 * [[Walls]]
 * [[Reactions]]
 * [[Recorded Data]]
