@@ -10,4 +10,4 @@
 * [[Recorded Data]]
 * [[Displayed Data]]
 * [[State Listeners]]
-* [[Interpreted expressions]]
+* [[Evaluated expressions]]
