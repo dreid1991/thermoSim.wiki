@@ -97,6 +97,6 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 </ul>
 Example: 
 ```
-satisfyStore: [{storeAs: 'pDiff', expr: "pExt('wall1') - pExt('wall2')", storeAs: '2xTemp', expr: "2 * temp('wall1')"]
+satisfyStore: [{storeAs: 'pDiff', expr: "pExt('wall1') - pExt('wall2')"}, storeAs: '2xTemp', expr: "2 * temp('wall1')"}]
 ```
 <br>
