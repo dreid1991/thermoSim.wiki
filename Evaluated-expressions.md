@@ -31,7 +31,7 @@ You might want to perform some math on a user inputted value.  Say you wanted th
 {type: 'spc3', pos: P(45,200), dims: V(200, 200), count: 'eval(get("numMoles", "int", 200, 100, 300)*1000)', temp:150, returnTo: 'left', tag: 'left'},
 ```
 
-Note: Eval only needs to be used when doing math in scene data or text when the expression must be flagged for evaluation.  If it is an expression meant for evaluation like in a state listener, it is automatically evaluated.
+Note: Eval only needs to be used when doing math in scene data or text where the expression must be flagged for evaluation.  If it is an expression meant for evaluation like in a state listener, it is automatically evaluated.
 
 This would feed the input value * 1000 into the simulation.  Note that there are 1000 molecules per mole in this simulation.  Any type of math can be done.  The <a href='http://www.w3schools.com/jsref/jsref_obj_math.asp'>Math</a> object is available.  
 
