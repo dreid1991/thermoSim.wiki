@@ -37,7 +37,18 @@ Examples:
 expr: "fracDiff(vol('theWall') - vol('theHeater'), 10) < .05" 
 //Returns true if the volume of the wall minus the volume of the heater is within 5% of 10 liters.
 ```
-
+```
+expr: "pExt('wall1') == pExt('wall2')" 
+//Returns true if the external pressures of walls 1 and 2 are equal.
+```
+```
+expr: "temp('wall1') > 250 && q('wall1') < 5" 
+//Returns true if wall1 is hotter than 250 K _and _less than 5 kJ heat has been added.  Maybe you want them to heat it efficiently. 
+```
+```
+expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2" 
+//Returns true if wall1 _or_ wall2 has an external pressure of at least 2 bar.  
+```
 * ###Check on: 
 <ul>
 <li>Sets if the condition is checked constantly or only on attempted advance.</li>
