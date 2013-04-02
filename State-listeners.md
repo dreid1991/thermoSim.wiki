@@ -81,10 +81,10 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 
 * ###Command at satisfy: 
 <ul>
-<li>A list of commands that are executed on satisfy.  See [[commands]] for example.</li>
+<li>A list of list of [[evaluated expressions]]</li>
 <li>Optional.</li>
 <li>Code: 'satisfyCmmds'. </li>
-<li>Type: [[Commands]]</li>
+<li>Type: List of code.</li>
 </ul>
 <br>
 
@@ -97,7 +97,6 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 </ul>
 Example: 
 ```
-satisfyStore: [{storeAs: 'val1', data: {wallInfo: 'wally', data: 'temp'}}, 
-{storeAs: 'val2', data: {wallInfo: 'wally', data: 'moles', attrs: {spcName: 'spc1', tag: 'wally'}}]
+satisfyStore: [{storeAs: 'pDiff', expr: "pExt('wall1') - pExt('wall2')", storeAs: '2xTemp', expr: "2 * temp('wally')"]
 ```
 <br>
