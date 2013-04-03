@@ -5,10 +5,10 @@ Example:
 graphs: [
 	{type: 'Scatter', handle:'pVSvLeft', xLabel:"P Int.", yLabel:"Temp (K)", axesInit:{x:{min:6, step:2}, y:{min:0, step:50}},
 		sets:[
-		{handle:'interalPressure', label:'P Int', pointCol:Col(255,50,50), flashCol:Col(255,200,200),
-		 data:{x: 'vol("right")', y: "pInt('right')"}, trace: true, fillInPts: true, fillInPtsMin: 5},
-		{handle:'externalPRessure', label:'P Ext', pointCol:Col(0, 255,50), flashCol:Col(255,200,200),
-		 data:{x: "vol('right')", y: 'pExt("right")'}, trace: true, fillInPts: true, fillInPtsMin: 5}
+			{handle:'interalPressure', label:'P Int', pointCol:Col(255,50,50), flashCol:Col(255,200,200),
+			 data:{x: 'vol("right")', y: "pInt('right')"}, trace: true, fillInPts: true, fillInPtsMin: 5},
+			{handle:'externalPRessure', label:'P Ext', pointCol:Col(0, 255,50), flashCol:Col(255,200,200),
+			 data:{x: "vol('right')", y: 'pExt("right")'}, trace: true, fillInPts: true, fillInPtsMin: 5}
 				
 ]
 				
