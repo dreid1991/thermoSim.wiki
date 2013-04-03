@@ -170,34 +170,34 @@ Example: `compMode: 'cpAdiabaticDamped'`
 </ul>
 <br>
 
-* ###Freeze: 
+* ###Disable: 
 <ul>
-<li>Freezes the object.  Weights cannot be added or removed when frozen.</li>
-<li>Code: 'freeze'. </li>
+<li>Disables the object.  Weights cannot be added or removed when disabled.</li>
+<li>Code: 'disable'. </li>
 </ul>
 <br>
 
-* ###Unfreeze: 
+* ###Enable: 
 <ul>
-<li>Unfreezes the object.  Weights can be added or removed.</li>
-<li>Code: 'unfreeze'. </li>
+<li>Enablesthe object.  Weights can be added or removed.</li>
+<li>Function: 'enable'. </li>
 </ul>
 <br>
 
 * ###Drop all onto piston: 
 <ul>
 <li>Moves all the weights onto the piston.  If `'instant'` argument is sent, weights move instantly.  If not, they fly at normal speed. </li>
-<li>Command: 'dropAllOntoPiston'. </li>
+<li>Function: 'dropAllOntoPiston'. </li>
 <li>Args: `'instant'`</li>
 </ul>
-Example: `{type: 'DragWeights', handle: 'weighty', cmmd: 'dropAllOntoPiston', args: ['instant']}`
+Example: `"curLevel.dragWeightsWeighty.dropAllIntoBins('instant')"`
 <br>
 
 * ###Drop all into bins: 
 <ul>
 <li>Moves all the weights into the bins.  If `'instant'` argument is sent, weights move instantly.  If not, they fly at normal speed. </li>
-<li>Command: 'dropAllIntoBins'. </li>
+<li>Function: 'dropAllIntoBins'. </li>
 <li>Args: `'instant'`</li>
 </ul>
-Example: `{type: 'DragWeights', handle: 'weighty', cmmd: 'dropAllIntoBins'}`
+Example: `'curLevel.dragWeightsWeighty.dropAllIntoBins()'`
 <br>
