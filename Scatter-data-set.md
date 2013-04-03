@@ -4,9 +4,9 @@ Data sets for [[scatter plots|Graphs]].  Can plot multiple sets.
 Example:
 ```
 sets:[
-	{address:'interalPressure', label:'P Int', pointCol:Col(255,50,50), flashCol:Col(255,200,200),
+	{handle:'interalPressure', label:'P Int', pointCol:Col(255,50,50), flashCol:Col(255,200,200),
 	 data:{x: 'vol("right")', y: "pInt('right')"}, trace: true, fillInPts: true, fillInPtsMin: 5},
-	{address:'externalPRessure', label:'P Ext', pointCol:Col(0, 255,50), flashCol:Col(255,200,200),
+	{handle:'externalPRessure', label:'P Ext', pointCol:Col(0, 255,50), flashCol:Col(255,200,200),
 	 data:{x: "vol('right')", y: 'pExt("right")'}, trace: true, fillInPts: true, fillInPtsMin: 5}
 				
 ]
