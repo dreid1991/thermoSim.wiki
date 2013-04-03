@@ -160,4 +160,18 @@ Example: `colMax: Col(100, 100, 255)`
 </ul>
 <br>
 
-* ###
+* ###Enable
+<ul>
+<li>Enables the heater</li>
+<li>Function: 'enable'</li>
+</ul>
+Example: `'curLevel.heaterSpace.enable()'`
+<br>
+
+* ###Disable
+<ul>
+<li>Disables the heater</li>
+<li>Function: 'disable'</li>
+</ul>
+Example: `'curLevel.heaterSpace.disable()'`
+<br>
