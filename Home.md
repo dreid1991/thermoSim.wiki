@@ -8,6 +8,6 @@
 * [[Walls]]
 * [[Reactions]]
 * [[Recorded Data]]
-* [[Displayed Data]]
+* [[Readout Data]]
 * [[State Listeners]]
 * [[Evaluated expressions]]
