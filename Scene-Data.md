@@ -14,7 +14,7 @@ The data that describes the physical setup.  All attributes are lists of their e
 
 * ###[[Recorded data]]
 
-* ###[[Displayed data]]
+* ###[[Readout data]]
 
 * ###[[Graphs]]
 
