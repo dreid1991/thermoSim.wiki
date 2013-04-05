@@ -6,9 +6,9 @@ Pistons automatically create a readout located in the empty space just under the
 Example:
 ```
 dataReadouts: [
-	{label: 'Temp: ', expr: 'tempSmooth("wally")', units: 'K', sigFigs: 3, handle: 'someTemp', readout: 'mainReadout'},
-	{label: 'Vol: ', expr: 'vol("wally")', units: 'L', sigFigs: 3, handle: 'loopy', readout: 'mainReadout'}
-	{label: 'fracRct: ', expr: 'frac("wally", {spcName: "spc1", tag: "wally"}) + frac("wally", {spcName: "spc2", tag: "wally"})', sigFigs: 2, handle: 'fractionReactants', readout: 'mainReadout'}
+	{label: 'Temp: ', expr: 'tempSmooth("wally")', units: 'K', decPlaces: 3, handle: 'someTemp', readout: 'mainReadout'},
+	{label: 'Vol: ', expr: 'vol("wally")', units: 'L', decPlaces: 3, handle: 'loopy', readout: 'mainReadout'}
+	{label: 'fracRct: ', expr: 'frac("wally", {spcName: "spc1", tag: "wally"}) + frac("wally", {spcName: "spc2", tag: "wally"})', decPlaces: 2, handle: 'fractionReactants', readout: 'mainReadout'}
 
 ],
 ```
@@ -51,10 +51,10 @@ dataReadouts: [
 <li>Code: 'units'. </li>
 </ul>
 
-### Significant figures: 
+### Decimal places: 
 <ul>
-<li>The number of significant figures</li>
-<li>Required</li>
-<li>Code: 'sigFigs'. </li>
+<li>The digits after the decimal place</li>
+<li>Optional</li>
+<li>Defaults to: 1</li>
+<li>Code: 'decPlaces'. </li>
 </ul>
-
