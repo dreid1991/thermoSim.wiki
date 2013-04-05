@@ -1,4 +1,4 @@
-Defines the button groups to be added with a [[scene data].  The title, order, and handle of button groups can be specified.  Button groups can hold any number of buttons (assuming they fit on the page).  This is a scene data attribute.  Button groups can be manipulated through the [[button manager]]. 
+Defines the button groups to be added with a [[scene data]].  The title, order, and handle of button groups can be specified.  Button groups can hold any number of buttons (assuming they fit on the page).  This is a scene data attribute.  Button groups can be manipulated through the [[button manager]]. 
 
 <p>
 Example:
