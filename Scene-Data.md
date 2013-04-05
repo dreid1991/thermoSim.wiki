@@ -24,7 +24,7 @@ The data that describes the physical setup.  All attributes are lists of their e
 
 * ###[[Button groups]]
 
-* ###[[Buttons]
+* ###[[Buttons]]
 
 <p>
 Example:
