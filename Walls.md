@@ -92,6 +92,17 @@ Example: `border: {type: 'wrap', width: 10}`
 Example: `vol: 5 //System volume will be 5 liters.  This overrides given wall coordinates.`
 <br>
 
+* ###Close wall: 
+<ul>
+<li>Sets if the wall is closed automatically (make a line from the last point to the first)</li>
+<li>Optional</li>
+<li>Defaults to: true</li>
+<li>Code: 'close'. </li>
+<li>Type: Boolean</li>
+</ul>
+Example: `close: false`
+<br>
+
 * ###Temperature: 
 <ul>
 <li>Sets the temperature of the wall</li>
