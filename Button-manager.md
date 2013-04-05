@@ -1,0 +1,1 @@
+The button manager controls adding and removing of [[buttons]] and [[button groups]].  Its functions are described below.
