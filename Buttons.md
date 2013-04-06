@@ -4,10 +4,10 @@ Creates buttons that are placed in [[button groups]].  The buttons take a handle
 Example:
 ```
 buttons: [
-	{groupHandle: 'heaterState', handle: 'on', label: 'On', exprs: ['curLevel.heaterHeaty.enable()']},
+	{groupHandle: 'heaterState', handle: 'on', label: 'On', isDown: true, exprs: ['curLevel.heaterHeaty.enable()']},
 	{groupHandle: 'heaterState', handle: 'off', label: 'Off', exprs: ['curLevel.heaterHeaty.disable()']},
 	{groupHandle: 'tempControl', handle: 'adiabatic', label: 'Adiabatic', exprs: ['walls.wally.isothermalStop()']},
-	{groupHandle: 'tempControl', handle: 'isothermal', label: 'Isothermal', exprs: ['walls.wally.isothermalInit()']},
+	{groupHandle: 'tempControl', handle: 'isothermal', isDown: true, label: 'Isothermal', exprs: ['walls.wally.isothermalInit()']},
 	{groupHandle: 'rxnControl', handle: 'rxn1On', label: 'Forward on', exprs: ['collide.enableRxn("rxn1")']},
 	{groupHandle: 'rxnControl', handle: 'rxn1Off', label: 'Forward off', exprs: ['collide.disableRxn("rxn1")']},
 	{groupHandle: 'rxnControl', handle: 'rxn2On', label: 'Backward on', exprs: ['collide.enableRxn("rxn2")']},
@@ -47,6 +47,17 @@ Example: `groupHandle: 'heaterControl'`
 <li>Type: String. </li>
 </ul>
 Example: `label: 'Off'`
+<br>
+
+* ###Starts down: 
+<ul>
+<li>Sets if the button is switched down.  If radio, only one can be switched down.</li>
+<li>Optional</li>
+<li>Default to: false. </li>
+<li>Code: 'isDown'. </li>
+<li>Type: Boolean. </li>
+</ul>
+Example: `isDown: true`
 <br>
 
 * ###Expressions:
