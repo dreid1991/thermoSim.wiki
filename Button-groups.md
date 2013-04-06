@@ -1,11 +1,11 @@
-Defines the button groups to be added with a [[scene data]].  The title, order, and handle of button groups can be specified.  Button groups can hold any number of buttons (assuming they fit on the page).  This is a scene data attribute.  Button groups can be manipulated through the [[button manager]]. 
+Defines the button groups to be added with a [[scene data]].  The title, order, and handle of button groups can be specified.  Button groups can hold any number of buttons (assuming they fit on the page).  You can set whether the group behaves as a set of radio, toggleable, or as simply clickable buttons.  Which buttons start as toggled down is defined in the buttons.  This is a scene data attribute.  Button groups can be manipulated through the [[button manager]]. 
 
 <p>
 Example:
 ```
 buttonGroups: [
-	{handle: 'heaterState', label: 'Heater', prefIdx: 1},
-	{handle: 'tempControl', label: 'Temp control'},
+	{handle: 'heaterState', label: 'Heater', prefIdx: 1, isRadio: true},
+	{handle: 'tempControl', label: 'Temp control', isRadio: true},
 	{handle: 'rxnControl', label: 'Rxn control'}
 ]
 
@@ -34,6 +34,28 @@ Example: `handle: 'heaterControl'`
 Example: `handle: 'Heater'`
 <br>
 
+* ###Is radio group: 
+<ul>
+<li>Sets if the button group behaves as a set of radio buttons.  This will overrule being set to toggleable if both are set to true.</li>
+<li>Optional</li>
+<li>Defaults to: false</li>
+<li>Code: 'isRadio'. </li>
+<li>Type: Boolean</li>
+</ul>
+Example: `isRadio: true`
+<br>
+
+* ###Is toggleable group: 
+<ul>
+<li>Sets if the button groups behave as toggleable.</li>
+<li>Optional</li>
+<li>Defaults to: false</li>
+<li>Code: 'isToggle'. </li>
+<li>Type: Boolean</li>
+</ul>
+Example: `isToggle: true`
+<br>
+
 * ###Preferred index: 
 <ul>
 <li>Sets the index in the group holder the group is placed.  Lower (down to zero) means higher.</li>
@@ -55,4 +77,3 @@ Example: `prefIdx: 3`
 </ul>
 Example: `cleanUpWith: 'prompt1'`
 <br>
-
