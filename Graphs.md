@@ -86,13 +86,15 @@ graphs: [
 
 ## Commands
 Graphs can be accessed under `curLevel.graphs.[graphHandle]`.  
-* ###Disable:
+<br>
+
+###Disable:
 <ul>
 <li>Stops the graph from displaying new points</li>
 <li>Example: `curLevel.graphs.pVSv.disable()`</li>
 </ul> 
 <br>
-* ###Enable:
+###Enable:
 <ul>
 <li>Stops the graph from displaying new points</li>
 <li>Arguments: [Boolean to set if a new point is added when enabled.  Defaults to false]</li>
