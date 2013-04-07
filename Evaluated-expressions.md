@@ -69,6 +69,13 @@ Example: `tempSmooth('ofChina')`
 Example: `temp('berlin')`
 <br>
 
+###Collision frequency: 
+<ul>
+<li>Gets the collision frequency.  This takes no arguments.</li>
+</ul>
+Example: `collisions()`
+<br>
+
 ###Internal pressure: 
 <ul>
 <li>Gets the internal pressure of wall with specified handle</li>
