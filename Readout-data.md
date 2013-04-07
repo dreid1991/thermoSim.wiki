@@ -41,7 +41,7 @@ dataReadouts: [
 <li>Sets the expression used to get data.</li>
 <li>Required.</li>
 <li>Code: 'expr'. </li>
-<li>Type: [[Evaluated expression]]</li>
+<li>Type: [[Evaluated expression|evaluated expressions]]</li>
 </ul>
 
 ### Units: 
