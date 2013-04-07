@@ -28,7 +28,7 @@ dataRecord: [
 ### Handle: 
 <ul>
 <li>Wall handle that the data is recorded for.</li>
-<li>Required.</li>
+<li>Required if by wall.</li>
 <li>Code: 'wallInfo'. </li>
 </ul>
 
@@ -52,6 +52,7 @@ dataRecord: [
 * Time, `time`
 * Temperature, `temp`
 * Internal pressure, `pInt`
+* Collision frequency - just `{data: 'collisions'}`
 * Volume, `vol`
 * External pressure, `pExt`
 * Work, `work`
