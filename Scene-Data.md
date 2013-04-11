@@ -18,6 +18,8 @@ The data that describes the physical setup.  All attributes are lists of their e
 
 * ###[[Graphs]]
 
+* ###[[Triggers]]
+
 * ###[[Reactions]]
 
 * ###[[Commands]]
