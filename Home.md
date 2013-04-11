@@ -11,5 +11,5 @@
 * [[Reactions]]
 * [[Recorded Data]]
 * [[Readout Data]]
-* [[State Listeners]]
+* [[Triggers]]
 * [[Evaluated expressions]]
