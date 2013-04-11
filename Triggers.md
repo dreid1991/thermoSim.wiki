@@ -1,4 +1,4 @@
-Sets up triggers that fire when a specified conditions is met.  All conditions must be met for the used to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
+Sets up triggers that fire when a specified conditions is met.  Unless otherwise specified, all triggers must be met to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
 <br>
 Listeners are formatted as: The data set I selected is [comparison type] to avalue.   
 <p>
@@ -8,7 +8,7 @@ listeners: [
 	{handle: 'bicycle', expr: 'fracDiff(temp("berlin"), 250) < .05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{handle: 'door', expr: 'fracDiff(temp("china"), 250), <.05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{handle: 'freezeOnPlaceLeft', expr: 'pExt("berlin") == 4', satisfyCmmds: ['curLevel.dragWeightsBerlin.freeze()']},
-	{handle: 'freezeOnPlaceRight', expr: 'pExt("china") == 4', satisfyCmmds: ['curLevel.dragWeightsChina.freeze()']}
+	{handle: 'freezeOnPlaceRight', expr: 'pExt("china") == 4', satisfyCmmds: ['curLevel.dragWeightsChina.freeze()'], requiredForAdvance: false}
 ]
 ```
 </p>
@@ -20,6 +20,16 @@ listeners: [
 <li>Required.</li>
 <li>Code: 'handle'. </li>
 <li>Type: String</li>
+</ul>
+<br>
+
+* ###Required for advance: 
+<ul>
+<li>Sets if the trigger must be satisfied to advance. </li>
+<li>Optional.</li>
+<li>Defaults to: true</li>
+<li>Code: 'requiredForAdvance'. </li>
+<li>Type: Boolean</li>
 </ul>
 <br>
 
