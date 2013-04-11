@@ -4,7 +4,7 @@ Listeners are formatted as: The data set I selected is [comparison type] to aval
 <p>
 Example: 
 ```
-listeners: [
+triggers: [
 	{handle: 'bicycle', expr: 'fracDiff(temp("berlin"), 250) < .05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{handle: 'door', expr: 'fracDiff(temp("china"), 250), <.05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{handle: 'freezeOnPlaceLeft', expr: 'pExt("berlin") == 4', satisfyCmmds: ['curLevel.dragWeightsBerlin.freeze()']},
