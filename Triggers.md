@@ -1,6 +1,6 @@
-Sets up triggers that fire when a specified conditions is met.  Unless otherwise specified, all triggers must be met to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The listener can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the listener will be satisfied once the condition has been met once.  If it checks when they click 'next', the listener must be satisfied on the click. 
+Sets up triggers that fire when a specified conditions is met.  Unless otherwise specified, all triggers must be met to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The trigger can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the trigger will be satisfied once the condition has been met once.  If it checks when they click 'next', the trigger must be satisfied on the click. 
 <br>
-Listeners are formatted as: The data set I selected is [comparison type] to avalue.   
+Triggers are formatted as: The data set I selected is [comparison type] to a value.   
 <p>
 Example: 
 ```
@@ -16,7 +16,7 @@ triggers: [
 
 * ###Handle: 
 <ul>
-<li>The handle for the listener. </li>
+<li>The handle for the trigger. </li>
 <li>Required.</li>
 <li>Code: 'handle'. </li>
 <li>Type: String</li>
@@ -81,7 +81,7 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 
 * ###Alert priority: 
 <ul>
-<li>Sets the priority of the listener's alert.  Unsatisfied listeners with higher alert priorities will have their message displayed over listeners with lower priorities.  A higher number means higher priority.</li>
+<li>Sets the priority of the trigger's alert.  Unsatisfied triggers with higher alert priorities will have their message displayed over triggers with lower priorities.  A higher number means higher priority.</li>
 <li>Optional.</li>
 <li>Defaults to: 0</li>
 <li>Code: 'priorityUnsatisfied'. </li>
