@@ -8,7 +8,7 @@ Example:
     attrs: {
          handle: 'heaterRight', 
          wallInfo: 'right',
-         tempMax: 20
+         max: 1
     }
 }
 ```
@@ -109,11 +109,11 @@ Example: `temp: 5`
 <ul>
 <li>Sets the maximum and minimum temperature the heater can reach</li>
 <li>Optional</li>
-<li>Defaults to: 35</li>
-<li>Code: 'tempMax'. </li>
+<li>Defaults to: 1</li>
+<li>Code: 'max'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `tempMax: 20`
+Example: `max: 2`
 <br>
 
 * ###Default color: 
