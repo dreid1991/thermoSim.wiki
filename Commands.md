@@ -3,7 +3,7 @@ A command is a piece of [[evaluated code | evaluated expressions]].  They can be
 </p>
 
 ##Scene data commands
-Scene data commands can be input in three ways: As spans, as points, or as string.
+Scene data commands can be input in three ways: As spans, as points, or as strings.
 <p>
 Spans have a spawn, remove, and cleanUpWith attribute.  As example is shown below.
 <br>
