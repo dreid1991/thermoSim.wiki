@@ -2,23 +2,26 @@ There are three main types of quizes:  Multiple choice, short answer, and value 
 <br>
 Quizzes are input as lists, so there can be multiple questions per quiz 
 <br>
-Short answer and value setting responses are saved under the key entrered in `storeAs`.  If no key is entered, the key is stored in the format `'ansS' + sectionIdx + 'P' + promptIdx + 'Q' + questionIdx`.
+Responses are saved under the question's `storeAs` key.  Multiple choice questions answers store the index of the answer selected with 0 being the first choice, 
 ## Multiple choice:
-The `message` is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+The `messageWrong` is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
 <br>
-Only `textSmall` and `text` can be mixed in one quiz.  
-
+Only `setVals` cannot be mixed with other question types in one quiz.  
+<p>
+Stored values can be retrieved using [[get | Interpreted Expressions]].
+</p>
 <p>
 Example:
 ```
 quiz: [
 	{	
 		type:'multChoice', 
+		storeAs: 'theIndexTheyChose',
 		options: [
-			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq3.gif)", isCorrect: false, message:"That's not correct"},
-			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq3.gif)", isCorrect: false, message:"That's not correct"},
-			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq4.gif)", isCorrect: true},
-			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq5.gif)", isCorrect: false, message:"That's not correct"}
+			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq3.gif)", correct: false, message:"That's not correct"},
+			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq3.gif)", correct: false, message:"That's not correct"},
+			{text:"img(img/cvcp/eq1.gif) and img(img/cvcp/eq4.gif)", correct: true},
+			{text:"img(img/cvcp/eq2.gif) and img(img/cvcp/eq5.gif)", correct: false, message:"That's not correct"}
 		]
 	}
 ]
@@ -26,10 +29,8 @@ quiz: [
 </p>
 
 ## Short answer / set value:
-Creates text boxes.  Can have multiple questions of these types.  `text` and `textSmall` can be mixed.  `setValues` cannot.  
-<p>
-Stored values can be retreived using [[get | Interpreted Expressions]].
-</p>
+Creates text boxes.  
+
 <p>
 Using a type of `'textSmall'` will make the text box be a single line.  Use a short `text` for optimal display.
 </p>
