@@ -1,6 +1,6 @@
 There are three main types of quizes:  Multiple choice, short answer, and value setting.  Short answer can be set to have a large or small text box.  Value setting quizzes allow you to feed user input back into the current scene by reloading the scene with new [[get|Interpreted Expressions]] data rendered. 
 <br>
-Quizzes are input as lists, but multiple choice can only have one entry.  
+Quizzes are input as lists, so there can be multiple questions per quiz 
 <br>
 Short answer and value setting responses are saved under the key entrered in `storeAs`.  If no key is entered, the key is stored in the format `'ansS' + sectionIdx + 'P' + promptIdx + 'Q' + questionIdx`.
 ## Multiple choice:
