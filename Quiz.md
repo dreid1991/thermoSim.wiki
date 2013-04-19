@@ -4,7 +4,7 @@ Quizzes are input as lists, so there can be multiple questions per quiz
 <br>
 Responses are saved under the question's `storeAs` key.  Multiple choice questions answers store the index of the answer selected with 0 being the first choice, 
 ## Multiple choice:
-The `messageWrong` is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
+The `message` is an alert displayed when the option is clicked.  It is optional.  If the user selects the correct answer, the simulation advances, else it does not.  
 <br>
 Only `setVals` cannot be mixed with other question types in one quiz.  
 <p>
@@ -38,10 +38,10 @@ Using a type of `'textSmall'` will make the text box be a single line.  Use a sh
 Using a type of `'setVals'` will reload the current level with new user input data.  THIS IS A REALLY POWERFUL FEATURE.
 </p>
 <p>
-In `text` and `textSmall` you can set the correct numerical answer using the answer attribute.  User answers must be within 5% of specified value.  You can set a message to be displayed on a wrong answer using `messageWrong`.  
+In `text` and `textSmall` you can set the correct numerical answer using the answer attribute.  User answers must be within 5% of specified value.  You can set a message to be displayed on a wrong answer using `message`.  
 </p>
 <p>
-Note that `messageWrong` _is_ [[interpreted | Interpreted Expressions]], so `get`s and `eval`s can be used.
+Note that `message` _is_ [[interpreted | Interpreted Expressions]], so `get`s and `eval`s can be used.
 </p>
 <p>
 Example:
@@ -52,7 +52,7 @@ quiz: [
 		label: 'This label will be displayed to the left of the text box',
 		storeAs: 'thatOneAnswer',
                 answer: 5,
-                messageWrong: 'Your parents have been notified of your poor performance',
+                message: 'Your parents have been notified of your poor performance',
 		text: 'Type your answer here.',
 	},
 	{	
