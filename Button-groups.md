@@ -73,13 +73,21 @@ Example: `isRadio: true`
 Example: `isToggle: true`
 <br>
 
-* ###Preferred index: 
+* ###Label: 
 <ul>
-<li>Sets the index in the group holder the group is placed.  Lower (down to zero) means higher.</li>
-<li>Optional</li>
-<li>Defaults to: Its index in the group list</li>
-<li>Code: 'prefIdx'. </li>
-<li>Type: Integer </li>
+<li>What the group is labeled on the page</li>
+<li>Required.</li>
+<li>Code: 'label'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `handle: 'Heater'`
+<br>
+
+* ###Buttons: 
+<ul>
+<li>Defines the buttons in the group</li>
+<li>Required</li>
+See [[buttons]]
 </ul>
 Example: `prefIdx: 3`
 <br>
