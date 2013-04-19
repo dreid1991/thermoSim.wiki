@@ -5,20 +5,22 @@ A command is a piece of [[evaluated code | evaluated expressions]].  They can be
 ##Scene data commands
 Scene data commands can be input in three ways: As spans, as points, or as strings.
 <p>
-Spans have a spawn, remove, and cleanUpWith attribute.  As example is shown below.
+Spans have a spawn, remove, and cleanUpWith attribute.  Spawn is the expression that adds executes the command.  Remove is the expression that undoes it.  As example is shown below.
 <br>
-`{type: 'span', spawn: 'walls.wally.isothermalInit()', remove: 'walls.wally.isothermalStop()', cleanUpWith: 'prompt1'}`.
 </p>
+`{type: 'span', spawn: 'walls.wally.isothermalInit()', remove: 'walls.wally.isothermalStop()', cleanUpWith: 'prompt1'}`
 <p>
 Point commands have can have a `once` and `oneWay` attribute.  `oneWay` is a boolean that sets if the command only fires when moving forward in the simulation. `once` is a boolean that sets if the command once fires once.  An example is shown below.  `oneWay` defaults to `true` and `once` defaults to `false`. 
 <br>
-`{type: 'point', spawn: 'walls.wally.isothermalInit()', oneWay: false}`
 </p>
+`{type: 'point', spawn: 'walls.wally.isothermalInit()', oneWay: false}`
 <p>
 Commands can also be entered as strings.  These are treated as one-way point commands.
 <br>
-Example: `'walls.wally.isothermalStop()'`
 </p>
+Example: `'walls.wally.isothermalStop()'`
+
+
 
 
 ##Affecting objects
