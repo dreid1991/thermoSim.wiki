@@ -24,16 +24,6 @@ buttons: [
 Example: `handle: 'heaterOff'`
 <br>
 
-* ###Group handle: 
-<ul>
-<li>The handle of the [[group|button groups]] the button will be placed in</li>
-<li>Required.</li>
-<li>Code: 'groupHandle'. </li>
-<li>Type: String. </li>
-</ul>
-Example: `groupHandle: 'heaterControl'`
-<br>
-
 * ###Label: 
 <ul>
 <li>The text of the button</li>
