@@ -7,8 +7,8 @@ Example:
 triggers: [
 	{handle: 'bicycle', expr: 'fracDiff(temp("berlin"), 250) < .05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
 	{handle: 'door', expr: 'fracDiff(temp("china"), 250), <.05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
-	{handle: 'freezeOnPlaceLeft', expr: 'pExt("berlin") == 4', satisfyCmmds: ['curLevel.dragWeightsBerlin.freeze()']},
-	{handle: 'freezeOnPlaceRight', expr: 'pExt("china") == 4', satisfyCmmds: ['curLevel.dragWeightsChina.freeze()'], requiredForAdvance: false}
+	{handle: 'freezeOnPlaceLeft', expr: 'pExt("berlin") == 4', satisfyCmmds: ['curLevel.dragWeightsBerlin.freeze()'], requiredFor: false},
+	{handle: 'freezeOnPlaceRight', expr: 'pExt("china") == 4', satisfyCmmds: ['curLevel.dragWeightsChina.freeze()'], requiredFor: 'now'}
 ]
 ```
 </p>
@@ -23,14 +23,16 @@ triggers: [
 </ul>
 <br>
 
-* ###Required for advance: 
+* ###Required for: 
 <ul>
-<li>Sets if the trigger must be satisfied to advance. </li>
+<li>Sets if the trigger must be satisfied to advance and if so, when it is required</li>
 <li>Optional.</li>
-<li>Defaults to: true</li>
-<li>Code: 'requiredForAdvance'. </li>
-<li>Type: Boolean</li>
+<li>Defaults to: 'now'</li>
+<li>Code: 'requiredFor'. </li>
+<li>Type: Boolean or string</li>
+<li>Options: `false` means it is not required.  `'now'` mean it is required for the prompt or section the user is in.  `'prompt2'` (or any number) means is it required for that number prompt.  `'section'` means it is required for the section.
 </ul>
+
 <br>
 
 * ###Evaluated expression: 
@@ -74,7 +76,7 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 <ul>
 <li>Sets the text of the alert if conditions not met on advance</li>
 <li>Required.</li>
-<li>Code: 'alertUnstatisfied'. </li>
+<li>Code: 'message'. </li>
 <li>Type: String</li>
 </ul>
 <br>
@@ -84,7 +86,7 @@ expr: "pExt('wall1') >= 2 || pExt('wall2') >= 2"
 <li>Sets the priority of the trigger's alert.  Unsatisfied triggers with higher alert priorities will have their message displayed over triggers with lower priorities.  A higher number means higher priority.</li>
 <li>Optional.</li>
 <li>Defaults to: 0</li>
-<li>Code: 'priorityUnsatisfied'. </li>
+<li>Code: 'priority'. </li>
 <li>Type: Number</li>
 </ul>
 <br>
