@@ -21,6 +21,16 @@ Example:
 Example: `handle: 'wall-e'`
 <br>
 
+* ###Clean up with: 
+<ul>
+<li>Sets the later bound of the walls</li>
+<li>Optional</li>
+<li>Code: 'cleanUpWith'. </li>
+<li>Type: String </li>
+<li>Defaults to: current setup type</li>
+Example: `cleanUpWith: 'prompt3'`
+<br>
+
 * ###Points: 
 <ul>
 <li>Sets the points for the wall.  If you want to use a compressor, the upper-left corner must be the first point.  Walls only reflect on the side clockwise from their vector to the next point.  Dots approaching from the other side will pass through. </li>
