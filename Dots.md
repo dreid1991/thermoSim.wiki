@@ -3,7 +3,7 @@ A list of the groups of dots in the scene.  Dots in a group are placed randomly 
 Example:
 ```
 dots: [	
-	{spcName: 'spc1', pos: P(45,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'left', tag: 'left'},
+	{spcName: 'spc1', pos: P(45,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'left', tag: 'left', cleanUpWith: 'prompt0'},
 	{spcName: 'spc3', pos: P(45,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'left', tag: 'left'},
 	{spcName: 'spc1', pos: P(300,200), dims: V(200, 200), count: 350, temp: 150, returnTo: 'right', tag: 'right'},
 	{spcName: 'spc3', pos: P(300,200), dims: V(200, 200), count: 250, temp: 150, returnTo: 'right', tag: 'right'}
@@ -15,7 +15,7 @@ dots: [
 
 * ###Species name: 
 <ul>
-<li>The species name.  See the file SpeciesDefs.js for a complete listing.</li>
+<li>The species name as defined in the species definitions.</li>
 <li>Required.</li>
 <li>Code: 'spcName'. </li>
 <li>Type: String. </li>
@@ -85,4 +85,14 @@ Example: `returnTo: 'left'`
 <li>Type: String </li>
 </ul>
 Example: `tag: 'left'`
+<br>
+
+* ###Clean up with: 
+<ul>
+<li>Sets the later bound of the dots</li>
+<li>Optional</li>
+<li>Code: 'cleanUpWith'. </li>
+<li>Type: String </li>
+<li>Defaults to: current setup type</li>
+Example: `cleanUpWith: 'section'`
 <br>
