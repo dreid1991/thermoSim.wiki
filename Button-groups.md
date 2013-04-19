@@ -3,11 +3,28 @@ Defines the button groups to be added with a [[scene data]].  The title, order, 
 <p>
 Example:
 ```
-buttonGroups: [
-	{handle: 'heaterState', label: 'Heater', prefIdx: 1, isRadio: true},
-	{handle: 'tempControl', label: 'Temp control', isRadio: true},
-	{handle: 'rxnControl', label: 'Rxn control'}
-]
+				buttonGroups: [
+					{handle: 'heaterState', label: 'Heater', prefIdx: 1, isRadio: true, cleanUpWith: 'prompt1', 
+						buttons: [
+							{handle: 'on', label: 'On', isDown: true, exprs: ['curLevel.heaterHeaty.enable()']},
+							{handle: 'off', label: 'Off', exprs: ['curLevel.heaterHeaty.disable()']}
+						]
+					},
+					{handle: 'tempControl', label: 'Temp control', isRadio: true,
+						buttons: [
+							{handle: 'adiabatic', label: 'Adiabatic', exprs: ['walls.wally.isothermalStop()']},
+							{handle: 'isothermal', label: 'Isothermal', exprs: ['walls.wally.isothermalInit()']}			
+						]
+					},
+					{handle: 'rxnControl', label: 'Rxn control', isToggle: true,
+						buttons: [
+							{handle: 'rxn1On', label: 'Forward on', exprs: ['collide.enableRxn("rxn1")']},
+							{handle: 'rxn1Off', label: 'Forward off', exprs: ['collide.disableRxn("rxn1")']},
+							{handle: 'rxn2On', label: 'Backward on', exprs: ['collide.enableRxn("rxn2")']},
+							{handle: 'rxn2Off', label: 'Backward off', exprs: ['collide.disableRxn("rxn2")']}
+						]
+					}
+				],
 
 ```
 </p>
