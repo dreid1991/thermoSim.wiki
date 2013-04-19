@@ -1,17 +1,12 @@
-Creates buttons that are placed in [[button groups]].  The buttons take a handle, label, and a list of [[expressions|evaluated expressions]] to be evaluated on clicking.  Buttons can be manipulated through the [[button manager]].  `Buttons` is a [[scene data]] attribute. 
+Describes the buttons that are placed in a [[button groups]].  The buttons take a handle, label, and a list of [[expressions|evaluated expressions]] to be evaluated on clicking.  Buttons can be manipulated through the [[button manager]].  `Buttons` is a [[scene data]] attribute. 
 
 <p>
+The example is a sample `button` attribute of a [[button group |Button groups]].
 Example:
 ```
 buttons: [
-	{groupHandle: 'heaterState', handle: 'on', label: 'On', isDown: true, exprs: ['curLevel.heaterHeaty.enable()']},
-	{groupHandle: 'heaterState', handle: 'off', label: 'Off', exprs: ['curLevel.heaterHeaty.disable()']},
-	{groupHandle: 'tempControl', handle: 'adiabatic', label: 'Adiabatic', exprs: ['walls.wally.isothermalStop()']},
-	{groupHandle: 'tempControl', handle: 'isothermal', isDown: true, label: 'Isothermal', exprs: ['walls.wally.isothermalInit()']},
-	{groupHandle: 'rxnControl', handle: 'rxn1On', label: 'Forward on', exprs: ['collide.enableRxn("rxn1")']},
-	{groupHandle: 'rxnControl', handle: 'rxn1Off', label: 'Forward off', exprs: ['collide.disableRxn("rxn1")']},
-	{groupHandle: 'rxnControl', handle: 'rxn2On', label: 'Backward on', exprs: ['collide.enableRxn("rxn2")']},
-	{groupHandle: 'rxnControl', handle: 'rxn2Off', label: 'Backward off', exprs: ['collide.disableRxn("rxn2")']},
+	{handle: 'on', label: 'On', isDown: true, exprs: ['curLevel.heaterHeaty.enable()']},
+	{handle: 'off', label: 'Off', exprs: ['curLevel.heaterHeaty.disable()']},
 ]
 
 ```
