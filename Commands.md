@@ -12,7 +12,7 @@ Spans have a spawn, remove, and cleanUpWith attribute.  As example is shown belo
 <p>
 Point commands have can have a `once` and `oneWay` attribute.  `oneWay` is a boolean that sets if the command only fires when moving forward in the simulation. `once` is a boolean that sets if the command once fires once.  An example is shown below.  `oneWay` defaults to `true` and `once` defaults to `false`. 
 <br>
-`{type: 'point', spawn: 'walls.wally.isothermalInit()', oneWay: false}
+`{type: 'point', spawn: 'walls.wally.isothermalInit()', oneWay: false}`
 </p>
 <p>
 Commands can also be entered as strings.  These are treated as one-way point commands.
