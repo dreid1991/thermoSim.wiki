@@ -4,6 +4,7 @@
 * [[Objects]]
 * [[Graphs]]
 * [[Quiz]]
+* [[Commands]]
 * [[Button groups]]
 * [[Buttons]]
 * [[Molecule selector | Molecule info]]
