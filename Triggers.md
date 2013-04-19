@@ -5,8 +5,8 @@ Triggers are formatted as: The data set I selected is [comparison type] to a val
 Example: 
 ```
 triggers: [
-	{handle: 'bicycle', expr: 'fracDiff(temp("berlin"), 250) < .05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
-	{handle: 'door', expr: 'fracDiff(temp("china"), 250), <.05', alertUnsatisfied:"Bring the containers to 250 K", priorityUnsatisfied:1, checkOn:'conditions'},
+	{handle: 'bicycle', expr: 'fracDiff(temp("berlin"), 250) < .05', message:"Bring the containers to 250 K", priority:1, checkOn:'conditions'},
+	{handle: 'door', expr: 'fracDiff(temp("china"), 250), <.05', message:"Bring the containers to 250 K", priority:1, checkOn:'conditions'},
 	{handle: 'freezeOnPlaceLeft', expr: 'pExt("berlin") == 4', satisfyCmmds: ['curLevel.dragWeightsBerlin.freeze()'], requiredFor: false},
 	{handle: 'freezeOnPlaceRight', expr: 'pExt("china") == 4', satisfyCmmds: ['curLevel.dragWeightsChina.freeze()'], requiredFor: 'now'}
 ]
