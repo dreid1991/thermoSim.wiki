@@ -42,6 +42,7 @@ objs: [
 		}
 	},
 	{type: 'DragWeights', 
+	cleanUpWith: 'prompt2',
 	attrs: {
 		wallInfo: 'right', 
 		weightDefs:[{count:2, pressure:2}, {count: 4, pressure: .5}], 
