@@ -125,6 +125,16 @@ Example: `close: false`
 Example: `temp: 300`
 <br>
 
+* ###Isothermal rate: 
+<ul>
+<li>A rate multiplier.  Sets how quickly the wall brings the system to the set temperature.  Standard is 1.</li>
+<li>Optional</li>
+<li>Code: 'isothermalRate'. </li>
+<li>Type: Number</li>
+</ul>
+Example: `isothermalRate: 2`
+<br>
+
 ## Commands
 
 
