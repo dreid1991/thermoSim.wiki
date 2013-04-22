@@ -93,6 +93,16 @@ Example: `actCoeffInfo: {a: 3000}`
 Example: `makePhaseDiagram: true`
 <br>
 
+* ###Phase diagram primary key: 
+<ul>
+<li>Sets which component's composition will be on the X axis of the phase diagram.  Takes the species name.</li>
+<li>Optional</li>
+<li>Defaults to: heavy species</li>
+<li>Code: 'primaryKey'. </li>
+</ul>
+Example: `primaryKey: 'spc1'`
+<br>
+
 ## Commands
 
 
