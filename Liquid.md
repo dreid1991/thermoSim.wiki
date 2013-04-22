@@ -1,0 +1,107 @@
+Creates a one or two component liquid.  Optionally creates a phase diagram.  Species used in the liquid must have `hVap298` and `antoineCoeffs` specifies in their definitions.  
+
+<p>
+Example:
+```
+{
+	type: 'Liquid',
+	attrs:{
+		wallInfo: 'wally', 
+		handle: 'swishy', 
+		tempInit: 400, 
+		spcCounts: {spc1: 700, spc2: 700}, 
+		actCoeffType: 'twoSfxMrg', 
+		actCoeffInfo: {a: 3000}, 
+		makePhaseDiagram: true
+	}
+},
+```
+</p>
+
+## Attributes
+
+* ###Wall info: 
+<ul>
+<li>The handle of the wall the liquid belongs to.</li>
+<li>Required.</li>
+<li>Code: 'wallInfo'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `handle: 'wally'`
+<br>
+
+* ###Handle: 
+<ul>
+<li>What the liquid is referred to interally</li>
+<li>Required.</li>
+<li>Code: 'handle'. </li>
+<li>Type: String. </li>
+</ul>
+<br>
+
+* ###Initial temperature: 
+<ul>
+<li>The liquid's initial temperature.  Does not need to be the same at the gas's temperature.</li>
+<li>Required.</li>
+<li>Code: 'tempInit'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `wallInfo: 300`
+<br>
+Example: `wallInfo: 2`
+<br>
+
+* ###Species counts: 
+<ul>
+<li>Describes the molecules initially present.  Can have one or two species</li>
+<li>Required</li>
+<li>Code: 'spcCounts'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `spcCounts: {spc1: 300, spc2: 400}`
+Example: `spcCounts: {spc1: 300}`
+<br>
+
+* ###Activity coefficient type: 
+<ul>
+<li>Sets the activity coefficient type.  Right now the only option is two-suffix margoules.  For ideal, use 'twoSfxMrg' with a = 1.</li>
+<li>Required</li>
+<li>Code: 'actCoeffType'. </li>
+<li>Type: string</li>
+</ul>
+Example: `actCoeffType: 'twoSfxMrg'`
+<br>
+
+* ###Activity coefficient parameters: 
+<ul>
+<li>Sets the parameters for the activity coefficient.  For ideal, use 'twoSfxMrg' with a = 1.</li>
+<li>Required</li>
+<li>Code: 'actCoeffInfo'. </li>
+</ul>
+For two-suffix margoules:<br>
+Example: `actCoeffInfo: {a: 3000}`
+<br>
+
+* ###Make phase diagram: 
+<ul>
+<li>Sets if a phase diagram will be created.  The graph is accessible under curLevel.graphs.<liquid's handle></li>
+<li>Optional</li>
+<li>Defaults to: false</li>
+<li>Code: 'makeSlider'. </li>
+<li>Type: Boolean</li>
+</ul>
+Example: `makePhaseDiagram: true`
+<br>
+
+## Commands
+
+
+
+* ###Remove: 
+<ul>
+<li>Removes the object</li>
+<li>Code: 'remove'. </li>
+</ul>
+<br>
+
+* ###
