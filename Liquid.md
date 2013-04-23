@@ -115,10 +115,10 @@ Example: `primaryKey: 'spc1'`
 <br>
 
 * ###Toggle phase change:
-`curLevel.liquid<liquidHandle in capital camel case>.togglePhaseChange()`
+`curLevel.liquid<liquid Handle in capital camel case>.togglePhaseChange()`
 
 * ###Enable phase change:
-`curLevel.liquid<liquidHandle in capital camel case>.enablePhaseChange()`
+`curLevel.liquid<liquid Handle in capital camel case>.enablePhaseChange()`
 
 * ###Disable phase change:
-`curLevel.liquid<liquidHandle in capital camel case>.disablePhaseChange()`
+`curLevel.liquid<liquid Handle in capital camel case>.disablePhaseChange()`
