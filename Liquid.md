@@ -114,4 +114,11 @@ Example: `primaryKey: 'spc1'`
 </ul>
 <br>
 
-* ###
+* ###Toggle phase change:
+`curLevel.liquid<liquidHandle in capital camel case>.togglePhaseChange()`
+
+* ###Enable phase change:
+`curLevel.liquid<liquidHandle in capital camel case>.enablePhaseChange()`
+
+* ###Disable phase change:
+`curLevel.liquid<liquidHandle in capital camel case>.disablePhaseChange()`
