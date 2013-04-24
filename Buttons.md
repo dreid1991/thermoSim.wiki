@@ -1,4 +1,4 @@
-Describes the buttons that are placed in a [[button groups]].  The buttons take a handle, label, and a list of [[expressions|evaluated expressions]] to be evaluated on clicking.  Buttons can be manipulated through the [[button manager]].  `Buttons` is a [[scene data]] attribute. 
+Describes the buttons that are placed in a [[button groups]].  The buttons take a handle, label, and a list of [[expressions|evaluated expressions]] to be evaluated on clicking.  Buttons can be manipulated through the [[button manager]].  `Buttons` is a an attribute of each [[button group|button groups]]. 
 
 <p>
 The example is a sample `button` attribute of a [[button group |Button groups]].
