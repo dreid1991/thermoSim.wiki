@@ -53,14 +53,9 @@ Example: `rctB: 'spc6'`
 
 
 * ###Enthalpy of reaction: 
-<ul>
-<li>Enthalpy of reaction in kJ/mol.</li>
-<li>Required</li>
-<li>Code: 'hRxn' </li>
-<li>Type: Number </li>
-<li>Note: Multiply kJ/mol by 80.2 to convert to temperature.  This will be the (negative) temperature change for one of gas.  It may be easier to picture what is a reasonable number this way.</li>
-</ul>
-Example: `hRxn: -2`
+This is not specified in the reaction "object" code. 
+
+It is the difference in the enthalpies of formation for reactants and products, and this information is specified in the species information. 
 <br>
 
 * ###Activation energy: 
