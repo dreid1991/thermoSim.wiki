@@ -53,9 +53,7 @@ Example: `rctB: 'spc6'`
 
 
 * ###Enthalpy of reaction: 
-This is not specified in the reaction "object" code. 
-
-It is the difference in the enthalpies of formation for reactants and products, and this information is specified in the species information. 
+This is not specified in the reaction "object" code. It is the difference in the enthalpies of formation for reactants and products, and this information is specified in the species information. 
 <br>
 
 * ###Activation energy: 
