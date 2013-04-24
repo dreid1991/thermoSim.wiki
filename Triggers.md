@@ -1,6 +1,4 @@
 Sets up triggers that fire when a specified conditions is met.  Unless otherwise specified, all triggers must be met to advance.  A condition is met when the evaluated expression returns true.  If it is not, they cannot advance and an alert is fired.  The trigger can be set so that it checks constantly or only when the user clicks 'next'.  If it checks constantly, the trigger will be satisfied once the condition has been met once.  If it checks when they click 'next', the trigger must be satisfied on the click. 
-<br>
-Triggers are formatted as: The data set I selected is [comparison type] to a value.   
 <p>
 Example: 
 ```
