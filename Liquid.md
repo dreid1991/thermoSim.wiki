@@ -64,18 +64,19 @@ Example: `spcCounts: {spc1: 300}`
 
 * ###Activity coefficient type: 
 <ul>
-<li>Sets the activity coefficient type.  Right now the only option is two-suffix margoules.  For ideal, use 'twoSfxMrg' with a = 1.</li>
+<li>Sets the activity coefficient type.  Right now the only option is two-suffix margoules.</li>
 <li>Required</li>
 <li>Code: 'actCoeffType'. </li>
 <li>Type: string</li>
+<li>Options: 'twoSfxMrg', 'ideal'.</li>
 </ul>
 Example: `actCoeffType: 'twoSfxMrg'`
 <br>
 
 * ###Activity coefficient parameters: 
 <ul>
-<li>Sets the parameters for the activity coefficient.  For ideal, use 'twoSfxMrg' with a = 1.</li>
-<li>Required</li>
+<li>Sets the parameters for the activity coefficient.</li>
+<li>Required if non-ideal</li>
 <li>Code: 'actCoeffInfo'. </li>
 </ul>
 For two-suffix margoules:<br>
