@@ -89,11 +89,11 @@ Example: `init: 2`
 <ul>
 <li>Sets if the piston will make a slider to change pressure</li>
 <li>Optional</li>
-<li>Defaults to: true</li>
+<li>Defaults to: false</li>
 <li>Code: 'makeSlider'. </li>
 <li>Type: Boolean</li>
 </ul>
-Example: `makeSlider: false`
+Example: `makeSlider: true`
 <br>
 
 * ### [[Compression mode]]
