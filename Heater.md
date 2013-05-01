@@ -1,4 +1,4 @@
-Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  On impact, the heater changes the dot's temperature by the heater's temperature.  If the temperature is zero, it will have no effect.  Positive temperatures add energy and negative temperatures remove.  
+Creates a heater to heat or cool the system.  Automatically records Q for assigned wall.  The heater's temperature is relative.  On impact, the heater changes the dot's temperature by the heater's temperature.  If the temperature is zero, it will have no effect.  Positive temperatures add energy and negative temperatures remove.  Heaters must be given the handle of the liquid they are to affect.
 
 <p>
 Example:
@@ -8,7 +8,8 @@ Example:
     attrs: {
          handle: 'heaterRight', 
          wallInfo: 'right',
-         max: 1
+         max: 1,
+         liquidHandle: 'swishy'
     }
 }
 ```
@@ -47,6 +48,16 @@ Example: `cleanUpWith: 'prompt1'`
 Example: `wallInfo: 'aWallHandle'`
 <br>
 Example: `wallInfo: 0`
+<br>
+
+* ###Liquid handle:
+<ul>
+<li>The handle of the liquid the heater will bind to.</li>
+<li>Required to heat liquid</li>
+<li>Code: 'liquidHandle'. </li>
+<li>Type: String</li>
+</ul>
+Example: `liquidHandle: 'swishy'`
 <br>
 
 * ###Position: 
