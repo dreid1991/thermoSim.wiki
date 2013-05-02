@@ -1,5 +1,5 @@
 <p>
-A command is a piece of [[evaluated code | evaluated expressions]].  They can be used to add, modify, or remove anything in the simulation.  Commands are always found in lists, making it easier to preform multiple actions.  A command can call any function and run any code.  A few useful techniques are shown below.  
+A command is a piece of [[evaluated code | evaluated expressions]].  Commands can be used to add, modify, or remove anything in the simulation.  Commands are always found in lists, making it easier to preform multiple actions.  A command can call any function and run any code.  A few useful techniques are shown below.  
 </p>
 
 ##Scene data commands
