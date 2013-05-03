@@ -10,8 +10,7 @@ None.
  ```
 function() {
     return 'advance()'
-}
-```
+}```
 
 ## Surface
 Surface goes up one level.  Arguments specify if it surfaces moving forwards or backwards and if it destroys the branch that is being surfaced from.
