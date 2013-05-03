@@ -153,3 +153,17 @@ Example: `{type: 'wall', handle: 'theHandle', cmmd: 'resetWork'}`
 <li>Cmmd: 'resetQ'. </li>
 </ul>
 <br>
+
+* ###Enable isothermal:
+<ul>
+<li>Sets the wall to isothermal. Optionally send a temperature argument.  The wall must be specified as isothermal in the scene data first.</li>
+<li>Cmmd: 'isothermalInit(123)'. </li>
+</ul>
+<br>
+
+* ###Disable isothermal:
+<ul>
+<li>Sets the wall to adiabatic. </li>
+<li>Cmmd: 'isothermalStop()'. </li>
+</ul>
+<br>
