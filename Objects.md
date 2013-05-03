@@ -1,5 +1,5 @@
 Objects interact with the system and molecules within it.  
-**Change: `cleanUpWith` now goes outside of the `attrs` object.  See example below. CleanUpWith inside the attrs objs is supported for now.**
+**Change: `cleanUpWith` now goes outside of the `attrs` object.  See example below. cleanUpWith inside the attrs objs is supported for now.**
 * [[Drag Weights]]
 * [[Piston]]
 * [[Heater]]
