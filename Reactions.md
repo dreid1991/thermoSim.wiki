@@ -74,3 +74,25 @@ Example: `activeE: 7`
 Example: `prods: {spc1: 4, spc2: 1}'`
 <br>
 
+## Commands
+
+* ###Enable:
+<ul>
+<li>Enables the reaction.  If the reaction is already enabled, does nothing.</li>
+<li>Format: `collide.enableRxn(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.enableRxn('combustionRxn')`
+
+* ###Disable:
+<ul>
+<li>Disables the reaction.  If the reaction is already disabled, does nothing.</li>
+<li>Format: `collide.disableRxn(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.disableRxn('combustionRxn')`
+
+* ###Check if enabled:
+<ul>
+<li>Checks if the specified reaction is enabled.  Returns true if enabled, false is disabled or the reaction does not exist.</li>
+<li>Format: `collide.rxnIsEnabled(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.rxnIsEnabled('combustionRxn')`
