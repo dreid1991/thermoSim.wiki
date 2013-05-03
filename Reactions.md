@@ -1,4 +1,4 @@
-A list of the reactions happening in this scene.  Note that mass and energy conservation are not enforced.  You must assign the appropriate products and enthalpies of reaction to do so.  Complex reaction (>2 reactants) must be broken into smaller steps since the simulation only detects 2-body collisions.  Energies such a enthalpy of reaction and activation are in kJ/mol.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  This goes in the [[scene data|Scene Data]] object. 
+A list of the reactions happening in this scene.  Note that mass conservation is not enforced.  You must assign the appropriate products to do so.  Complex reaction (>2 reactants) must be broken into smaller steps since the simulation only detects 2-body collisions.  Enthalpies of reaction are determined from species enthalpies of formation and heat capacities.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  This goes in the [[scene data|Scene Data]] object. 
 <p>
 Example:
 This will create the following autocatalytic reaction:<br>
@@ -8,9 +8,9 @@ spc1 + spc3 -> 2 * spc2 + spc4
 <p>
 ```
 rxns: [
-	{handle: 'decomp', rctA: 'spc1', hRxn: -2, activeE: 9, prods: {spc6: 1}},
-	{handle: 'decomp2', rctA: 'spc6', hRxn: 0, activeE: 10, prods: {spc3: 1}},
-	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', hRxn: -4, activeE: 7, prods: {spc2: 2, spc4: 1}}
+	{handle: 'decomp', rctA: 'spc1', activeE: 9, prods: {spc6: 1}},
+	{handle: 'decomp2', rctA: 'spc6', activeE: 10, prods: {spc3: 1}},
+	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', activeE: 7, prods: {spc2: 2, spc4: 1}}
 	
 ]
 ```
