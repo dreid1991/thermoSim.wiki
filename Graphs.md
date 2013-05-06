@@ -40,6 +40,8 @@ graphs: [
 	]}
 ]
 ```
+Like all scene data object, you can set the `cleanUpWith` for the loaded graph.  It behaves like a span object.  
+
 ## Attributes
 
 * ###Handle: 
