@@ -30,7 +30,7 @@ graphs: [
 	{type: 'load', handle: 'theOneIWantToLoad'}
 ]
 ```
-You can add new sets to a loaded graph by specifying them just like you would when creating the graph.  
+You can add new sets to a loaded graph by specifying them just like you would when creating a graph.  
 ```
 graphs: [
 	{type: 'load', handle: 'theOneIWantToLoad',
