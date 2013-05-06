@@ -22,6 +22,24 @@ graphs: [
 ],
 ```
 </p>
+
+## Loading graphs
+Graphs are automatically saved.  Graphs are loaded by specifying the loaded graph's handle in the graph scene data, like so:
+```
+graphs: [
+	{type: 'load', handle: 'theOneIWantToLoad'}
+]
+```
+You can add new sets to a loaded graph by specifying them just like you would when creating the graph.  
+```
+graphs: [
+	{type: 'load', handle: 'theOneIWantToLoad',
+	sets:[
+		{handle:'pExt2', label:'pExt2', pointCol:Col(50,200,50), flashCol:Col(255,200,200), 
+		data:{x: vol("theWall")', y: 'pExt("theWall")'}, trace: true, fillInPts: true, fillInPtsMin: 5}
+	]}
+]
+```
 ## Attributes
 
 * ###Handle: 
