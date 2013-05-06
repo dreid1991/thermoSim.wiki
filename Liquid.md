@@ -96,22 +96,21 @@ Example: `actCoeffInfo: {a: 3000}`
 Example: `makePhaseDiagram: true`
 <br>
 
-* ###Make phase diagram: 
+* ###Phase diagram primary key: 
 <ul>
-<li>Sets if a phase diagram will be created.  The graph is accessible under curLevel.graphs.liquid + <liquid's handle></li>
+<li>Sets the phase diagram's primary key - 'light' or 'heavy'</li>
 <li>Optional</li>
-<li>Defaults to: false</li>
-<li>Code: 'makeSlider'. </li>
-<li>Type: Boolean</li>
+<li>Defaults to: 'heavy'</li>
+<li>Code: 'primaryKey'. </li>
+<li>Type: String</li>
 </ul>
-Example: `makePhaseDiagram: true`
+Example: `primaryKey: 'light'`
 <br>
 
 * ###Markers: 
 <ul>
 <li>This describes three attributes: gas, system, and liquid markers.  They are make<the type>Marker.  They default to true.  They go in the liquid attributes.</li>
 <li>Optional</li>
-<li>Code: 'primaryKey'. </li>
 </ul>
 Example: `makeGasMarker: true`, `makeSystemMarker: true`, `makeLiquidMarker: false`
 <br>
