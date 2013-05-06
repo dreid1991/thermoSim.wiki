@@ -96,14 +96,24 @@ Example: `actCoeffInfo: {a: 3000}`
 Example: `makePhaseDiagram: true`
 <br>
 
-* ###Phase diagram primary key: 
+* ###Make phase diagram: 
 <ul>
-<li>Sets which component's composition will be on the X axis of the phase diagram.  Takes the species name.</li>
+<li>Sets if a phase diagram will be created.  The graph is accessible under curLevel.graphs.liquid + <liquid's handle></li>
 <li>Optional</li>
-<li>Defaults to: heavy species</li>
+<li>Defaults to: false</li>
+<li>Code: 'makeSlider'. </li>
+<li>Type: Boolean</li>
+</ul>
+Example: `makePhaseDiagram: true`
+<br>
+
+* ###Markers: 
+<ul>
+<li>This describes three attributes: gas, system, and liquid markers.  They are make<the type>Marker.  They default to true.  They go in the liquid attributes.</li>
+<li>Optional</li>
 <li>Code: 'primaryKey'. </li>
 </ul>
-Example: `primaryKey: 'spc1'`
+Example: `makeGasMarker: true`, `makeSystemMarker: true`, `makeLiquidMarker: false`
 <br>
 
 ## Commands
