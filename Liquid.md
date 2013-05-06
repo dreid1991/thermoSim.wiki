@@ -12,7 +12,9 @@ Example:
 		spcCounts: {spc1: 700, spc2: 700}, 
 		actCoeffType: 'twoSfxMrg', 
 		actCoeffInfo: {a: 3000}, 
-		makePhaseDiagram: true
+		makePhaseDiagram: true,
+		makeGasMarker: false,
+		makeSystemFalse: false
 	}
 },
 ```
@@ -123,3 +125,10 @@ Example: `primaryKey: 'spc1'`
 
 * ###Disable phase change:
 `curLevel.liquid<liquid Handle in capital camel case>.disablePhaseChange()`
+
+* ###Add phase diagram:
+`curLevel.liquid<liquid Handle in capital camel case>.makePhaseDiagram()`
+<br>
+Check that the phase diagram doesn't already exist first.  
+* ###Add markers:
+`curLevel.liquid<liquid Handle in capital camel case>.phaseDiagram.make<Liquid, System, or Gas>Marker()`
