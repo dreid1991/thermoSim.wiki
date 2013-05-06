@@ -85,7 +85,7 @@ Example: `actCoeffInfo: {a: 3000}`
 
 * ###Make phase diagram: 
 <ul>
-<li>Sets if a phase diagram will be created.  The graph is accessible under curLevel.graphs.<liquid's handle></li>
+<li>Sets if a phase diagram will be created.  The graph is accessible under curLevel.graphs.liquid + <liquid's handle></li>
 <li>Optional</li>
 <li>Defaults to: false</li>
 <li>Code: 'makeSlider'. </li>
