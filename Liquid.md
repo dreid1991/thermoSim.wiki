@@ -115,6 +115,12 @@ Example: `primaryKey: 'light'`
 Example: `makeGasMarker: true`, `makeSystemMarker: true`, `makeLiquidMarker: false`
 <br>
 
+* ###Wall points:
+<ul>
+<li>Specified which wall point indexes on the wall the liquid binds to.  Defaults to the seconds to last and third to last points.  The order of the points does not matter.</li>
+<li>Optional</li>
+Example: `wallPts: [4, 5]
+
 ## Commands
 
 
