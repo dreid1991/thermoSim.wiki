@@ -82,18 +82,22 @@ function() {
 ```
 
 ##More examples
-The standard data getting functions are members of the `DataGetFuncs` object.  These functions makes use of them.
+The standard data getting functions are members of the `DataGetFuncs` object.  These functions makes use of them.  The functions are shown contained in a `prompt` object.
 
 ```javascript
-function() {
-  var temp = DataGetFuncs.temp('wally');
-  var userAnswer = DataGetFuncs.get('answer1');
-  if (fracDiff(userAnswer, temp) < .05) {
-    return 'advance()';
-  } else if (userAnswer < 200) {
-    return 'branchSections(LevelData.auxSections.remedialHeatCapacity, true)';
-  } else  {
-    return 'branchPromptsPostClean(LevelData.auxPrompts.otherStuff, false)';
+{
+  sceneData: undefined,
+  text: 'mumblemumble',
+  directions: function() {
+    var temp = DataGetFuncs.temp('wally');
+    var userAnswer = DataGetFuncs.get('answer1');
+    if (fracDiff(userAnswer, temp) < .05) {
+      return 'advance()';
+    } else if (userAnswer < 200) {
+      return 'branchSections(LevelData.auxSections.remedialHeatCapacity, true)';
+    } else  {
+      return 'branchPromptsPostClean(LevelData.auxPrompts.otherStuff, false)';
+    }
   }
 }
 ```
@@ -101,14 +105,18 @@ function() {
 This example shows the `surface` function.
 
 ```javascript
-function() {
-  var theyFiguredItOut = fracDiff(DataGetFuncs.get('answer2'), DataGetFuncs.pExt('wally')) < .05;
-  var butWeWantToGoBackwards = DataGetFuncs.temp('otherWall') > 250;
-  if (theyFiguredItOut && butWeWantToGoBackwards) {
-    return 'surface(false)';
-  } else if (theyFiguredItOut) }
-    return 'surface(true)';
+{
+  sceneData: undefined,
+  text: 'mumblemumble',
+  function() {
+    var theyFiguredItOut = fracDiff(DataGetFuncs.get('answer2'), DataGetFuncs.pExt('wally')) < .05;
+    var butWeWantToGoBackwards = DataGetFuncs.temp('otherWall') > 250;
+    if (theyFiguredItOut && butWeWantToGoBackwards) {
+      return 'surface(false)';
+    } else if (theyFiguredItOut) }
+      return 'surface(true)';
+    }
+    //if neither if there cases are true, it will default to advancing. 
   }
-  //if neither if there cases are true, it will default to advancing. 
 }
 ```
