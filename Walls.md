@@ -159,7 +159,6 @@ Example: `{type: 'wall', handle: 'theHandle', cmmd: 'resetWork'}`
 <ul>
 <li>Sets the wall to isothermal. Optionally send a number or 'current' to set the new isothermal temperature.  Sending 'current' will hold the wall at its current temperature.  The wall must be specified as isothermal in the scene data first.</li>
 <li>Cmmd: 'isothermalInit(123)' or 'isothermalInit('current')</li>
-
 </ul>
 <br>
 
