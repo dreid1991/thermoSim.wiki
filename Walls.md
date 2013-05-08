@@ -119,11 +119,11 @@ Example: `close: false`
 <li>Required if isothermal</li>
 <li>Code: 'temp'. </li>
 <li>Type: Number</li>
-
 <li>Temperature that the wall is held at if isothermal.</li>
 </ul>
 Example: `temp: 300`
 <br>
+
 
 * ###Isothermal rate: 
 <ul>
@@ -134,6 +134,7 @@ Example: `temp: 300`
 </ul>
 Example: `isothermalRate: 2`
 <br>
+
 
 ## Commands
 
