@@ -13,4 +13,5 @@
 * [[Recorded Data]]
 * [[Readout Data]]
 * [[Triggers]]
+* [[Adaptive response branching]]
 * [[Evaluated expressions]]
