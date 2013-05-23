@@ -2,15 +2,15 @@ A list of the reactions happening in this scene.  Note that mass conservation is
 <p>
 Example:
 This will create the following autocatalytic reaction:<br>
-spc1 -> spc6<br>
-spc6 -> spc3<br>
-spc1 + spc3 -> 2 * spc2 + spc4
+spc1 + spc1-> spc6 + spc6<br>
+spc6 + spc6-> spc3 + spc3<br>
+spc1 + spc3 -> spc2 + spc4
 <p>
 ```
 rxns: [
-	{handle: 'decomp', rctA: 'spc1', activeE: 9, prods: {spc6: 1}},
-	{handle: 'decomp2', rctA: 'spc6', activeE: 10, prods: {spc3: 1}},
-	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', activeE: 7, prods: {spc2: 2, spc4: 1}}
+	{handle: 'decomp', rctA: 'spc1', rctB: 'spc1', activeE: 9, prods: {spc6: 2}},
+	{handle: 'decomp2', rctA: 'spc6', rctB: 'spc1', activeE: 10, prods: {spc3: 2}},
+	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', activeE: 7, prods: {spc2: 1, spc4: 1}}
 	
 ]
 ```
@@ -42,8 +42,8 @@ Example: `rctA: 'spc1'`
 
 * ###Reactant B:
 <ul>
-<li>The second reactant.  If a decomposition reaction, do not include.</li>
-<li>Optional.</li>
+<li>The second reactant. </li>
+<li>Required.</li>
 <li>Code: 'rctB'. </li>
 <li>Type: String </li>
 </ul>
