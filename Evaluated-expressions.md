@@ -146,7 +146,7 @@ DataGetFuncs = {
 		return src[src.length - 1];
 	},
 	moles: function(wallHandle, args) {
-		var src = walls[wallHandle].getDataSrc('mass', args);
+		var src = walls[wallHandle].getDataSrc('moles', args);
 		return src[src.length - 1];
 	},
 	frac: function(wallHandle, args) {
@@ -159,6 +159,14 @@ DataGetFuncs = {
 	},
 	work: function(wallHandle) {
 		var src = walls[wallHandle].getDataSrc('work');
+		return src[src.length - 1];
+	},
+	enthalpy: function(wallHandle) {
+		var src = walls[wallHandle].getDataSrc('enthalpy');
+		return src[src.length - 1];
+	},
+	internalEnergy: function(wallHandle) {
+		var src = walls[wallHandle].getDataSrc('internalEnergy');
 		return src[src.length - 1];
 	},
 	vDist: function(wallHandle, args) {
@@ -176,7 +184,12 @@ DataGetFuncs = {
 				val = parseFloat(gotten);
 			} else if (type == 'string') {
 				val = gotten.sanitize();
+			} else if (Number(gotten) == gotten) {
+				val = Number(gotten);
+			} else {
+				val = gotten;
 			}
+			
 			if (isNum) {
 				max = max === undefined || isNaN(max) ? val : max;
 				min = min === undefined || isNaN(min) ? val : min;
@@ -193,10 +206,10 @@ DataGetFuncs = {
 		if (asObj) {
 			//HEY - as obj currently only return image, no p, br, or centering.  
 			//It is they way because of AuxPicture.  Look into that before making changes here
-			return {attrs: {src: [path]}};
+			return {attrs: {src: [window.IMGPATHPREFIX + path]}};
 	
 		} else {
-			var imgHTML = templater.img({attrs: {src: [path]}});
+			var imgHTML = templater.img({attrs: {src: [window.IMGPATHPREFIX + path]}});
 			
 			if (center) {
 				imgHTML = templater.center({innerHTML: imgHTML});
