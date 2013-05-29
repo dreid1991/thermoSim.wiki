@@ -57,6 +57,8 @@ dataRecord: [
 * External pressure, `pExt`
 * Work, `work`
 * Q, `q`
+* Enthalpy, `enthalpy`
+* Internal energy, `internalEnergy`
 * Mass (compressing the system), `mass`
 * Velocity distribution of molecules with a specified [[molecule info|Molecule Info]], `vDist`
 * Number of moles of gas with a specified [[molecule info|Molecule Info]], `moles`
