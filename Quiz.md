@@ -53,14 +53,14 @@ quiz: [
 		storeAs: 'thatOneAnswer',
                 answer: 5,
                 message: 'Your parents have been notified of your poor performance',
-		text: 'Type your answer here.',
+		boxText: 'Type your answer here.',
 	},
 	{	
 		type: 'text',
-		preText: 'This text will to above this question',
+		questionText: 'This text will to above this question',
 		label: 'This is another question that will be displayed below the first.',
 		storeAs: 'thatOtherAnswer',
-		text: 'Type your answer here.',
+		boxText: 'Type your answer here.',
 	},
 
 ```
