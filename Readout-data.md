@@ -1,7 +1,7 @@
 Sets what data is displayed in readouts.  Displayed data includes readout entries and arrows to show heat transfer.
 <br>
 The readout main readout's handle is `'mainReadout'`.
-Pistons automatically create two readouts.  They sit on either side of the piston shaft and are called the `Right` and `Left` readouts.  Its handle is formatted as: `'pistonReadout' + pistonHandle` + 'Right' or 'Left'.  For example, a piston with a handle of 'pistony' would create a readout with a handle of `'pistonReadoutPistony'`.  Note that the handle is converted to capital camel case.  
+Pistons automatically create two readouts.  They sit on either side of the piston shaft and are called the `Right` and `Left` readouts.  Its handle is formatted as: `'pistonReadout' + pistonHandle + 'Right' or 'Left'`.  For example, a piston with a handle of 'pistony' would create a readout with a handle of `'pistonReadoutPistony'`.  Note that the handle is converted to capital camel case.  
 <p>
 Example:
 ```
