@@ -90,7 +90,7 @@ Example: `displayText: false`
 <li>Sets how tall the bins are, in pixels</li>
 <li>Optional</li>
 <li>Defaults to: 45 px</li>
-<li>Code: 'binHeaight'. </li>
+<li>Code: 'binHeight'. </li>
 <li>Type: Number </li>
 </ul>
 Example: `binHeight: 80`
@@ -124,10 +124,10 @@ Example: `moveSpeed: 30`
 <li>Sets the y coordinate for the bottom of the bins.</li>
 <li>Optional</li>
 <li>Defaults to: Canvas height - 15 px</li>
-<li>Code: 'binY'. </li>
+<li>Code: 'storeBinY'. </li>
 <li>Type: Number </li>
 </ul>
-Example: `binY: 400`
+Example: `storeBinY: 400`
 <br>
 
 * ###Block color: 
