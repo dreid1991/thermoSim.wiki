@@ -1,4 +1,6 @@
 Makes a gas outlet.  Configured like [[inlet|Inlet]].  
+
+Outlets and inlets should clean up with the wall.  Re-adding them will add more points to the wall.  
 <p>
 Example:
 ```
