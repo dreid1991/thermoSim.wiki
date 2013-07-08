@@ -1,6 +1,8 @@
 Makes a gas inlet on the specified wall.  The inlet can add any number of gases at any molar flow rates.  The flow rates can be controlled by an optional slider.
 <br>
-Note: If depth > 0, four new points will be splices into the wall.  This could affect where things such as the heater or other flows are placed.  List things such as heaters (which between points 2 and 3 unless otherwise specified) first.
+Note: If depth > 0, four new points will be spliced into the wall.  This could affect where things such as the heater or other flows are placed.  List things such as heaters (which between points 2 and 3 unless otherwise specified) first.
+
+Outlets and inlets should clean up with the wall.  Re-adding them will add more points to the wall. 
 
 <p>
 Example:
