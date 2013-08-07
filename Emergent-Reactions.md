@@ -5,7 +5,7 @@ Note that reverse emergent reactions are not automatically added.
 <p>
 Example:
 The code below will create the following reaction: <br>
-spc1 + spc1-> spc6 + spc6<br>
+spc1 + spc1-> spc6 + spc6 + spc6<br>
 spc6 + spc6-> spc3 + spc3<br>
 spc1 + spc3 -> spc2 + spc4
 <p>
