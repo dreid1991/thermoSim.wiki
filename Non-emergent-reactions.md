@@ -1,4 +1,5 @@
-Description --sum of rxn side <= 2
+Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2. 
+ 
 <p>
 Example:
 The code below will create the following reaction: <br>
@@ -28,14 +29,14 @@ Example: `handle: 'someReaction'`
 <br>
 
 
-* ###Reactant A: 
+* ###Reactants: 
 <ul>
-<li>The name of the first reactant</li>
+<li>List of {spcName: 'theName', count: #} objects</li>
 <li>Required.</li>
-<li>Code: 'rctA'. </li>
-<li>Type: String </li>
+<li>Code: 'rcts'. </li>
+<li>Type: List of objects</li>
 </ul>
-Example: `rctA: 'spc1'`
+Example: `rcts: [{spcName: 'spc1', count`
 <br>
 
 
