@@ -1,4 +1,4 @@
-Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2. 
+Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2.  Reverse reactions are added automatically.  
  
 <p>
 Example:
@@ -31,16 +31,16 @@ Example: `handle: 'someReaction'`
 
 * ###Reactants: 
 <ul>
-<li>List of {spcName: 'theName', count: #} objects</li>
+<li>Describes the molecules consumed in the reaction.  List of {spcName: 'theName', count: #} objects</li>
 <li>Required.</li>
 <li>Code: 'rcts'. </li>
 <li>Type: List of objects</li>
 </ul>
-Example: `rcts: [{spcName: 'spc1', count`
+Example: `rcts: [{spcName: 'spc1', count: 1}, {spcName: 'spc2', count: 1}]`
 <br>
 
 
-* ###Reactant B:
+* ###Products:
 <ul>
 <li>The second reactant. </li>
 <li>Required.</li>
