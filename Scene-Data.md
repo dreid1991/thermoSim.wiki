@@ -76,8 +76,8 @@ Example:
 		}
 	],
 	rxnsEmergent: [
-		{handle: 'decomp', rctA: 'spc1', hRxn: -2, activeE: 8.72, prods: {spc6: 1}},
-		{handle: 'decomp2', rctA: 'spc6', hRxn: 2, activeE: 10.72, prods: {spc1: 1}}
+		{handle: 'decomp', rctA: 'spc1', activeE: 8.72, prods: {spc6: 1}},
+		{handle: 'decomp2', rctA: 'spc6', activeE: 10.72, prods: {spc1: 1}}
 		
 	]
 }
