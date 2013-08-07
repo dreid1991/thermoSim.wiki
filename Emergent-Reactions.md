@@ -1,4 +1,4 @@
-A list of the emergent reactions in the scene.  Note that mass conservation is not enforced.  You must assign the appropriate products to do so.  Reactions must have two reactant, but can have any number of products.  Enthalpy of reaction isdetermined from species enthalpies of formation and heat capacities.  Entropy of reaction is determined from species entropies of formation.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  This goes in the [[scene data|Scene Data]] object. 
+A list of the emergent reactions in the scene.  Note that mass conservation is not enforced.  You must assign the appropriate products to do so.  Reactions must have two reactant, but can have any number of products.  Enthalpy of reaction isdetermined from species enthalpies of formation and heat capacities.  Entropy of reaction is determined from species entropies of formation.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see activation energy attribute for details).  This goes in the [[scene data|Scene Data]] object. 
 <p>
 Example:
 The code below will create the following reaction: <br>
