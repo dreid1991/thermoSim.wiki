@@ -31,7 +31,7 @@ Example: `handle: 'someReaction'`
 
 * ###Reactant A: 
 <ul>
-<li>The [[name|Species Definitions]] of the first reactant</li>
+<li>The name of the first reactant</li>
 <li>Required.</li>
 <li>Code: 'rctA'. </li>
 <li>Type: String </li>
