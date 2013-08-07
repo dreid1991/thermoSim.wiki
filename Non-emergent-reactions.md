@@ -78,20 +78,20 @@ Example: `preExpForward: 1`
 * ###Enable:
 <ul>
 <li>Enables the reaction.  If the reaction is already enabled, does nothing.</li>
-<li>Format: `collide.enableRxn(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerNonEmergent.enableRxn(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.enableRxn('combustionRxn')`
+Example: `collide.rxnHandlerNonEmergent.enableRxn('combustionRxn')`
 
 * ###Disable:
 <ul>
 <li>Disables the reaction.  If the reaction is already disabled, does nothing.</li>
-<li>Format: `collide.disableRxn(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerNonEmergent.disableRxn(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.disableRxn('combustionRxn')`
+Example: `collide.rxnHandlerNonEmergent.disableRxn('combustionRxn')`
 
 * ###Check if enabled:
 <ul>
 <li>Checks if the specified reaction is enabled.  Returns true if enabled, false is disabled or the reaction does not exist.</li>
-<li>Format: `collide.rxnIsEnabled(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerNonEmergent.rxnIsEnabled(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.rxnIsEnabled('combustionRxn')`
+Example: `collide.rxnHandlerNonEmergent.rxnIsEnabled('combustionRxn')`
