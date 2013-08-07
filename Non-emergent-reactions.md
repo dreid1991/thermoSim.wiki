@@ -1,0 +1,97 @@
+Description --sum of rxn side <= 2
+<p>
+Example:
+The code below will create the following reaction: <br>
+2 spc1 -> spc2 + spc3<br>
+2 spc1 -> spc4
+
+<p>
+```
+nonEmergentRxns: [
+	{handle: 'rxn1', rcts: [{spcName: 'spc1', count: 2}], prods: [{spcName: 'spc2', count: 1}, {spcName: 'spc3', count: 1}], preExpForward: 10, activeEForward: 200},
+	{handle: 'rxn2', rcts: [{spcName: 'spc1', count: 2}], prods: [{spcName: 'spc4', count: 1}], preExpForward: 1, activeEForward: 300}
+	
+]
+```
+</p>
+
+## Attributes
+
+* ###Handle: 
+<ul>
+<li>What the reaction is called internally.</li>
+<li>Required.</li>
+<li>Code: 'handle'. </li>
+<li>Type: String. </li>
+</ul>
+Example: `handle: 'someReaction'`
+<br>
+
+
+* ###Reactant A: 
+<ul>
+<li>The name of the first reactant</li>
+<li>Required.</li>
+<li>Code: 'rctA'. </li>
+<li>Type: String </li>
+</ul>
+Example: `rctA: 'spc1'`
+<br>
+
+
+* ###Reactant B:
+<ul>
+<li>The second reactant. </li>
+<li>Required.</li>
+<li>Code: 'rctB'. </li>
+<li>Type: String </li>
+</ul>
+Example: `rctB: 'spc6'`
+<br>
+
+
+
+* ###Activation energy: 
+<ul>
+<li>Activation energy of reaction in kJ/mol.</li>
+<li>Required</li>
+<li>Code: 'activeE' </li>
+<li>Type: Number </li>
+<li>Note: Multiply kJ/mol by 80.2 to convert to temperature.  This will be the required energy of collision in kelvin.  It may be easier to picture what is a reasonable number this way.</li>
+</ul>
+Example: `activeE: 7`
+<br>
+
+* ###Products: 
+<ul>
+<li>What the reaction produces</li>
+<li>Required</li>
+<li>Code: 'prods'. </li>
+<li>Type: Object </li>
+<li>Format: {(spcName): (number), ...}
+</ul>
+Example: `prods: {spc1: 4, spc2: 1}'`
+<br>
+
+## Commands
+
+* ###Enable:
+<ul>
+<li>Enables the reaction.  If the reaction is already enabled, does nothing.</li>
+<li>Format: `collide.enableRxn(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.enableRxn('combustionRxn')`
+
+* ###Disable:
+<ul>
+<li>Disables the reaction.  If the reaction is already disabled, does nothing.</li>
+<li>Format: `collide.disableRxn(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.disableRxn('combustionRxn')`
+
+* ###Check if enabled:
+<ul>
+<li>Checks if the specified reaction is enabled.  Returns true if enabled, false is disabled or the reaction does not exist.</li>
+<li>Format: `collide.rxnIsEnabled(<RXN HANDLE>)`</li>
+</ul>
+Example: `collide.rxnIsEnabled('combustionRxn')`
