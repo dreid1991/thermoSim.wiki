@@ -1,6 +1,12 @@
-There are two reaction handlers, emergent and non-emergent.  In the emergent reaction handler, equilibrium is established based on the probabilities of molecules reacting on collision.  In the non-emergent reaction handler, equilibrium is established based on macroscopic kinetics.  Emergent and non-emergent reactions cannot be used in the same scene.
+<p>
+There are two reaction handlers, emergent and non-emergent.  In the emergent reaction handler, equilibrium is established based on the probabilities of molecules reacting on collision.  In the non-emergent reaction handler, equilibrium is established based on macroscopic kinetics.  
+</p>
+<p>
+Emergent and non-emergent reactions cannot be used in the same scene.
+</p>
+<p>
 Neither handler will deal with every case.  Some of their advantages and disadvantages are explained below.  
-
+</p>
 
 
 ### [[Emergent|Emergent reactions]]
