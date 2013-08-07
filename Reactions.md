@@ -1,6 +1,7 @@
-There are two reaction handlers, emergent and non-emergent.  In the emergent reaction handler, equilibrium is established based on the probabilities of molecules reacting on collision.  In the non-emergent reaction handler, equilibrium is established based on macroscopic kinetics.  
-
+There are two reaction handlers, emergent and non-emergent.  In the emergent reaction handler, equilibrium is established based on the probabilities of molecules reacting on collision.  In the non-emergent reaction handler, equilibrium is established based on macroscopic kinetics.  Emergent and non-emergent reactions cannot be used in the same scene.
 Neither handler will deal with every case.  Some of their advantages and disadvantages are explained below.  
+
+
 
 ### [[Emergent|Emergent reactions]]
 When two molecules collide in an emergent reaction, a probability of reaction is calculated based on the energy of collision, the activation energy, and the entropy of reaction.  The probability function is designed so only molecules with enough energy might react, so the reaction should look right.  All emergent reactions proceed by second order kinetics because they are based on binary collisions.  Emergent reactions will be sensitive to local temperature changes because the chance of reaction depends only on the energy of impact.  The rate or reaction cannot be directly controlled, but it can be predictably changed using the activation energy and entropy of reaction.  
