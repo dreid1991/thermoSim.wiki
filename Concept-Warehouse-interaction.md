@@ -1,5 +1,9 @@
+<p>
 If a user is viewing the simulation through the concept warehouse (cw.edudiv.org), answers can be sent to the CW database.  Each question and response to be sent is tagged with a question or answer id.  Ids should be coordinated with the concept warehouse.  If questions tagged with ids are used outside of the CW, nothing will be sent.  Examples below.
-
+</p>
+<p>
+For multiple choice, both the question and the responses must be tagged.  The question has a `CWQuestionId` attribute and the answers have a `CWAnswerId` attribute.  For short answer questions, the question has a `CWQuestionId` attribute.
+</p>
 ###Multiple choice question
 ```
 quiz: [
