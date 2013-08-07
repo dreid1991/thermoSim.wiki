@@ -1,5 +1,5 @@
 <p>
-Branching allows you to change the path the user takes based on their input.  Prompts can optionally be given a `directions` attribute.  The `directions` are a function that return a snippet of code that tells the simulation where to go next.  If no directions are given, the simulation defaults to advancing.  
+Branching allows you to change the path the user takes based on their input or data.  Prompts can optionally be given a `directions` attribute.  The `directions` are a function that return a snippet of code that tells the simulation where to go next.  If no directions are given, the simulation defaults to advancing.  
 </p>
 ## Advance
 Advance navigates to the next scene.  If at the end of the section, it surfaces.  
