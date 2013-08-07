@@ -2,8 +2,8 @@ There are two reaction handlers, emergent and non-emergent.  In the emergent rea
 
 Neither handler will deal with every case.  Some of their advantages and disadvantages are explained below.  
 
-### Emergent
-When two molecules collide in an emergent reaction, a probability of reaction is calculated based on the energy of collision, the activation energy, and the entropy of reaction.  The probability function is designed so only molecules with enough energy might react, making the reaction look right.  All emergent reactions proceed by second order kinetics because they are based on binary collisions.  Emergent reactions will be sensitive to local temperature changes because the chance of reaction depends only on the energy of impact.  The rate or reaction cannot be directly controlled, but it can be predictably changed using the activation energy and entropy of reaction.  
+### [[Emergent|Emergent reactions]]
+When two molecules collide in an emergent reaction, a probability of reaction is calculated based on the energy of collision, the activation energy, and the entropy of reaction.  The probability function is designed so only molecules with enough energy might react, so the reaction should look right.  All emergent reactions proceed by second order kinetics because they are based on binary collisions.  Emergent reactions will be sensitive to local temperature changes because the chance of reaction depends only on the energy of impact.  The rate or reaction cannot be directly controlled, but it can be predictably changed using the activation energy and entropy of reaction.  
 
-### Non-emergent
-The non-emergent reaction handler works by calculating the rates of each reaction, and reacting the appropriate number of molecules.  Rates are calculated based on arrhenius rate parameters and equilibrium data, so rates can be directly controlled.  
+### [[Non-emergent|Non-emergent reactions]]
+The non-emergent reaction handler works by calculating the rates of each reaction, and reacting the appropriate number of molecules.  Rates are calculated based on arrhenius rate parameters and equilibrium data, so rates can be directly controlled.  Non-emergent reactions are assumed to be elementary, so the rate order is the stoichiometric coefficient.  Energy of collision does not affect chance of reaction in non-emergent reactions, so the reaction may look odd.  
