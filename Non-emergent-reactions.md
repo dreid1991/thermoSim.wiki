@@ -1,4 +1,4 @@
-Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2.  Reverse reactions are added automatically.  
+Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2.  Reverse reactions are added automatically.  See [[reactions]] for comparison between emergent and non-emergent reactions.  
  
 <p>
 Example:
@@ -31,7 +31,7 @@ Example: `handle: 'someReaction'`
 
 * ###Reactants: 
 <ul>
-<li>Describes the molecules consumed in the reaction.  List of {spcName: 'theName', count: #} objects</li>
+<li>Describes the molecules consumed in the reaction.  Reaction must consume one or two molecules.  Formatted as list of {spcName: 'theName', count: #} objects.</li>
 <li>Required.</li>
 <li>Code: 'rcts'. </li>
 <li>Type: List of objects</li>
@@ -42,36 +42,35 @@ Example: `rcts: [{spcName: 'spc1', count: 1}, {spcName: 'spc2', count: 1}]`
 
 * ###Products:
 <ul>
-<li>The second reactant. </li>
+<li>Described the molecules produced in the reaction.  Reaction must produce one or two molecules.  Formatted as list of  {spcName: 'theName', count: #} objects</li>
 <li>Required.</li>
-<li>Code: 'rctB'. </li>
-<li>Type: String </li>
+<li>Code: 'prods'. </li>
+<li>Type: List of objects</li>
 </ul>
-Example: `rctB: 'spc6'`
+Example: `prods: [{spcName: 'spc1', count: 1}, {spcName: 'spc2', count: 1}]`
 <br>
 
 
 
 * ###Activation energy: 
 <ul>
-<li>Activation energy of reaction in kJ/mol.</li>
+<li>Activation energy of the forward reaction in kJ/mol.</li>
 <li>Required</li>
 <li>Code: 'activeE' </li>
 <li>Type: Number </li>
-<li>Note: Multiply kJ/mol by 80.2 to convert to temperature.  This will be the required energy of collision in kelvin.  It may be easier to picture what is a reasonable number this way.</li>
+
 </ul>
 Example: `activeE: 7`
 <br>
 
-* ###Products: 
+* ###Pre-exponential constant:
 <ul>
-<li>What the reaction produces</li>
+<li>Pre-exponential constant for the Arrhenius equation in units of L^n/(mol^m sec).</li>
 <li>Required</li>
-<li>Code: 'prods'. </li>
-<li>Type: Object </li>
-<li>Format: {(spcName): (number), ...}
+<li>Code: 'preExpForward'</li>
+<li>Type: Number</li>
 </ul>
-Example: `prods: {spc1: 4, spc2: 1}'`
+Example: `preExpForward: 1`
 <br>
 
 ## Commands
