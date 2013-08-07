@@ -79,20 +79,20 @@ Example: `prods: {spc1: 4, spc2: 1}'`
 * ###Enable:
 <ul>
 <li>Enables the reaction.  If the reaction is already enabled, does nothing.</li>
-<li>Format: `collide.enableRxn(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerEmergent.enableRxn(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.enableRxn('combustionRxn')`
+Example: `collide.rxnHandlerEmergent.enableRxn('combustionRxn')`
 
 * ###Disable:
 <ul>
 <li>Disables the reaction.  If the reaction is already disabled, does nothing.</li>
-<li>Format: `collide.disableRxn(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerEmergent.disableRxn(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.disableRxn('combustionRxn')`
+Example: `collide.rxnHandlerEmergent.disableRxn('combustionRxn')`
 
 * ###Check if enabled:
 <ul>
 <li>Checks if the specified reaction is enabled.  Returns true if enabled, false is disabled or the reaction does not exist.</li>
-<li>Format: `collide.rxnIsEnabled(<RXN HANDLE>)`</li>
+<li>Format: `collide.rxnHandlerEmergent.rxnIsEnabled(<RXN HANDLE>)`</li>
 </ul>
-Example: `collide.rxnIsEnabled('combustionRxn')`
+Example: `collide.rxnHandlerEmergent.rxnIsEnabled('combustionRxn')`
