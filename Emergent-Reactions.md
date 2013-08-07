@@ -11,7 +11,7 @@ spc1 + spc3 -> spc2 + spc4
 <p>
 ```
 rxnsEmergent: [
-	{handle: 'decomp', rctA: 'spc1', rctB: 'spc1', activeE: 9, prods: {spc6: 2}},
+	{handle: 'decomp', rctA: 'spc1', rctB: 'spc1', activeE: 9, prods: {spc6: 3}},
 	{handle: 'decomp2', rctA: 'spc6', rctB: 'spc1', activeE: 10, prods: {spc3: 2}},
 	{handle: 'recomb', rctA: 'spc1', rctB: 'spc3', activeE: 7, prods: {spc2: 1, spc4: 1}}
 	
