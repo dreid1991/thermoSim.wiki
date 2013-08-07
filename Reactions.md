@@ -1,7 +1,7 @@
 A list of the reactions happening in this scene.  Note that mass conservation is not enforced.  You must assign the appropriate products to do so.  Complex reaction (>2 reactants) must be broken into smaller steps since the simulation only detects 2-body collisions.  Enthalpies of reaction are determined from species enthalpies of formation and heat capacities.  Extropies of reaction are determined from species entropies of formation.  You can convert from kJ/mol to dot temperature by multiplying by 80.2 (see attribute for details).  This goes in the [[scene data|Scene Data]] object. 
 <p>
 Example:
-This will create the following autocatalytic reaction:  Actually, it's not autocatalytic, but whatever.<br>
+The code below will create the following reaction: <br>
 spc1 + spc1-> spc6 + spc6<br>
 spc6 + spc6-> spc3 + spc3<br>
 spc1 + spc3 -> spc2 + spc4
