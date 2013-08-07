@@ -1,4 +1,4 @@
-Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data|sceneData]].  The sum of molecules on each side must be 1 or 2.  Reverse reactions are added automatically.  See [[reactions]] for comparison between emergent and non-emergent reactions.  
+Non-emergent reaction are first or second order reactions whose kinetics are based on macroscopic descriptors.  They are described in a list in the [[scene data]].  The sum of molecules on each side must be 1 or 2.  Reverse reactions are added automatically.  See [[reactions]] for comparison between emergent and non-emergent reactions.  
  
 <p>
 Example:
