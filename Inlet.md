@@ -1,4 +1,4 @@
-Makes a gas inlet on the specified wall.  The inlet can add any number of gases at any molar flow rates.  The flow rates can be controlled by an optional slider.
+Makes a gas inlet on the specified wall.  The inlet can add any number of gases at any molar flow rates.  The flow rates of each flow can be controlled by optional sliders.
 <br>
 Note: If depth > 0, four new points will be spliced into the wall.  This could affect where things such as the heater or other flows are placed.  List things such as heaters (which between points 2 and 3 unless specified) first.
 
@@ -8,17 +8,22 @@ Outlets and inlets should clean up with the wall.  Re-adding them will add more 
 Example:
 ```
 {
-    type: 'Inlet', 
-    attrs: {
-         handle: 'inny', 
-         wallInfo: 'right',
-         width: 40,
-	 depth: 25,
-	 flows: [{spcName: 'spc2', temp: 100, nDotMax: .05, tag: 'right'}, {spcName: 'spc1', temp: 400, nDotMax: .01, tag: 'right}]
-         ptsIdxs: [3, 4],
-         fracOffset: .2
-    }
-}
+	type: 'Inlet',
+	attrs: {
+		handle: 'inlet1',
+		wallInfo: 'left',
+		width: 40,
+		depth: 25,
+		temp: 298,
+		makeTempSlider: true,
+		tempMin: 100,
+		tempMax: 400,
+		flows: [{spcName: 'spc3', nDotMax: .05, handle: 'for3'}, {spcName: 'spc1', nDotMax: .05, handle: 'for1'}],
+		sliders: [{flowHandles: ['for3'], handle: 'slidery1', fracOpen: 1, title: 'Red things'}, {flowHandles: ['for1'], handle: 'rootCanal', fracOpen: .5, title: 'White things'}],
+		ptIdxs: [3,4],
+		fracOffset: 0.5,
+	}
+},
 ```
 </p>
 
