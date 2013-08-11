@@ -92,12 +92,62 @@ Example: `fracOffset: .2`
 <li>Required</li>
 <li>Code: 'flows'</li>
 <li>Type: Array</li>
-<li>Format: [{(spcName: (theName), temp: (theTemp), nDotMax: (flow in moles/sec)} ...]</li>
+<li>Format: [{(spcName: (theName), nDotMax: (flow in moles/sec), handle: (theHandle)} ...]</li>
 </ul>
-Example: `flows: [{spcName: 'spc3', temp: 200, nDotMax: .05}, {spcName: 'spc4', temp: 500, nDotMax: .01}]`
+Example: `flows: [{spcName: 'spc3', nDotMax: .05, handle: 'gasLeak'}, {spcName: 'spc4', nDotMax: .01, handle: 'ether'}]`
+<br>
+
+* ###Flow group sliders: 
+<ul>
+<li>Describes the sliders that control the flow rates of each flow.  Each slider can be bound to multiple flows.  </li>
+<li>Optional.  No sliders created if no value is given.</li>
+<li>Code: 'sliders'. </li>
+<li>Format: [{flowHandles: [list of flow handles to bind to], fracOpen: (frac open bounds flows start at), title: (title of slider)}... ] </li>
+</ul>
+Example: `sliders:  [{flowHandles: ['for3'], handle: 'slidery1', fracOpen: 1, title: 'Red things'}, {flowHandles: ['for1'], handle: 'rootCanal', fracOpen: .5, title: 'White things'}]`
+<br>
+
+* ###Make temperature slider: 
+<ul>
+<li>Sets if a slider to control inlet temperature is made</li>
+<li>Optional, defaults to false</li>
+<li>Code: 'makeTempSlider'. </li>
+<li>Type: Boolean </li>
+</ul>
+Example: `makeTempSlider: true`
 <br>
 
 
+
+* ###Initial temperature: 
+<ul>
+<li>Sets the initial temperature of all flows.</li>
+<li>Required</li>
+<li>Code: 'temp'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `temp: 300`
+<br>
+
+* ###Minimum temperature: 
+<ul>
+<li>Sets the temperature slider's minimum value.</li>
+<li>Required if making temperature slider</li>
+<li>Code: 'tempMin'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `tempMin: 300`
+<br>
+
+* ###Maximum temperature: 
+<ul>
+<li>Sets the temperature slider's maximum value.</li>
+<li>Required if making temperature slider</li>
+<li>Code: 'tempMax'. </li>
+<li>Type: Number </li>
+</ul>
+Example: `tempMax: 300`
+<br>
 
 * ###Width: 
 <ul>
@@ -119,28 +169,6 @@ Example: `width: 50`
 <li>Type: Number </li>
 </ul>
 Example: `width: 10`
-<br>
-
-* ###Initial fraction open: 
-<ul>
-<li>Sets the initial fraction that the inlet is open.</li>
-<li>Optional</li>
-<li>Defaults to: 1</li>
-<li>Code: 'fracOpen'. </li>
-<li>Type: Number </li>
-</ul>
-Example: `fracOpen: .5`
-<br>
-
-* ###Make slider: 
-<ul>
-<li>Sets if the inlet will have a slider to control flow rate.  The slider changes the fraction open the valve is.</li>
-<li>Optional</li>
-<li>Defaults to: true</li>
-<li>Code: 'makeSlider'. </li>
-<li>Type: Boolean</li>
-</ul>
-Example: `makeSlider: false`
 <br>
 
 
