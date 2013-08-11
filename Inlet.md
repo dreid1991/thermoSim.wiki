@@ -175,14 +175,46 @@ Example: `width: 10`
 
 ## Commands
 
-
-
-* ###Remove: 
+* ###Enable slider: 
 <ul>
-<li>Removes the object</li>
-<li>Code: 'remove'. </li>
+<li>Disables slider by handle</li>
+<li>Code: 'enableSlider'. </li>
 <li>Note: Just stops the flow, doesn't remove the points.</li>
 </ul>
+Example: `curLevel.inletInlet1.enableSlider('thatOneSliderHandle')`
+<br>
+
+* ###Enable slider: 
+<ul>
+<li>Enables slider by handle.  Use handle `'temp'` to address the temperature slider</li>
+<li>Code: 'enableSlider'. </li>
+</ul>
+Example: `curLevel.inletInlet1.enableSlider('thatOneSliderHandle')`
+<br>
+
+* ###Disable slider: 
+<ul>
+<li>Disables slider by handle.  Use handle `'temp'` to address the temperature slider</li>
+<li>Code: 'disableSlider'. </li>
+</ul>
+Example: `curLevel.inletInlet1.disableSlider('thatOneSliderHandle')`
+<br>
+
+* ###Set fraction open: 
+<ul>
+<li>Sets slider value</li>
+<li>Code: 'setFracOpen'. </li>
+<li>Note: Disables the specified slider</li>
+</ul>
+Example: `curLevel.inletInlet1.setFracOpen('thatOneSliderHandle', .4)`
+<br>
+
+* ###Set inlet temperature: 
+<ul>
+<li>Sets inlet temperature</li>
+<li>Code: 'setTemp'. </li>
+</ul>
+Example: `curLevel.inletInlet1.setTemp(300)`
 <br>
 
 * ###
