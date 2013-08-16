@@ -102,6 +102,16 @@ Example: `rad: 100`
 Example: `numCorners: 18`
 <br>
 
+* ###Corner point mass: 
+<ul>
+<li>Sets the mass of the points in simulation units.  </li>
+<li>Optional</li>
+<li>Defaults to: 700 </li>
+<li>Code: 'nodeMass'. </li>
+<li>Type: Number</li>
+</ul>
+Example: `nodeMass: 800`
+<br>
 
 * ###Initial molecules in cell: 
 <ul>
