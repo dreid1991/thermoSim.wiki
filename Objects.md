@@ -5,6 +5,7 @@ Objects interact with the system and molecules within it.
 * [[Heater]]
 * [[Sandbox]]
 * [[Liquid]]
+* [[Cell]]
 * [[Compression Arrow]]
 * [[Temperature Changer]]
 * [[RMS Changer]]
