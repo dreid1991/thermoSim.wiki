@@ -13,15 +13,16 @@ Example:
 {
 	type: 'Cell',
 	attrs: {
-		pos: P(150, 150), 
-		rad: 100, 
 		handle: 'squishy', 
 		parentWallHandle: 'wally', 
 		temp: 298, 
+		pos: P(150, 150), 
+		rad: 100, 
 		dots: {spc1: 200, heavy: 50}, 
 		boundingCorner: P(70, 70), 
 		boundingVector: V(300, 350), 
-		numCorners: 18, col: Col(0, 150, 0),
+		numCorners: 18, 
+		col: Col(0, 150, 0),
 		innerChanceTransport: {spc1: .7}, 
 		outerChanceTransport: {spc1: .2}
 	}
@@ -32,7 +33,7 @@ Example:
 ## Attributes
 * ###Handle: 
 <ul>
-<li>What the object is called internally.</li>
+<li>What the cell is called internally.</li>
 <li>Required.</li>
 <li>Code: 'handle'. </li>
 <li>Type: String. </li>
@@ -51,127 +52,117 @@ Example: `handle: 'squishy'`
 Example: `cleanUpWith: 'prompt1'`
 <br>
 
-* ###Wall info: 
+* ###Parent wall: 
 <ul>
-<li>Sets which wall the object binds to.  Q is automatically recorded for that wall.</li>
+<li>Sets which wall the cell binds to.</li>
 <li>Required.</li>
-<li>Choices: wall's handle, wall's index</li>
-<li>Code: 'wallInfo'. </li>
-<li>Type: String or int </li>
+<li>Code: 'parentWall'. </li>
 </ul>
-Example: `wallInfo: 'aWallHandle'`
-<br>
-Example: `wallInfo: 0`
+Example: `parentWall: 'aWallHandle'`
 <br>
 
-* ###Liquid handle:
+* ###Initial temperature:
 <ul>
-<li>The handle of the liquid the heater will bind to.</li>
-<li>Required to heat liquid</li>
-<li>Code: 'liquidHandle'. </li>
-<li>Type: String</li>
+<li>The initial temperature of molecules within the cell</li>
+<li>Required</li>
+<li>Code: 'temp'. </li>
+<li>Type: Number</li>
 </ul>
-Example: `liquidHandle: 'swishy'`
+Example: `temp: 298`
 <br>
 
 * ###Position: 
 <ul>
-<li>Sets where the upper-left corner of the heater is located</li>
-<li>Optional</li>
-<li>Defaults to: Centered on the bottom of the specified wall</li>
+<li>Sets where the upper-left corner of the cell is located</li>
+<li>Required</li>
 <li>Code: 'pos'. </li>
-<li>Type: [[Point]]</li>
+<li>Type: Point</li>
 </ul>
 Example: `pos: P(300, 200)`
 <br>
 
-* ###Dimensions: 
+* ###Radius: 
 <ul>
-<li>Sets the heater's coil dimensions, with dx being the length, dy being the height</li>
-<li>Optional</li>
-<li>Defaults to: V(100, 40)</li>
-<li>Code: 'dims'. </li>
-<li>Type: [[Vector]]</li>
-</ul>
-Example: `dims: V(80, 40)`
-<br>
-
-* ###Rotation: 
-<ul>
-<li>Sets the heater's angle, in radians</li>
-<li>Optional</li>
-<li>Defaults to: 0 (coils facing up)</li>
-<li>Code: 'rotation'. </li>
+<li>Sets the cell's initial radius, in pixels</li>
+<li>Required</li>
+<li>Code: 'rad'. </li>
 <li>Type: Number</li>
 </ul>
-Example: `rotation: Math.PI/2`
+Example: `rad: 100`
 <br>
 
-
-* ###Make slider: 
+* ###Number of corners: 
 <ul>
-<li>Sets if the heater will make a slider to change its temperature</li>
+<li>Sets the number of corners that make up the cell's shape.  Note that the cell's minimum size scales with the number of points.</li>
 <li>Optional</li>
-<li>Defaults to: true</li>
-<li>Code: 'makeSlider'. </li>
-<li>Type: Boolean</li>
+<li>Defaults to: 8 </li>
+<li>Code: 'numCorners'. </li>
+<li>Type: Number</li>
 </ul>
-Example: `makeSlider: false`
+Example: `numCorners: 18`
 <br>
 
-* ###Initial temperature: 
+
+* ###Initial molecules in cell: 
 <ul>
-<li>Sets the initial temperature of the heater</li>
-<li>Optional</li>
-<li>Defaults to: 0</li>
-<li>Code: 'temp'. </li>
-<li>Type: Number </li>
+<li>Describes which molecules start in the cell.</li>
+<li>Required</li>
+<li>Code: 'dots'. </li>
+<li>Type: Object formatted as {spcName: #, spcName2: #}</li>
 </ul>
-Example: `temp: 5`
+Example: `dots: {spc1: 200, spc3: 100}`
 <br>
 
-* ###Maximum temperature magnitude: 
+* ###Bounding corner: 
 <ul>
-<li>Sets the maximum and minimum temperature the heater can reach</li>
-<li>Optional</li>
-<li>Defaults to: 1</li>
-<li>Code: 'max'. </li>
-<li>Type: Number </li>
+<li>Sets the upper-left corner of the bounding rectangle.  Should be inside the parent wall.</li>
+<li>Required</li>
+<li>Code: 'boundingCorner'. </li>
+<li>Type: Point</li>
 </ul>
-Example: `max: 2`
+Example: `boundingCorner: P(100, 100)`
 <br>
 
-* ###Default color: 
+* ###Bounding vector: 
 <ul>
-<li>Sets the color at temp = 0</li>
-<li>Optional</li>
-<li>Defaults to: Col(100, 100, 100)</li>
-<li>Code: 'colDefault'. </li>
+<li>Sets the width and height of the bounding rectangle.</li>
+<li>Required</li>
+<li>Code: 'boundingVector'. </li>
+<li>Type: Vector</li>
+</ul>
+Example: `boundingVector: V(300, 250)`
+<br>
+
+* ###Cell membrane color: 
+<ul>
+<li>Sets the color of the cell membrane, in RGB.</li>
+<li>Required</li>
+<li>Code: 'col'. </li>
 <li>Type: [[Color]]</li>
 </ul>
-Example: `colDefault: Col(100, 200, 100)`
+Example: `col: Col(100, 200, 100)`
 <br>
 
-* ###Hot color: 
+* ###Inner chance transport: 
 <ul>
-<li>Sets the color at temp = max</li>
-<li>Optional</li>
-<li>Defaults to: Col(200, 0, 0)</li>
-<li>Code: 'colMax'. </li>
-<li>Type: [[Color]]</li>
+<li>Sets the chance that a dots crosses the membrane when it hits the inside.  The chance can be specified for each species.  Species that are not specified do not cross the membrane.  Chance scales from 0, never crossing, to 1, always crossing.</li>
+<li>Optional.</li>
+<li>Defaults to: Impermeable membrane</li>
+<li>Code: 'innerChanceTransport'. </li>
+<li>Type: Object formatted as {spcName: #, otherSpcName: #}</li>
 </ul>
-Example: `colMax: Col(255, 100, 100)`
+Example: `innerChanceTransport: {spc1: .2, spc2: .4}`
 <br>
 
-* ###Cold color: 
+* ###Outerchance transport: 
 <ul>
-<li>Sets the color at temp = min</li>
-<li>Optional</li>
-<li>Defaults to: Col(0, 0, 200)</li>
-<li>Code: 'colMin'. </li>
-<li>Type: [[Color]]</li>
+<li>Sets the chance that a dots crosses the membrane when it hits the outside.  The chance can be specified for each species.  Species that are not specified do not cross the membrane.  Chance scales from 0, never crossing, to 1, always crossing.</li>
+<li>Optional.</li>
+<li>Defaults to: Impermeable membrane</li>
+<li>Code: 'outerChanceTransport'. </li>
+<li>Type: Object formatted as {spcName: #, otherSpcName: #}</li>
 </ul>
-Example: `colMax: Col(100, 100, 255)`
+Example: `outerChanceTransport: {spc1: .2, spc2: .4}`
 <br>
 
 ## Commands
@@ -183,20 +174,4 @@ Example: `colMax: Col(100, 100, 255)`
 <li>Removes the object</li>
 <li>Code: 'remove'. </li>
 </ul>
-<br>
-
-* ###Enable
-<ul>
-<li>Enables the heater</li>
-<li>Function: 'enable'</li>
-</ul>
-Example: `'curLevel.heaterSpace.enable()'`
-<br>
-
-* ###Disable
-<ul>
-<li>Disables the heater</li>
-<li>Function: 'disable'</li>
-</ul>
-Example: `'curLevel.heaterSpace.disable()'`
 <br>
