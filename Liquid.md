@@ -81,9 +81,11 @@ Example: `actCoeffType: 'twoSfxMrg'`
 <li>Required if non-ideal</li>
 <li>Code: 'actCoeffInfo'. </li>
 </ul>
-For two-suffix margoules:<br>
-Example: `actCoeffInfo: {a: 3000}`
+For two-suffix margoules: `actCoeffInfo: {a: 3000}`
 <br>
+For Val-laar: `actCoeffInfo: {spcNameA: 1.23, spcNameB: 4.56}`
+<br>
+
 
 * ###Make phase diagram: 
 <ul>
